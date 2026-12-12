@@ -252,15 +252,15 @@ usar relógio, aleatoriedade ou banco diretamente em funções de domínio.
 
 ## Riscos e respostas
 
-| Risco | Resposta |
-| --- | --- |
-| Dados locais podem ser perdidos | Backups explícitos e restauração verificada |
-| Conteúdo protegido pode ser publicado indevidamente | Publicação apenas por conteúdo próprio ou licenciado |
-| A PWA não abre no iPhone | Validar manifesto e instruções de instalação no Safari |
-| O Windows bloqueia aplicativo sem assinatura | Informar no piloto e avaliar assinatura comercial |
-| A assinatura da Apple encarece a distribuição | Manter PWA como primeira versão no iPhone |
-| A versão do Mac precisa de macOS | Usar Mac ou serviço de build de macOS |
-| Dados históricos podem existir no Git | Não incluir PDFs, livros ou pacotes protegidos |
+| Risco                                               | Resposta                                               |
+| --------------------------------------------------- | ------------------------------------------------------ |
+| Dados locais podem ser perdidos                     | Backups explícitos e restauração verificada            |
+| Conteúdo protegido pode ser publicado indevidamente | Publicação apenas por conteúdo próprio ou licenciado   |
+| A PWA não abre no iPhone                            | Validar manifesto e instruções de instalação no Safari |
+| O Windows bloqueia aplicativo sem assinatura        | Informar no piloto e avaliar assinatura comercial      |
+| A assinatura da Apple encarece a distribuição       | Manter PWA como primeira versão no iPhone              |
+| A versão do Mac precisa de macOS                    | Usar Mac ou serviço de build de macOS                  |
+| Dados históricos podem existir no Git               | Não incluir PDFs, livros ou pacotes protegidos         |
 
 ## Critérios de pronto
 
