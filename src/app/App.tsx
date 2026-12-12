@@ -1,4 +1,6 @@
 import { useState } from 'react';
+import type { Attempt } from '../domain/attempt/Attempt';
+import type { Question } from '../domain/question/Question';
 import { Bank } from '../features/bank/Bank';
 import { FirstOpening } from '../features/first-opening/FirstOpening';
 import { Home } from '../features/home/Home';
@@ -6,6 +8,7 @@ import { Review } from '../features/review/Review';
 import { Solve } from '../features/solve/Solve';
 import { messages } from '../shared/i18n/messages';
 import { Button } from '../shared/ui/Button';
+import { sampleQuestions } from './sampleQuestions';
 import './styles.css';
 
 type Screen = 'home' | 'bank' | 'solve' | 'review';
@@ -15,6 +18,9 @@ export function App() {
     () => window.localStorage.getItem('fixaapp-name') !== null,
   );
   const [screen, setScreen] = useState<Screen>('home');
+  const [activeQuestions, setActiveQuestions] =
+    useState<readonly Question[]>(sampleQuestions);
+  const [attempts, setAttempts] = useState<Attempt[]>([]);
 
   if (!started) {
     return <FirstOpening onStart={() => setStarted(true)} />;
@@ -51,9 +57,27 @@ export function App() {
             onOpenErrors={() => setScreen('review')}
           />
         )}
-        {screen === 'bank' && <Bank onStart={() => setScreen('solve')} />}
-        {screen === 'solve' && <Solve onFinish={() => setScreen('review')} />}
-        {screen === 'review' && <Review onSolve={() => setScreen('solve')} />}
+        {screen === 'bank' && (
+          <Bank
+            questions={sampleQuestions}
+            onStart={(questions) => {
+              setActiveQuestions(questions);
+              setScreen('solve');
+            }}
+          />
+        )}
+        {screen === 'solve' && (
+          <Solve
+            questions={activeQuestions}
+            onAttempt={(attempt) =>
+              setAttempts((current) => [...current, attempt])
+            }
+            onFinish={() => setScreen('review')}
+          />
+        )}
+        {screen === 'review' && (
+          <Review attempts={attempts} onSolve={() => setScreen('solve')} />
+        )}
       </main>
     </div>
   );
