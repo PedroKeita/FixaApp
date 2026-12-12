@@ -10,10 +10,12 @@ import { Card } from '../../shared/ui/Card';
 interface AuthoringProps {
   questions: readonly Question[];
   attempts: readonly Attempt[];
+  savedQuestionIds: readonly string[];
   onImport: (questions: readonly Question[]) => void;
   onRestore: (
     questions: readonly Question[],
     attempts: readonly Attempt[],
+    savedQuestionIds: readonly string[],
   ) => void;
 }
 
@@ -31,6 +33,7 @@ function downloadFile(content: string, name: string) {
 export function Authoring({
   questions,
   attempts,
+  savedQuestionIds,
   onImport,
   onRestore,
 }: AuthoringProps) {
@@ -105,7 +108,7 @@ export function Authoring({
     }
     try {
       const backup = parseBackup(await file.text());
-      onRestore(backup.questions, backup.attempts);
+      onRestore(backup.questions, backup.attempts, backup.savedQuestionIds);
       setStatus('Backup restaurado.');
     } catch (error) {
       setStatus(error instanceof Error ? error.message : 'Backup inválido.');
@@ -162,7 +165,7 @@ export function Authoring({
         <Button
           onClick={() =>
             downloadFile(
-              createBackup(questions, attempts),
+              createBackup(questions, attempts, savedQuestionIds),
               'fixaapp-backup.json',
             )
           }

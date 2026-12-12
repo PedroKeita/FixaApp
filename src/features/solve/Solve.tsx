@@ -10,10 +10,18 @@ import { Card } from '../../shared/ui/Card';
 interface SolveProps {
   questions: readonly Question[];
   onAttempt: (attempt: Attempt) => void;
+  savedQuestionIds: readonly string[];
+  onSaveQuestion: (questionId: string) => void;
   onFinish: () => void;
 }
 
-export function Solve({ questions, onAttempt, onFinish }: SolveProps) {
+export function Solve({
+  questions,
+  onAttempt,
+  savedQuestionIds,
+  onSaveQuestion,
+  onFinish,
+}: SolveProps) {
   const [index, setIndex] = useState(0);
   const [selected, setSelected] = useState<ChoiceId | null>(null);
   const [struck, setStruck] = useState<ChoiceId[]>([]);
@@ -75,6 +83,15 @@ export function Solve({ questions, onAttempt, onFinish }: SolveProps) {
         <div className="progress-value" style={{ width: `${progress}%` }} />
       </div>
       <h2 className="statement">{question.statement}</h2>
+      <Button
+        variant="secondary"
+        onClick={() => onSaveQuestion(question.id)}
+        disabled={savedQuestionIds.includes(question.id)}
+      >
+        {savedQuestionIds.includes(question.id)
+          ? 'Questão salva'
+          : 'Salvar questão'}
+      </Button>
       <div className="choices">
         {question.choices.map((choice, choiceIndex) => (
           <div

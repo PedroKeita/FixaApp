@@ -6,16 +6,19 @@ export interface BackupData {
   version: 1;
   questions: Question[];
   attempts: Attempt[];
+  savedQuestionIds: string[];
 }
 
 export function createBackup(
   questions: readonly Question[],
   attempts: readonly Attempt[],
+  savedQuestionIds: readonly string[] = [],
 ): string {
   const backup: BackupData = {
     version: 1,
     questions: [...questions],
     attempts: [...attempts],
+    savedQuestionIds: [...savedQuestionIds],
   };
   return JSON.stringify(backup, null, 2);
 }
@@ -35,7 +38,8 @@ export function parseBackup(content: string): BackupData {
     !('questions' in parsed) ||
     !Array.isArray(parsed.questions) ||
     !('attempts' in parsed) ||
-    !Array.isArray(parsed.attempts)
+    !Array.isArray(parsed.attempts) ||
+    ('savedQuestionIds' in parsed && !Array.isArray(parsed.savedQuestionIds))
   ) {
     throw new Error('Backup inválido ou incompatível.');
   }
@@ -56,9 +60,16 @@ export function parseBackup(content: string): BackupData {
   if (attempts.length !== parsed.attempts.length) {
     throw new Error('Backup contém tentativas inválidas.');
   }
+  const savedQuestionIds =
+    'savedQuestionIds' in parsed && Array.isArray(parsed.savedQuestionIds)
+      ? parsed.savedQuestionIds.filter(
+          (value): value is string => typeof value === 'string',
+        )
+      : [];
   return {
     version: 1,
     questions,
     attempts,
+    savedQuestionIds,
   };
 }

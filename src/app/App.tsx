@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import type { Attempt } from '../domain/attempt/Attempt';
 import type { Question } from '../domain/question/Question';
+import { errorQuestionIds } from '../domain/stats/accuracy';
 import { Bank } from '../features/bank/Bank';
 import { Authoring } from '../features/authoring/Authoring';
 import { FirstOpening } from '../features/first-opening/FirstOpening';
@@ -43,6 +44,40 @@ export function App() {
       return sampleQuestions;
     }
   });
+  const [savedQuestionIds, setSavedQuestionIds] = useState<readonly string[]>(
+    () => {
+      const saved = window.localStorage.getItem('fixaapp-saved-questions');
+      if (!saved) {
+        return [];
+      }
+      try {
+        return JSON.parse(saved) as string[];
+      } catch {
+        return [];
+      }
+    },
+  );
+
+  function saveQuestion(questionId: string) {
+    setSavedQuestionIds((current) => {
+      if (current.includes(questionId)) {
+        return current;
+      }
+      const next = [...current, questionId];
+      window.localStorage.setItem(
+        'fixaapp-saved-questions',
+        JSON.stringify(next),
+      );
+      return next;
+    });
+  }
+
+  function openErrorNotebook() {
+    const ids = errorQuestionIds(attempts);
+    const errors = questions.filter((question) => ids.includes(question.id));
+    setActiveQuestions(errors);
+    setScreen('solve');
+  }
 
   function updateQuestions(nextQuestions: readonly Question[]) {
     setQuestions(nextQuestions);
@@ -55,12 +90,18 @@ export function App() {
   function restoreData(
     nextQuestions: readonly Question[],
     nextAttempts: readonly Attempt[],
+    nextSavedQuestionIds: readonly string[],
   ) {
     updateQuestions(nextQuestions);
     setAttempts([...nextAttempts]);
+    setSavedQuestionIds([...nextSavedQuestionIds]);
     window.localStorage.setItem(
       'fixaapp-attempts',
       JSON.stringify(nextAttempts),
+    );
+    window.localStorage.setItem(
+      'fixaapp-saved-questions',
+      JSON.stringify(nextSavedQuestionIds),
     );
   }
 
@@ -114,6 +155,8 @@ export function App() {
         {screen === 'solve' && (
           <Solve
             questions={activeQuestions}
+            savedQuestionIds={savedQuestionIds}
+            onSaveQuestion={saveQuestion}
             onAttempt={(attempt) =>
               setAttempts((current) => {
                 const nextAttempts = [...current, attempt];
@@ -128,12 +171,19 @@ export function App() {
           />
         )}
         {screen === 'review' && (
-          <Review attempts={attempts} onSolve={() => setScreen('solve')} />
+          <Review
+            attempts={attempts}
+            questions={questions}
+            savedQuestionIds={savedQuestionIds}
+            onSolveErrors={openErrorNotebook}
+            onSolve={() => setScreen('solve')}
+          />
         )}
         {screen === 'authoring' && (
           <Authoring
             questions={questions}
             attempts={attempts}
+            savedQuestionIds={savedQuestionIds}
             onImport={updateQuestions}
             onRestore={restoreData}
           />

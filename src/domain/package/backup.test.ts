@@ -8,6 +8,7 @@ describe('backup', () => {
       version: 1,
       questions: [],
       attempts: [],
+      savedQuestionIds: [],
     });
   });
 
