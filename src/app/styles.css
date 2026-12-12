@@ -1,0 +1,303 @@
+:root {
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+  color: #18323a;
+  background: #f4f7f6;
+  font-synthesis: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.app-shell {
+  min-height: 100vh;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px clamp(16px, 5vw, 64px);
+  border-bottom: 1px solid #dbe6e3;
+  background: #ffffff;
+}
+
+.app-header nav {
+  display: flex;
+  gap: 4px;
+}
+
+.brand,
+.brand-button {
+  color: #176b73;
+  font-weight: 800;
+  font-size: 1.25rem;
+}
+
+.brand-button {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.app-main,
+.opening {
+  width: min(1000px, calc(100% - 32px));
+  margin: 32px auto;
+}
+
+.opening {
+  max-width: 560px;
+}
+
+.opening-panel,
+.card {
+  border: 1px solid #dbe6e3;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgb(24, 50, 58 / 8%);
+}
+
+.opening-panel {
+  display: grid;
+  gap: 16px;
+  padding: clamp(24px, 6vw, 48px);
+}
+
+.card {
+  padding: 24px;
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+.page-grid,
+.bank-layout {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.page-grid .card:first-child,
+.bank-layout .card:first-child {
+  grid-column: 1 / -1;
+}
+
+.filter-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+label,
+.import-control {
+  display: grid;
+  gap: 8px;
+}
+
+.import-control {
+  grid-template-columns: auto 1fr;
+  align-items: center;
+}
+
+input,
+select {
+  min-height: 44px;
+  border: 1px solid #b9ccc7;
+  border-radius: 8px;
+  padding: 8px 12px;
+  background: #ffffff;
+  color: #18323a;
+}
+
+.button {
+  min-height: 44px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+.button-primary {
+  background: #176b73;
+  color: #ffffff;
+}
+
+.button-secondary {
+  border-color: #176b73;
+  background: #ffffff;
+  color: #176b73;
+}
+
+.button-text {
+  background: transparent;
+  color: #176b73;
+}
+
+.button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.progress-track {
+  height: 8px;
+  margin: 16px 0;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #e5eeeb;
+}
+
+.progress-value {
+  width: 24%;
+  height: 100%;
+  background: #176b73;
+}
+
+.progress-one {
+  width: 20%;
+}
+
+.metric {
+  margin: 0;
+  color: #176b73;
+  font-size: 3rem;
+  font-weight: 800;
+}
+
+.iphone-tip {
+  border-top: 1px solid #dbe6e3;
+  padding-top: 16px;
+}
+
+.progress-label,
+.statement {
+  margin-bottom: 8px;
+}
+
+.choices {
+  display: grid;
+  gap: 8px;
+  margin: 16px 0;
+}
+
+.choice {
+  display: grid;
+  grid-template-columns: 32px 1fr auto;
+  align-items: center;
+  min-height: 52px;
+  border: 1px solid #b9ccc7;
+  border-radius: 8px;
+  background: #ffffff;
+  text-align: left;
+  cursor: pointer;
+}
+
+.choice[aria-pressed='true'] {
+  border: 2px solid #176b73;
+  background: #eef6f5;
+}
+
+.choice-struck {
+  color: #687a7f;
+  text-decoration: line-through;
+  opacity: 0.65;
+}
+
+.strike-button {
+  border: 0;
+  background: transparent;
+  color: #176b73;
+  cursor: pointer;
+}
+
+.answer-feedback {
+  border-left: 4px solid #27835c;
+  padding: 8px 16px 16px;
+  background: #edf7f1;
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.metrics div {
+  display: grid;
+  gap: 4px;
+}
+
+.metrics strong {
+  color: #176b73;
+  font-size: 2rem;
+}
+
+@media (max-width: 700px) {
+  .app-header {
+    align-items: flex-start;
+  }
+
+  .app-header nav {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+
+  .page-grid,
+  .bank-layout,
+  .filter-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .page-grid .card:first-child,
+  .bank-layout .card:first-child {
+    grid-column: auto;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color: #dcebea;
+    background: #10242a;
+  }
+
+  .app-header,
+  .opening-panel,
+  .card,
+  input,
+  select,
+  .choice,
+  .button-secondary {
+    border-color: #315159;
+    background: #18343b;
+  }
+
+  input,
+  select,
+  .choice {
+    color: #dcebea;
+  }
+
+  .choice[aria-pressed='true'] {
+    background: #244950;
+  }
+}

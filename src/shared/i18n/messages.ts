@@ -1,0 +1,62 @@
+export const messages = {
+  navigation: {
+    home: 'Início',
+    bank: 'Banca',
+    review: 'Revisão',
+  },
+  opening: {
+    title: 'Bem-vindo ao FixaApp',
+    nameLabel: 'Como você quer ser chamado?',
+    namePlaceholder: 'Seu nome',
+    importLabel: 'Importar um pacote fictício',
+    start: 'Começar a estudar',
+    iphoneTitle: 'No iPhone',
+    iphoneText:
+      'No Safari, abra Compartilhar e escolha Adicionar à Tela de Início.',
+  },
+  home: {
+    title: 'Continuar estudo',
+    progress: 'Você concluiu 24% desta sessão',
+    continue: 'Continuar',
+    accuracy: 'Acerto geral',
+    accuracyValue: '72%',
+    errors: 'Ver caderno de erros',
+  },
+  bank: {
+    title: 'Banca de questões',
+    cycle: 'Ciclo',
+    subject: 'Disciplina',
+    topic: 'Assunto',
+    source: 'Fonte',
+    difficulty: 'Dificuldade',
+    status: 'Status',
+    all: 'Todos',
+    result: '5 questões encontradas',
+    start: 'Resolver questões',
+  },
+  solve: {
+    title: 'Resolução',
+    progress: 'Questão 1 de 5',
+    statement:
+      'Qual estrutura participa da formação da barreira hematoencefálica?',
+    choices: ['Astrócito', 'Micróglia', 'Oligodendrócito', 'Neurônio'],
+    answer: 'Responder',
+    correct: 'Correto',
+    explanation:
+      'Os astrócitos ajudam a formar e manter a barreira hematoencefálica.',
+    finish: 'Finalizar revisão',
+  },
+  review: {
+    title: 'Revisão e desempenho',
+    saved: 'Questões salvas',
+    savedValue: '12',
+    errors: 'Erros para revisar',
+    errorsValue: '8',
+    performance: 'Acerto por disciplina',
+    anatomy: 'Anatomia',
+    anatomyValue: '78%',
+    physiology: 'Fisiologia',
+    physiologyValue: '69%',
+    solveErrors: 'Revisar erros',
+  },
+} as const;
