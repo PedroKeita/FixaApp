@@ -3,6 +3,7 @@ export const messages = {
     home: 'Início',
     bank: 'Banca',
     review: 'Revisão',
+    authoring: 'Cadastro',
   },
   opening: {
     title: 'Bem-vindo ao FixaApp',

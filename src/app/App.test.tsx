@@ -39,4 +39,31 @@ describe('App', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Responder' }));
     expect(screen.getByText('Correto')).toBeVisible();
   });
+
+  it('permite cadastrar uma questão pessoal como rascunho', () => {
+    window.localStorage.setItem('fixaapp-name', 'Ana');
+    render(<App />);
+    const navigation = screen.getByRole('navigation', {
+      name: 'Navegação principal',
+    });
+    fireEvent.click(
+      within(navigation).getByRole('button', { name: 'Cadastro' }),
+    );
+    fireEvent.change(screen.getByLabelText('Enunciado'), {
+      target: { value: 'Questão pessoal' },
+    });
+    fireEvent.change(screen.getByLabelText('Disciplina'), {
+      target: { value: 'Anatomia' },
+    });
+    fireEvent.change(screen.getByLabelText('Alternativa A'), {
+      target: { value: 'A' },
+    });
+    fireEvent.change(screen.getByLabelText('Alternativa B'), {
+      target: { value: 'B' },
+    });
+    fireEvent.click(screen.getByRole('button', { name: 'Salvar rascunho' }));
+    expect(
+      screen.getByText('Questão pessoal salva como rascunho.'),
+    ).toBeVisible();
+  });
 });

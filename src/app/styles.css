@@ -23,7 +23,8 @@ body {
 
 button,
 input,
-select {
+select,
+textarea {
   font: inherit;
 }
 
@@ -108,6 +109,27 @@ select {
   gap: 16px;
 }
 
+.form-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-bottom: 16px;
+}
+
+.form-grid label:first-child {
+  grid-column: 1 / -1;
+}
+
+textarea {
+  min-height: 96px;
+  resize: vertical;
+  border: 1px solid #b9ccc7;
+  border-radius: 8px;
+  padding: 8px 12px;
+  background: #ffffff;
+  color: #18323a;
+}
+
 label,
 .import-control {
   display: grid;
@@ -120,7 +142,8 @@ label,
 }
 
 input,
-select {
+select,
+textarea {
   min-height: 44px;
   border: 1px solid #b9ccc7;
   border-radius: 8px;
@@ -268,6 +291,10 @@ select {
     grid-template-columns: 1fr;
   }
 
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
   .page-grid .card:first-child,
   .bank-layout .card:first-child {
     grid-column: auto;
@@ -285,6 +312,7 @@ select {
   .card,
   input,
   select,
+  textarea,
   .choice,
   .button-secondary {
     border-color: #315159;
@@ -293,6 +321,7 @@ select {
 
   input,
   select,
+  textarea,
   .choice {
     color: #dcebea;
   }
