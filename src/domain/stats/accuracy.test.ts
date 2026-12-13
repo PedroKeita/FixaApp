@@ -25,6 +25,9 @@ const questions: readonly Question[] = [
 
 const attempts: readonly Attempt[] = [
   {
+    id: 't1',
+    confidence: 'sure',
+    errorReason: null,
     questionId: 'q1',
     choiceId: 'a',
     isCorrect: true,
@@ -32,6 +35,9 @@ const attempts: readonly Attempt[] = [
     answeredAt: '2026-12-12',
   },
   {
+    id: 't2',
+    confidence: 'sure',
+    errorReason: null,
     questionId: 'q1',
     choiceId: 'b',
     isCorrect: false,

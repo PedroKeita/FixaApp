@@ -25,17 +25,20 @@ export function validateQuestion(value: unknown): Question {
   const requiredStrings = [
     'id',
     'statement',
-    'explanation',
-    'reference',
     'cycle',
     'subject',
-    'topic',
     'source',
     'difficulty',
   ];
   for (const field of requiredStrings) {
     if (!isString(value[field]) || value[field].trim() === '') {
       throw new PackageValidationError(`Campo obrigatório inválido: ${field}.`);
+    }
+  }
+
+  for (const field of ['explanation', 'reference', 'topic']) {
+    if (!isString(value[field])) {
+      throw new PackageValidationError(`Campo de texto inválido: ${field}.`);
     }
   }
 

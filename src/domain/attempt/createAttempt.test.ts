@@ -23,20 +23,31 @@ const question: Question = {
   origin: 'personal',
 };
 
+function input(choiceId: string, struckChoiceIds: string[] = []) {
+  return {
+    id: 't1',
+    choiceId,
+    struckChoiceIds,
+    answeredAt: '2026-12-12',
+    confidence: 'sure' as const,
+  };
+}
+
 describe('createAttempt', () => {
-  it('registra uma resposta correta', () => {
-    const attempt = createAttempt(question, 'b', ['a'], '2026-12-12');
+  it('registra uma resposta correta com confiança', () => {
+    const attempt = createAttempt(question, input('b', ['a']));
     expect(attempt.isCorrect).toBe(true);
     expect(attempt.struckChoiceIds).toEqual(['a']);
+    expect(attempt.confidence).toBe('sure');
+    expect(attempt.errorReason).toBeNull();
   });
 
   it('registra uma resposta incorreta', () => {
-    const attempt = createAttempt(question, 'a', [], '2026-12-12');
-    expect(attempt.isCorrect).toBe(false);
+    expect(createAttempt(question, input('a')).isCorrect).toBe(false);
   });
 
   it('não altera o gabarito da questão', () => {
-    createAttempt(question, 'b', [], '2026-12-12');
+    createAttempt(question, input('b'));
     expect(question.correctChoiceId).toBe('b');
   });
 });

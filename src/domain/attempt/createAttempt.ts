@@ -1,6 +1,14 @@
 import type { ChoiceId, Question } from '../question/Question';
-import type { Attempt } from './Attempt';
+import type { Attempt, Confidence } from './Attempt';
 import { isCorrectAnswer } from '../question/answer';
+
+export interface AttemptInput {
+  id: string;
+  choiceId: ChoiceId;
+  struckChoiceIds: readonly ChoiceId[];
+  answeredAt: string;
+  confidence: Confidence | null;
+}
 
 /**
  * Cria uma tentativa a partir de uma decisão confirmada pelo aluno.
@@ -11,15 +19,16 @@ import { isCorrectAnswer } from '../question/answer';
  */
 export function createAttempt(
   question: Question,
-  choiceId: ChoiceId,
-  struckChoiceIds: readonly ChoiceId[],
-  answeredAt: string,
+  input: AttemptInput,
 ): Attempt {
   return {
+    id: input.id,
     questionId: question.id,
-    choiceId,
-    isCorrect: isCorrectAnswer(question, choiceId),
-    struckChoiceIds: [...struckChoiceIds],
-    answeredAt,
+    choiceId: input.choiceId,
+    isCorrect: isCorrectAnswer(question, input.choiceId),
+    struckChoiceIds: [...input.struckChoiceIds],
+    answeredAt: input.answeredAt,
+    confidence: input.confidence,
+    errorReason: null,
   };
 }

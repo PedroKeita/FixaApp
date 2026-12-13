@@ -1,0 +1,122 @@
+/* Resultado da sessão */
+.summary {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.summary-hero {
+  display: grid;
+  gap: var(--space-3);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  background:
+    linear-gradient(135deg, var(--accent-soft), transparent 70%), var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.summary-hero h1 {
+  font-size: var(--text-sm);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.summary-score {
+  font-family: var(--font-reading);
+  font-size: var(--text-hero);
+  line-height: 1.1;
+}
+
+.summary-list,
+.notebook-list {
+  display: grid;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.summary-item,
+.notebook-item {
+  display: grid;
+  gap: var(--space-3);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--success);
+  border-radius: var(--radius-sm);
+  padding: var(--space-4);
+  background: var(--surface);
+}
+
+.summary-item.is-wrong,
+.notebook-item {
+  border-left-color: var(--danger);
+}
+
+.summary-item summary {
+  display: grid;
+  grid-template-columns: 24px 1fr;
+  gap: var(--space-2);
+  cursor: pointer;
+}
+
+.summary-item details[open] > p {
+  margin-top: var(--space-3);
+  color: var(--ink-soft);
+}
+
+.summary-mark {
+  font-weight: 700;
+  color: var(--success);
+}
+
+.is-wrong .summary-mark {
+  color: var(--danger);
+}
+
+.summary-statement {
+  font-family: var(--font-reading);
+}
+
+.notebook-statement {
+  font-family: var(--font-reading);
+  font-size: var(--text-lg);
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.notebook-answer {
+  font-weight: 600;
+  color: var(--success);
+}
+
+@media print {
+  .no-print,
+  .sidebar,
+  .note-field textarea:placeholder-shown {
+    display: none !important;
+  }
+
+  html,
+  .card,
+  .notebook-item {
+    background: #fff;
+    color: #000;
+    box-shadow: none;
+  }
+
+  .app-shell .app-main {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  .notebook-item {
+    break-inside: avoid;
+  }
+
+  .note-field textarea {
+    border: 0;
+    padding: 0;
+    resize: none;
+  }
+}

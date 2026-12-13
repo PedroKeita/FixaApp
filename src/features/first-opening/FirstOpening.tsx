@@ -1,47 +1,47 @@
-import { useState } from 'react';
+import { useState, type FormEvent } from 'react';
 import { messages } from '../../shared/i18n/messages';
 import { Button } from '../../shared/ui/Button';
 
 interface FirstOpeningProps {
-  onStart: () => void;
+  /** `tryNow` abre direto uma sessão curta com questões de exemplo. */
+  onStart: (name: string, tryNow: boolean) => void;
 }
 
 export function FirstOpening({ onStart }: FirstOpeningProps) {
+  const t = messages.opening;
   const [name, setName] = useState('');
-  const [imported, setImported] = useState(false);
+  const finalName = name.trim() || 'Estudante';
 
-  function start() {
-    window.localStorage.setItem('fixaapp-name', name || 'Estudante');
-    onStart();
+  function submit(event: FormEvent) {
+    event.preventDefault();
+    onStart(finalName, true);
   }
 
   return (
     <main className="opening">
-      <section className="opening-panel">
-        <p className="brand">FixaApp</p>
-        <h1>{messages.opening.title}</h1>
-        <label htmlFor="student-name">{messages.opening.nameLabel}</label>
+      <form className="opening-panel" onSubmit={submit}>
+        <p className="brand">
+          Fixa<span>App</span>
+        </p>
+        <h1>{t.title}</h1>
+        <p className="opening-subtitle">{t.subtitle}</p>
+        <label htmlFor="student-name">{t.nameLabel}</label>
         <input
           id="student-name"
           value={name}
-          placeholder={messages.opening.namePlaceholder}
+          autoComplete="given-name"
+          placeholder={t.namePlaceholder}
           onChange={(event) => setName(event.target.value)}
         />
-        <label className="import-control">
-          <input
-            type="checkbox"
-            checked={imported}
-            onChange={(event) => setImported(event.target.checked)}
-          />
-          {messages.opening.importLabel}
-        </label>
-        {imported && <p role="status">Pacote fictício pronto para importar.</p>}
-        <Button onClick={start}>{messages.opening.start}</Button>
+        <Button type="submit">{t.tryNow}</Button>
+        <Button variant="text" onClick={() => onStart(finalName, false)}>
+          {t.skip}
+        </Button>
         <aside className="iphone-tip">
-          <strong>{messages.opening.iphoneTitle}</strong>
-          <p>{messages.opening.iphoneText}</p>
+          <strong>{t.iphoneTitle}</strong>
+          <p>{t.iphoneText}</p>
         </aside>
-      </section>
+      </form>
     </main>
   );
 }
