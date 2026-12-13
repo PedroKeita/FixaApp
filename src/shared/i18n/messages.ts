@@ -1,4 +1,5 @@
 import type { Confidence, ErrorReason } from '../../domain/attempt/Attempt';
+import { authoringMessages, backupReminderMessages } from './authoringMessages';
 
 export const messages = {
   navigation: {
@@ -41,6 +42,11 @@ export const messages = {
     accuracy: 'Acerto geral',
     answered: 'Respondidas',
     openBank: 'Montar sessão na banca',
+    resumeTitle: 'Sessão em andamento',
+    resumeText: (answered: number, total: number) =>
+      `Você parou na questão ${answered + 1} de ${total}.`,
+    resume: 'Continuar de onde parei',
+    discard: 'Descartar',
   },
   bank: {
     title: 'Banca de questões',
@@ -137,44 +143,8 @@ export const messages = {
     calibrationHint:
       'Se o acerto com "certeza" for baixo, você está confiante demais em algum tema.',
   },
-  authoring: {
-    formTitle: 'Nova questão',
-    statement: 'Enunciado',
-    subject: 'Disciplina',
-    topic: 'Assunto',
-    cycle: 'Ciclo / semestre',
-    source: 'Fonte',
-    choice: (letter: string) => `Alternativa ${letter}`,
-    correctLabel: (letter: string) => `Marcar ${letter} como correta`,
-    addChoice: 'Adicionar alternativa',
-    removeChoice: (letter: string) => `Remover alternativa ${letter}`,
-    explanation: 'Explicação',
-    reference: 'Referência',
-    save: 'Salvar questão',
-    required: 'Preencha enunciado, disciplina e pelo menos duas alternativas.',
-    savedPublished: 'Questão salva e pronta para resolver.',
-    savedDraft:
-      'Questão salva como rascunho: marque o gabarito para resolvê-la.',
-    importTitle: 'Importar planilha ou pacote',
-    importText: 'Arquivos CSV ou JSON de pacote.',
-    imported: (count: number) => `${count} questões importadas.`,
-    duplicates: (ids: string) =>
-      `Importação cancelada: IDs já existentes ou repetidos (${ids}).`,
-    backupTitle: 'Backup',
-    backupText:
-      'Seus dados ficam só neste aparelho. Faça backup com frequência e use-o para levar o estudo a outro aparelho.',
-    createBackup: 'Baixar backup',
-    mergeBackup: 'Juntar backup',
-    replaceBackup: 'Substituir por backup',
-    confirmReplace: (questions: number, attempts: number) =>
-      `Isso substitui todos os dados deste aparelho por ${questions} questões e ${attempts} respostas. Continuar?`,
-    restored: 'Backup restaurado.',
-    merged: (questions: number, attempts: number, conflicts: number) =>
-      `Backup juntado: ${questions} questões e ${attempts} respostas novas.` +
-      (conflicts
-        ? ` ${conflicts} questões com mesmo ID mantiveram a versão deste aparelho.`
-        : ''),
-  },
+  authoring: authoringMessages,
+  backupReminder: backupReminderMessages,
   confidence: {
     sure: 'Certeza',
     unsure: 'Dúvida',
@@ -186,8 +156,9 @@ export const messages = {
     misread: 'Li errado / desatenção',
     guess: 'Chutei',
   } satisfies Record<ErrorReason, string>,
-  dataProblems: 'Alguns dados salvos estavam corrompidos e foram ignorados:',
+  dataProblems: 'Atenção aos seus dados:',
   dismiss: 'Entendi',
+  loading: 'Carregando seus dados…',
 } as const;
 
 export function choiceLetter(index: number): string {

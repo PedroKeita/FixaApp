@@ -2,7 +2,25 @@ import type { Question } from '../question/Question';
 import { validateQuestion } from './validateQuestion';
 import { PackageValidationError } from './ValidationError';
 
-function parseCsvRows(content: string): string[][] {
+/** Excel em português usa `;`; detecta pelo cabeçalho, fora de aspas. */
+export function detectDelimiter(content: string): ',' | ';' {
+  const header = content.split(/\r?\n/, 1)[0] ?? '';
+  let commas = 0;
+  let semicolons = 0;
+  let quoted = false;
+  for (const character of header) {
+    if (character === '"') {
+      quoted = !quoted;
+    } else if (!quoted && character === ',') {
+      commas += 1;
+    } else if (!quoted && character === ';') {
+      semicolons += 1;
+    }
+  }
+  return semicolons > commas ? ';' : ',';
+}
+
+function parseCsvRows(content: string, delimiter: string): string[][] {
   const rows: string[][] = [];
   let row: string[] = [];
   let value = '';
@@ -17,7 +35,7 @@ function parseCsvRows(content: string): string[][] {
       } else {
         quoted = !quoted;
       }
-    } else if (character === ',' && !quoted) {
+    } else if (character === delimiter && !quoted) {
       row.push(value);
       value = '';
     } else if ((character === '\n' || character === '\r') && !quoted) {
@@ -53,7 +71,8 @@ function parseCsvRows(content: string): string[][] {
  * Retorna [`PackageValidationError`] quando cabeçalhos ou linhas são inválidos.
  */
 export function parseSpreadsheet(content: string): Question[] {
-  const rows = parseCsvRows(content);
+  const text = content.replace(/^\uFEFF/, '');
+  const rows = parseCsvRows(text, detectDelimiter(text));
   if (rows.length < 2) {
     throw new PackageValidationError(
       'A planilha precisa ter cabeçalho e linhas.',
@@ -65,7 +84,8 @@ export function parseSpreadsheet(content: string): Question[] {
     const data = Object.fromEntries(
       headers.map((header, index) => [header, row[index] ?? '']),
     );
-    const year = data.year?.trim() === '' ? null : Number(data.year);
+    const yearText = data.year?.trim() ?? '';
+    const year = yearText === '' ? null : Number(yearText);
     try {
       return validateQuestion({
         id: data.id,
@@ -76,6 +96,7 @@ export function parseSpreadsheet(content: string): Question[] {
           { id: 'b', text: data.choice_b },
           { id: 'c', text: data.choice_c },
           { id: 'd', text: data.choice_d },
+          { id: 'e', text: data.choice_e },
         ].filter((choice) => choice.text?.trim()),
         correctChoiceId:
           data.correctChoiceId?.trim() === '' ? null : data.correctChoiceId,

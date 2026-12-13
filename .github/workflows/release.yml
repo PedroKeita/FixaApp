@@ -1,5 +1,9 @@
 name: Release
 
+# Ao enviar uma tag v* (ex.: v0.2.0), gera os instaladores Windows (NSIS e MSI)
+# em um runner com MSVC já instalado e cria uma Release em rascunho para revisão.
+# Os binários não são assinados: o Windows SmartScreen vai mostrar um aviso.
+
 on:
   push:
     tags:
@@ -21,9 +25,22 @@ jobs:
           node-version: 24
           cache: pnpm
       - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri
       - run: pnpm install --frozen-lockfile
-      - run: pnpm build
-      - run: pnpm tauri:build:windows
+      - uses: tauri-apps/tauri-action@v0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          tagName: ${{ github.ref_name }}
+          releaseName: FixaApp ${{ github.ref_name }}
+          releaseBody: |
+            Instaladores para Windows. Veja PILOTO_WINDOWS.md para o roteiro de teste.
+            Binários ainda sem assinatura: o Windows pode exibir um aviso do SmartScreen.
+          releaseDraft: true
+          prerelease: true
+          args: --bundles nsis,msi
       - uses: actions/upload-artifact@v4
         with:
           name: fixaapp-windows

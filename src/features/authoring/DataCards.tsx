@@ -4,28 +4,20 @@ import {
   parseBackup,
   type AppData,
 } from '../../domain/package/backup';
-import { duplicateIds, mergeData } from '../../domain/package/mergeData';
+import { duplicateIds, mergeData } from '../../domain/data/mergeData';
 import { parsePackage } from '../../domain/package/parsePackage';
 import { parseSpreadsheet } from '../../domain/package/parseSpreadsheet';
 import { localDayKey } from '../../domain/goals/dailyGoal';
 import { messages } from '../../shared/i18n/messages';
 import { Button } from '../../shared/ui/Button';
 import { Card } from '../../shared/ui/Card';
+import { downloadText } from '../../shared/download';
+import { decodeText } from '../../domain/package/decodeText';
 
 interface DataCardsProps {
   data: AppData;
   onReplace: (data: AppData) => void;
-}
-
-function downloadFile(content: string, name: string) {
-  const url = URL.createObjectURL(
-    new Blob([content], { type: 'application/json' }),
-  );
-  const link = document.createElement('a');
-  link.href = url;
-  link.download = name;
-  link.click();
-  URL.revokeObjectURL(url);
+  onBackupDone: () => void;
 }
 
 async function readFile(
@@ -37,7 +29,7 @@ async function readFile(
 }
 
 /** Importação de pacotes e backup (baixar, juntar ou substituir). */
-export function DataCards({ data, onReplace }: DataCardsProps) {
+export function DataCards({ data, onReplace, onBackupDone }: DataCardsProps) {
   const t = messages.authoring;
   const [status, setStatus] = useState('');
 
@@ -57,7 +49,7 @@ export function DataCards({ data, onReplace }: DataCardsProps) {
   }
 
   async function importPackage(file: File): Promise<string> {
-    const content = await file.text();
+    const content = decodeText(await file.arrayBuffer());
     const imported = file.name.toLowerCase().endsWith('.csv')
       ? parseSpreadsheet(content)
       : parsePackage(content);
@@ -115,12 +107,13 @@ export function DataCards({ data, onReplace }: DataCardsProps) {
         <p>{t.backupText}</p>
         <div className="actions">
           <Button
-            onClick={() =>
-              downloadFile(
+            onClick={() => {
+              downloadText(
                 createBackup(data),
                 `fixaapp-backup-${localDayKey(new Date())}.json`,
-              )
-            }
+              );
+              onBackupDone();
+            }}
           >
             {t.createBackup}
           </Button>

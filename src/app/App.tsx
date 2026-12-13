@@ -1,65 +1,77 @@
 import { useState } from 'react';
 import type { SessionMode } from '../domain/attempt/Attempt';
+import { createBackup } from '../domain/package/backup';
+import { backupStatus } from '../domain/data/backupReminder';
+import * as edit from '../domain/data/editData';
+import { localDayKey } from '../domain/goals/dailyGoal';
 import type { Question } from '../domain/question/Question';
 import { buildSession, isAnswerable } from '../domain/question/session';
 import { dueReviews } from '../domain/review/spacedReview';
-import { Authoring } from '../features/authoring/Authoring';
-import { Bank } from '../features/bank/Bank';
 import { FirstOpening } from '../features/first-opening/FirstOpening';
-import { Home } from '../features/home/Home';
-import { Notebook } from '../features/review/Notebook';
-import { Performance } from '../features/review/Performance';
 import { Solve } from '../features/solve/Solve';
+import { downloadText } from '../shared/download';
 import { messages } from '../shared/i18n/messages';
-import { Button } from '../shared/ui/Button';
-import { STORAGE_KEYS } from '../storage/local/localAppData';
+import { openAppStore, type OpenedStore } from '../storage/openAppStore';
+import { DataAlert } from '../shared/ui/DataAlert';
 import { Navigation, type Screen } from './Navigation';
-import { useAppData } from './useAppData';
+import { ScreenView } from './ScreenView';
+import { useAppData, type AppDataStore } from './useAppData';
+import { useStudySession } from './useStudySession';
 import './styles/index.css';
 
 const SAMPLE_SESSION_SIZE = 3;
 const QUICK_SESSION_SIZE = 10;
 
-interface Session {
-  id: number;
-  questions: readonly Question[];
-  mode: SessionMode;
-  returnTo: Screen;
+interface AppProps {
+  /** Permite aos testes injetar o armazenamento. */
+  openStore?: () => Promise<OpenedStore>;
 }
 
-export function App() {
-  const store = useAppData();
+export function App({ openStore = openAppStore }: AppProps) {
+  const store = useAppData(openStore);
+  if (!store) {
+    return (
+      <main className="loading" aria-busy="true">
+        <p className="brand">
+          Fixa<span>App</span>
+        </p>
+        <p>{messages.loading}</p>
+      </main>
+    );
+  }
+  return <LoadedApp store={store} />;
+}
+
+function LoadedApp({ store }: { store: AppDataStore }) {
   const { data } = store;
-  const [name, setName] = useState(() =>
-    window.localStorage.getItem(STORAGE_KEYS.name),
-  );
   const [screen, setScreen] = useState<Screen>('home');
-  const [session, setSession] = useState<Session | null>(null);
+  const study = useStudySession(store);
   const now = new Date();
-  const due = dueReviews(data.attempts, now);
   const byId = new Map(
     data.questions.map((question) => [question.id, question]),
   );
-
-  function start(questions: readonly Question[], mode: SessionMode = 'study') {
-    setSession({ id: Date.now(), questions, mode, returnTo: screen });
-  }
-
-  function quickQuestions() {
-    return buildSession(
+  const dueQuestions = dueReviews(data.attempts, now)
+    .map((item) => byId.get(item.questionId))
+    .filter((question): question is Question => question !== undefined);
+  const start = (questions: readonly Question[], mode: SessionMode = 'study') =>
+    study.start(questions, mode, screen);
+  const quickQuestions = () =>
+    buildSession(
       data.questions,
       data.attempts,
       { progress: 'unanswered', order: 'random', limit: QUICK_SESSION_SIZE },
       Math.random,
     );
-  }
+  const backupNow = () => {
+    downloadText(createBackup(data), `fixaapp-backup-${localDayKey(now)}.json`);
+    store.markBackup();
+  };
 
-  if (name === null) {
+  if (store.name === null) {
     return (
       <FirstOpening
         onStart={(chosen, tryNow) => {
-          window.localStorage.setItem(STORAGE_KEYS.name, chosen);
-          setName(chosen);
+          store.setName(chosen);
           if (tryNow) {
             start(
               data.questions.filter(isAnswerable).slice(0, SAMPLE_SESSION_SIZE),
@@ -70,13 +82,10 @@ export function App() {
     );
   }
 
-  const dueQuestions = due
-    .map((item) => byId.get(item.questionId))
-    .filter((question): question is Question => question !== undefined);
-
+  const active = study.active;
   return (
-    <div className={`app-shell${session ? ' is-focus' : ''}`}>
-      {!session && (
+    <div className={`app-shell${active ? ' is-focus' : ''}`}>
+      {!active && (
         <Navigation
           current={screen}
           dueCount={dueQuestions.length}
@@ -84,90 +93,51 @@ export function App() {
         />
       )}
       <main className="app-main">
-        {store.problems.length > 0 && (
-          <div className="alert" role="alert">
-            <p>{messages.dataProblems}</p>
-            <ul>
-              {store.problems.map((problem) => (
-                <li key={problem}>{problem}</li>
-              ))}
-            </ul>
-            <Button variant="secondary" onClick={store.dismissProblems}>
-              {messages.dismiss}
-            </Button>
-          </div>
-        )}
-        {session ? (
+        <DataAlert
+          problems={store.problems}
+          onDismiss={store.dismissProblems}
+        />
+        {active ? (
           <Solve
-            key={session.id}
-            questions={session.questions}
-            mode={session.mode}
+            key={active.id}
+            questions={active.questions}
+            mode={active.mode}
+            initialIndex={active.initialIndex}
+            initialAttempts={active.initialAttempts}
             savedQuestionIds={data.savedQuestionIds}
             notes={data.notes}
-            onAttempt={store.addAttempt}
-            onReason={store.setErrorReason}
-            onToggleSaved={store.toggleSaved}
-            onNote={store.setNote}
+            onAttempt={(attempt) =>
+              store.update((d) => edit.addAttempt(d, attempt))
+            }
+            onReason={(id, reason) =>
+              store.update((d) => edit.setErrorReason(d, id, reason))
+            }
+            onToggleSaved={(id) => store.update((d) => edit.toggleSaved(d, id))}
+            onNote={(id, text) =>
+              store.update((d) => edit.setNote(d, id, text))
+            }
+            onProgress={study.progress}
             onRedo={(questions) => start(questions, 'study')}
-            onExit={() => {
-              setScreen(session.returnTo);
-              setSession(null);
-            }}
+            onExit={() => setScreen(study.exit() ?? 'home')}
           />
         ) : (
-          renderScreen()
+          <ScreenView
+            screen={screen}
+            store={store}
+            dueQuestions={dueQuestions}
+            now={now}
+            backup={backupStatus(store.lastBackupAt, data.attempts.length, now)}
+            resumable={study.resumable}
+            unansweredCount={quickQuestions().length}
+            onStart={start}
+            onQuickStart={() => start(quickQuestions())}
+            onResume={() => study.resume(screen)}
+            onDiscardSession={study.discard}
+            onBackup={backupNow}
+            onNavigate={setScreen}
+          />
         )}
       </main>
     </div>
   );
-
-  function renderScreen() {
-    switch (screen) {
-      case 'bank':
-        return (
-          <Bank
-            questions={data.questions}
-            attempts={data.attempts}
-            onStart={start}
-          />
-        );
-      case 'notebook':
-        return (
-          <Notebook
-            questions={data.questions}
-            attempts={data.attempts}
-            savedQuestionIds={data.savedQuestionIds}
-            notes={data.notes}
-            onNote={store.setNote}
-            onToggleSaved={store.toggleSaved}
-            onSolve={(questions) => start(questions.filter(isAnswerable))}
-          />
-        );
-      case 'performance':
-        return (
-          <Performance
-            attempts={data.attempts}
-            questions={data.questions}
-            dueCount={dueQuestions.length}
-          />
-        );
-      case 'authoring':
-        return <Authoring data={data} onReplace={store.replaceAll} />;
-      default:
-        return (
-          <Home
-            name={name ?? ''}
-            attempts={data.attempts}
-            dailyGoal={data.dailyGoal}
-            dueCount={dueQuestions.length}
-            unansweredCount={quickQuestions().length}
-            now={now}
-            onGoal={store.setDailyGoal}
-            onReview={() => start(dueQuestions)}
-            onQuickStart={() => start(quickQuestions())}
-            onOpenBank={() => setScreen('bank')}
-          />
-        );
-    }
-  }
 }

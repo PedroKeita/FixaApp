@@ -1,78 +1,107 @@
-import { useCallback, useState } from 'react';
-import type { Attempt, ErrorReason } from '../domain/attempt/Attempt';
+import { useEffect, useRef, useState } from 'react';
+import type { SavedSession } from '../domain/attempt/savedSession';
 import type { AppData } from '../domain/package/backup';
-import type { Question } from '../domain/question/Question';
-import { loadAppData, saveField } from '../storage/local/localAppData';
+import {
+  loadState,
+  saveData,
+  saveLastBackup,
+  saveName,
+  saveSession,
+  type StoredState,
+} from '../storage/appDataRepository';
+import {
+  requestPersistentStorage,
+  type OpenedStore,
+} from '../storage/openAppStore';
+import type { KeyValueStore } from '../storage/ports/KeyValueStore';
 import { sampleQuestions } from './sampleQuestions';
 
-export interface AppDataActions {
-  data: AppData;
+const SAVE_ERROR =
+  'Não foi possível salvar no aparelho. Faça um backup agora para não perder dados.';
+
+export interface AppDataStore extends StoredState {
   problems: string[];
+  /** `true` quando o navegador prometeu não apagar os dados sozinho. */
+  isPersistent: boolean;
   dismissProblems: () => void;
-  setQuestions: (questions: readonly Question[]) => void;
-  addAttempt: (attempt: Attempt) => void;
-  setErrorReason: (attemptId: string, reason: ErrorReason | null) => void;
-  toggleSaved: (questionId: string) => void;
-  setNote: (questionId: string, text: string) => void;
-  setDailyGoal: (goal: number) => void;
-  replaceAll: (data: AppData) => void;
+  /** Aplica uma transformação pura aos dados e grava só os campos alterados. */
+  update: (change: (data: AppData) => Partial<AppData>) => void;
+  setName: (name: string) => void;
+  setSession: (session: SavedSession | null) => void;
+  markBackup: () => void;
 }
 
-/** Estado dos dados do aluno, sempre validado na leitura e gravado a cada mudança. */
-export function useAppData(): AppDataActions {
-  const [initial] = useState(() =>
-    loadAppData(window.localStorage, sampleQuestions),
-  );
-  const [data, setData] = useState<AppData>(initial.data);
-  const [problems, setProblems] = useState<string[]>(initial.problems);
+/** Carrega os dados do armazenamento escolhido e grava cada mudança. */
+export function useAppData(
+  openStore: () => Promise<OpenedStore>,
+): AppDataStore | null {
+  const storeRef = useRef<KeyValueStore | null>(null);
+  const stateRef = useRef<StoredState | null>(null);
+  const queueRef = useRef<Promise<void>>(Promise.resolve());
+  const [state, setState] = useState<StoredState | null>(null);
+  const [problems, setProblems] = useState<string[]>([]);
+  const [isPersistent, setPersistent] = useState(false);
+  // Abre o armazenamento uma única vez, mesmo que o pai recrie a função.
+  const openRef = useRef(openStore);
 
-  const update = useCallback(
-    <K extends keyof AppData>(
-      field: K,
-      next: (value: AppData[K]) => AppData[K],
-    ) => {
-      setData((current) => {
-        const value = next(current[field]);
-        const error = saveField(window.localStorage, field, value);
-        if (error) {
-          setProblems((list) => [...new Set([...list, error])]);
-        }
-        return { ...current, [field]: value };
-      });
-    },
-    [],
-  );
+  useEffect(() => {
+    let active = true;
+    void (async () => {
+      const opened = await openRef.current();
+      const loaded = await loadState(opened.store, sampleQuestions);
+      if (!active) {
+        return;
+      }
+      storeRef.current = opened.store;
+      stateRef.current = loaded.state;
+      setState(loaded.state);
+      setProblems([...opened.warnings, ...loaded.problems]);
+      setPersistent(await requestPersistentStorage());
+    })();
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  if (!state) {
+    return null;
+  }
+
+  function commit(
+    next: Partial<StoredState>,
+    write: (store: KeyValueStore) => Promise<void>,
+  ) {
+    const merged = { ...(stateRef.current as StoredState), ...next };
+    stateRef.current = merged;
+    setState(merged);
+    const store = storeRef.current;
+    if (store) {
+      queueRef.current = queueRef.current
+        .then(() => write(store))
+        .catch(() =>
+          setProblems((list) => [...new Set([...list, SAVE_ERROR])]),
+        );
+    }
+  }
 
   return {
-    data,
+    ...state,
     problems,
+    isPersistent,
     dismissProblems: () => setProblems([]),
-    setQuestions: (questions) => update('questions', () => [...questions]),
-    addAttempt: (attempt) => update('attempts', (list) => [...list, attempt]),
-    setErrorReason: (attemptId, reason) =>
-      update('attempts', (list) =>
-        list.map((item) =>
-          item.id === attemptId ? { ...item, errorReason: reason } : item,
-        ),
-      ),
-    toggleSaved: (questionId) =>
-      update('savedQuestionIds', (list) =>
-        list.includes(questionId)
-          ? list.filter((id) => id !== questionId)
-          : [...list, questionId],
-      ),
-    setNote: (questionId, text) =>
-      update('notes', (notes) => {
-        const rest = Object.fromEntries(
-          Object.entries(notes).filter(([id]) => id !== questionId),
-        );
-        return text.trim() ? { ...rest, [questionId]: text } : rest;
-      }),
-    setDailyGoal: (goal) => update('dailyGoal', () => goal),
-    replaceAll: (next) => {
-      (Object.keys(next) as (keyof AppData)[]).forEach((field) =>
-        update(field, () => next[field] as never),
+    update: (change) => {
+      const current = stateRef.current as StoredState;
+      const patch = change(current.data);
+      commit({ data: { ...current.data, ...patch } }, (store) =>
+        saveData(store, patch),
       );
+    },
+    setName: (name) => commit({ name }, (store) => saveName(store, name)),
+    setSession: (session) =>
+      commit({ session }, (store) => saveSession(store, session)),
+    markBackup: () => {
+      const at = new Date().toISOString();
+      commit({ lastBackupAt: at }, (store) => saveLastBackup(store, at));
     },
   };
 }

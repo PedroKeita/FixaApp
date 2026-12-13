@@ -10,6 +10,8 @@ import { Button } from '../../shared/ui/Button';
 import { Card } from '../../shared/ui/Card';
 import { Icon } from '../../shared/ui/Icon';
 import { ProgressBar, Stat } from '../../shared/ui/Stat';
+import type { BackupStatus } from '../../domain/data/backupReminder';
+import { BackupReminder, ResumeCard } from './HomeCards';
 
 interface HomeProps {
   name: string;
@@ -22,6 +24,12 @@ interface HomeProps {
   onReview: () => void;
   onQuickStart: () => void;
   onOpenBank: () => void;
+  resumable: { answered: number; total: number } | null;
+  onResume: () => void;
+  onDiscardSession: () => void;
+  backup: BackupStatus;
+  isPersistent: boolean;
+  onBackup: () => void;
 }
 
 export function Home(props: HomeProps) {
@@ -34,6 +42,19 @@ export function Home(props: HomeProps) {
   return (
     <div className="home">
       <h1 className="page-title">{t.greeting(props.name)}</h1>
+      <BackupReminder
+        status={props.backup}
+        isPersistent={props.isPersistent}
+        onBackup={props.onBackup}
+      />
+      {props.resumable && (
+        <ResumeCard
+          answered={props.resumable.answered}
+          total={props.resumable.total}
+          onResume={props.onResume}
+          onDiscard={props.onDiscardSession}
+        />
+      )}
 
       <Card
         className={`goal-card${goalMet ? ' is-done' : ''}`}

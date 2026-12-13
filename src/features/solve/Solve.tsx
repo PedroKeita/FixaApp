@@ -10,10 +10,8 @@ import { getProgress } from '../../domain/attempt/progress';
 import type { ChoiceId, Question } from '../../domain/question/Question';
 import { messages } from '../../shared/i18n/messages';
 import { Button } from '../../shared/ui/Button';
-import { Icon } from '../../shared/ui/Icon';
-import { ProgressBar } from '../../shared/ui/Stat';
 import { AnswerFeedback } from './AnswerFeedback';
-import { ConfidenceBar } from './ConfidenceBar';
+import { ConfidenceBar, SolveHeader } from './SolveControls';
 import { ChoiceList } from './ChoiceList';
 import { SessionSummary } from './SessionSummary';
 import { useSolveKeyboard } from './useSolveKeyboard';
@@ -30,22 +28,34 @@ export interface SolveProps {
   onNote: (questionId: string, text: string) => void;
   onRedo: (questions: Question[]) => void;
   onExit: () => void;
+  /** Para retomar: posição inicial e tentativas já feitas nesta sessão. */
+  initialIndex?: number;
+  initialAttempts?: readonly Attempt[];
+  /** Avisa a próxima questão a responder; `null` quando a sessão terminou. */
+  onProgress?: (nextIndex: number | null, attemptIds: string[]) => void;
 }
 
 export function Solve(props: SolveProps) {
   const { questions, mode, savedQuestionIds, notes } = props;
-  const [index, setIndex] = useState(0);
+  const [index, setIndex] = useState(props.initialIndex ?? 0);
   const [selected, setSelected] = useState<ChoiceId | null>(null);
   const [struck, setStruck] = useState<ChoiceId[]>([]);
   const [current, setCurrent] = useState<Attempt | null>(null);
-  const [session, setSession] = useState<Attempt[]>([]);
+  const [session, setSession] = useState<Attempt[]>([
+    ...(props.initialAttempts ?? []),
+  ]);
   const [finished, setFinished] = useState(false);
   const question = questions[index];
   const isSaved = question ? savedQuestionIds.includes(question.id) : false;
 
+  function finish() {
+    setFinished(true);
+    props.onProgress?.(null, []);
+  }
+
   function advance() {
     if (index + 1 >= questions.length) {
-      setFinished(true);
+      finish();
       return;
     }
     setIndex(index + 1);
@@ -67,7 +77,13 @@ export function Solve(props: SolveProps) {
       confidence,
     });
     props.onAttempt(attempt);
-    setSession((list) => [...list, attempt]);
+    const nextSession = [...session, attempt];
+    setSession(nextSession);
+    const isLast = index + 1 >= questions.length;
+    props.onProgress?.(
+      isLast ? null : index + 1,
+      nextSession.map((item) => item.id),
+    );
     if (mode === 'exam') {
       advance();
     } else {
@@ -131,26 +147,12 @@ export function Solve(props: SolveProps) {
   const position = messages.solve.position(index + 1, questions.length);
   return (
     <article className="solve" {...swipe}>
-      <header className="solve-top">
-        <Button
-          variant="text"
-          onClick={() => (session.length ? setFinished(true) : props.onExit())}
-        >
-          <Icon name="close" size={18} /> {messages.solve.exit}
-        </Button>
-        <span className="solve-position">{position}</span>
-        <Button
-          variant="text"
-          aria-pressed={isSaved}
-          onClick={() => props.onToggleSaved(question.id)}
-        >
-          <Icon name="bookmark" size={18} />
-          {isSaved ? messages.solve.saved : messages.solve.save}
-        </Button>
-      </header>
-      <ProgressBar
-        value={getProgress(index, questions.length)}
-        label={position}
+      <SolveHeader
+        position={position}
+        progress={getProgress(index, questions.length)}
+        isSaved={isSaved}
+        onExit={() => (session.length ? finish() : props.onExit())}
+        onToggleSaved={() => props.onToggleSaved(question.id)}
       />
       <p className="solve-meta">
         {[question.subject, question.topic, question.source]

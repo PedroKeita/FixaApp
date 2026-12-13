@@ -15,7 +15,8 @@
     "tauri": "tauri",
     "tauri:dev": "tauri dev",
     "tauri:build": "tauri build",
-    "tauri:build:windows": "tauri build --bundles nsis,msi"
+    "tauri:build:windows": "tauri build --bundles nsis,msi",
+    "test:e2e": "playwright test"
   },
   "dependencies": {
     "@tauri-apps/api": "latest",
@@ -25,6 +26,7 @@
   },
   "devDependencies": {
     "@eslint/js": "latest",
+    "@playwright/test": "^1.66.0",
     "@tauri-apps/cli": "^2.13.0",
     "@testing-library/jest-dom": "latest",
     "@testing-library/react": "latest",
@@ -37,12 +39,15 @@
     "eslint-plugin-jsx-a11y": "latest",
     "eslint-plugin-react-hooks": "latest",
     "eslint-plugin-react-refresh": "latest",
-    "lefthook": "latest",
+    "fake-indexeddb": "^6.2.9",
     "jsdom": "^31.2.0",
+    "lefthook": "latest",
     "prettier": "latest",
     "typescript": "~6.0.3",
     "typescript-eslint": "latest",
     "vite": "latest",
-    "vitest": "latest"
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "latest",
+    "workbox-window": "^7.4.1"
   }
 }

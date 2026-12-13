@@ -194,3 +194,10 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* iPhone instalado: o conteúdo começa abaixo do entalhe. */
+@supports (padding: env(safe-area-inset-top)) {
+  .app-main {
+    padding-top: max(var(--space-6), env(safe-area-inset-top));
+  }
+}

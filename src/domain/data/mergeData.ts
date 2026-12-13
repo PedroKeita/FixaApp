@@ -1,4 +1,4 @@
-import type { AppData } from './backup';
+import type { AppData } from '../package/backup';
 
 export interface MergeResult {
   data: AppData;

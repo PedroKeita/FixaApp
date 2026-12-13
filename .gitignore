@@ -7,3 +7,7 @@ vite.config.js
 vite.config.d.ts
 src-tauri/target/
 *.local
+
+# Playwright
+playwright-report/
+test-results/

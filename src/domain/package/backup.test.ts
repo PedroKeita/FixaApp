@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import type { Attempt } from '../attempt/Attempt';
 import type { Question } from '../question/Question';
 import { createBackup, parseBackup, type AppData } from './backup';
-import { duplicateIds, mergeData } from './mergeData';
+import { duplicateIds, mergeData } from '../data/mergeData';
 
 const empty: AppData = {
   questions: [],
