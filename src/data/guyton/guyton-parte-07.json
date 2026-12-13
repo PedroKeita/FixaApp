@@ -1,0 +1,3376 @@
+[
+ {
+  "id": "guyton-p07-001",
+  "statement": "Um estudante de medicina de 25 anos de idade saudável participa de uma corrida beneficente de 10 km para a American Heart Association. Quais dos seguintes músculos esse estudante utiliza (contrai) durante a expiração?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Diafragma e músculos intercostais externos"
+   },
+   {
+    "id": "b",
+    "text": "Diafragma e músculos intercostais internos"
+   },
+   {
+    "id": "c",
+    "text": "Apenas o diafragma"
+   },
+   {
+    "id": "d",
+    "text": "Músculos intercostais internos e reto do abdome"
+   },
+   {
+    "id": "e",
+    "text": "Músculos escalenos"
+   },
+   {
+    "id": "f",
+    "text": "Músculos esternocleidomastóideos"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A contração dos músculos intercostais internos e do reto do abdome traciona a caixa torácica para baixo durante a expiração. O músculo reto do abdome e outros músculos abdominais comprimem o conteúdo abdominal para cima, em direção ao diafragma, o que também ajuda a eliminar o ar dos pulmões. O diafragma relaxa durante a expiração. Os músculos intercostais externos, os músculos esternocleidomastóideos e os músculos escalenos aumentam o diâmetro da cavidade torácica durante o exercício, de modo que ajudam na inspiração, porém apenas o diafragma é necessário para a inspiração durante a respiração em repouso.",
+  "reference": "Parte 7 (Respiração), questão 1, p. 191 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Respiração",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-002",
+  "statement": "Vários estudantes estão tentando descobrir quem consegue gerar o maior fluxo expiratório. Qual dos seguintes músculos é mais efetivo na produção de um esforço máximo?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Diafragma"
+   },
+   {
+    "id": "b",
+    "text": "Músculos intercostais internos"
+   },
+   {
+    "id": "c",
+    "text": "Músculos intercostais externos"
+   },
+   {
+    "id": "d",
+    "text": "Músculo reto do abdome"
+   },
+   {
+    "id": "e",
+    "text": "Músculo esternocleidomastóideo"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O diafragma e os músculos intercostais externos são utilizados para a inspiração. O músculo esternocleidomastóideo é um músculo do pescoço e não é utilizado para a inspiração ou a expiração. O músculo reto do abdome e os músculos intercostais internos são utilizados para a expiração. A maior parte da força para a expiração é gerada pelo músculo reto do abdome.",
+  "reference": "Parte 7 (Respiração), questão 2, p. 191 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Mecânica respiratória",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-003",
+  "statement": "A figura anterior mostra três curvas de complacência diferentes (S, T e U) de pulmões isolados submetidos a várias pressões transpulmonares. Qual das alternativas a seguir descreve melhor as complacências relativas para as três curvas? [Figura no livro, p. 191 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "S < T < U"
+   },
+   {
+    "id": "b",
+    "text": "S < T > U"
+   },
+   {
+    "id": "c",
+    "text": "S – T – U"
+   },
+   {
+    "id": "d",
+    "text": "S > T < U"
+   },
+   {
+    "id": "e",
+    "text": "S > T > U"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "A complacência (C) é a mudança do volume pulmonar (DV) que ocorre para determinada mudança na pressão transpulmonar (DP), isto é, C = DV/DP. (A pressão transpulmonar é a diferença entre a pressão intra-alveolar e a pressão intrapleural.) Como a complacência é igual à inclinação da relação volume-pressão, deve ficar claro que a curva S representa a maior complacência, ao passo que a curva U representa a menor complacência.",
+  "reference": "Parte 7 (Respiração), questão 3, p. 191 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Mecânica respiratória",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-004",
+  "statement": "Pressupondo uma frequência respiratória de 12 incursões/min, calcule o volume minuto.",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "1 ℓ/min"
+   },
+   {
+    "id": "b",
+    "text": "2 ℓ/min"
+   },
+   {
+    "id": "c",
+    "text": "4 ℓ/min"
+   },
+   {
+    "id": "d",
+    "text": "5 ℓ/min"
+   },
+   {
+    "id": "e",
+    "text": "6 ℓ/min"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "O volume minuto é dado pelo produto: VC × frequência respiratória. O VC a partir do gráfico é de 500 mℓ. Portanto, volume minuto = 500 × 12 = 6 ℓ/min.",
+  "reference": "Parte 7 (Respiração), questão 4, p. 192 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Respiração",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-005",
+  "statement": "Uma mulher de 22 anos de idade inala mais ar o possível e exala a maior quantidade de ar que consegue, produzindo o espirograma mostrado na figura. Um volume residual de 1,0 ℓ é determinado utilizando-se a técnica de diluição de hélio. Qual é a capacidade residual funcional (CRF) dessa mulher (em litros)? [Figura no livro, p. 192 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "2,0"
+   },
+   {
+    "id": "b",
+    "text": "2,5"
+   },
+   {
+    "id": "c",
+    "text": "3,0"
+   },
+   {
+    "id": "d",
+    "text": "3,5"
+   },
+   {
+    "id": "e",
+    "text": "4,0"
+   },
+   {
+    "id": "f",
+    "text": "5,0"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A CRF é igual ao VRE (2,0 ℓ) mais o VR (1,0 ℓ). Essa é a quantidade de ar que permanece nos pulmões ao fim de uma expiração normal. A CRF é considerada o volume dos pulmões em repouso, visto que não há contração de nenhum dos músculos respiratórios na CRF. Esse problema ilustra um aspecto importante: o espirograma pode medir mudanças no volume pulmonar, mas não nos volumes pulmonares absolutos. Desse modo, não se pode utilizar um espirograma isoladamente para determinar o VR, a CRF ou a CPT.",
+  "reference": "Parte 7 (Respiração), questão 5, p. 192 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Volumes e espirometria",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-006",
+  "statement": "Uma mulher de 22 anos de idade apresenta complacência pulmonar de 0,2 ℓ/cm H2O e pressão pleural de –4 cmH2O. Qual é a pressão pleural (em cmH2O) quando a mulher inala 1,0 ℓ de ar?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "–6"
+   },
+   {
+    "id": "b",
+    "text": "–7"
+   },
+   {
+    "id": "c",
+    "text": "–8"
+   },
+   {
+    "id": "d",
+    "text": "–9"
+   },
+   {
+    "id": "e",
+    "text": "–10"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Como a complacência é de 0,2 ℓ/cmH2O, deve ficar claro que o aumento de 1,0 ℓ de volume provocará a redução de 5 cmH2O na pressão pleural (1,0 ℓ/0,2 ℓ/cmH2O = 5,0 cmH2O). Como a pressão pleural inicial foi de –4 cmH2O antes da inspiração, a pressão é reduzida em 5 cmH2O (para –9 cmH2O) quando 1,0 ℓ de ar é inalado.",
+  "reference": "Parte 7 (Respiração), questão 6, p. 192 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Mecânica respiratória",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-007",
+  "statement": "Um lactente pré-termo apresenta deficiência de surfactante. Sem surfactante, muitos dos alvéolos colabam ao fim de cada expiração, o que, por sua vez, leva à insuficiência respiratória. Qual dos seguintes conjuntos de alterações é observado no lactente prétermo em comparação com um lactente normal?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Tensão superficial alveolar: Diminuída; Complacência pulmonar: Diminuída"
+   },
+   {
+    "id": "b",
+    "text": "Tensão superficial alveolar: Diminuída; Complacência pulmonar: Aumentada"
+   },
+   {
+    "id": "c",
+    "text": "Tensão superficial alveolar: Diminuída; Complacência pulmonar: Sem alteração"
+   },
+   {
+    "id": "d",
+    "text": "Tensão superficial alveolar: Aumentada; Complacência pulmonar: Diminuída"
+   },
+   {
+    "id": "e",
+    "text": "Tensão superficial alveolar: Aumentada; Complacência pulmonar: Aumentada"
+   },
+   {
+    "id": "f",
+    "text": "Tensão superficial alveolar: Aumentada; Complacência pulmonar: Sem alteração"
+   },
+   {
+    "id": "g",
+    "text": "Tensão superficial alveolar: Sem alteração; Complacência pulmonar: Sem alteração"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O surfactante é formado relativamente tarde na vida fetal. Os lactentes prematuros nascidos sem quantidades adequadas de surfactante podem desenvolver insuficiência pulmonar e falecer. O surfactante é um agente tensoativo que reduz acentuadamente a tensão superficial da água que reveste os alvéolos. A água é normalmente atraída quimicamente para ela própria, razão pela qual as gotas de chuva são redondas. Ao se reduzir a tensão superficial da água que reveste os alvéolos (e, portanto, reduzir a tendência das moléculas de água a coalescerem), o surfactante diminui o trabalho da respiração – isto é, é necessária menor pressão transpulmonar para inspirar determinado volume de ar. Como a complacência é igual à mudança do volume pulmonar para determinada mudança na pressão transpulmonar, a complacência pulmonar estará diminuída na ausência de surfactante.",
+  "reference": "Parte 7 (Respiração), questão 7, p. 193 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Mecânica respiratória",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-008",
+  "statement": "Um paciente apresenta espaço morto de 150 mℓ, CRF de 3 ℓ, volume corrente (VC) de 650 mℓ, volume de reserva expiratório (VRE) de 1,5 ℓ, capacidade pulmonar total (CPT) de 8 ℓ e frequência respiratória de 15 incursões/min. Qual é o volume residual (VR)?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "500 mℓ"
+   },
+   {
+    "id": "b",
+    "text": "1.000 mℓ"
+   },
+   {
+    "id": "c",
+    "text": "1.500 mℓ"
+   },
+   {
+    "id": "d",
+    "text": "2.500 mℓ"
+   },
+   {
+    "id": "e",
+    "text": "6.500 mℓ"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Volume residual = CRF – VRE = 3 ℓ – 1,5 ℓ = 1,5 ℓ.",
+  "reference": "Parte 7 (Respiração), questão 8, p. 193 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Volumes e espirometria",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-009",
+  "statement": "Os vários volumes e capacidades pulmonares incluem a capacidade pulmonar total (CPT), a capacidade vital (CV), a capacidade inspiratória (CI), o volume corrente (VC), a capacidade expiratória (CE), o volume de reserva expiratório (VRE), o volume de reserva inspiratório (VRI), a capacidade residual funcional (CRF) e o volume residual (VR). Quais dos seguintes volumes e capacidades pulmonares podem ser medidos utilizando-se a espirometria direta sem métodos adicionais?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "CPT: Não; CV: Não; CI: Sim; VC: Não; CE: Sim; VRE: Não; VRI: Sim; CRF: Não; VR: Não"
+   },
+   {
+    "id": "b",
+    "text": "CPT: Não; CV: Sim; CI: Sim; VC: Sim; CE: Sim; VRE: Sim; VRI: Sim; CRF: Não; VR: Não"
+   },
+   {
+    "id": "c",
+    "text": "CPT: Não; CV: Sim; CI: Sim; VC: Sim; CE: Sim; VRE: Sim; VRI: Sim; CRF: Sim; VR: Não"
+   },
+   {
+    "id": "d",
+    "text": "CPT: Sim; CV: Sim; CI: Sim; VC: Sim; CE: Sim; VRE: Sim; VRI: Sim; CRF: Não; VR: Sim"
+   },
+   {
+    "id": "e",
+    "text": "CPT: Sim; CV: Sim; CI: Sim; VC: Sim; CE: Sim; VRE: Sim; VRI: Sim; CRF: Sim; VR: Sim"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Pode-se utilizar um espirômetro para medir as mudanças de volume pulmonar, mas não é possível determinar o volume absoluto. O espirômetro consiste em um cilindro preenchido de ar invertido em uma câmara de água. Quando a pessoa respira para dentro e para fora, o cilindro move-se para cima e para baixo, registrando as mudanças de volume pulmonar. O espirômetro não pode ser utilizado para medir o VR, visto que o VR de ar nos pulmões não pode ser exalado no espirômetro. A CRF é a quantidade de ar que permanece nos pulmões após uma expiração normal. A CRF não pode ser medida com um espirômetro, visto que contém um VR. A CPT é a quantidade total de ar que os pulmões podem conter após uma inspiração máxima. Como a CPT inclui o VR, ela não pode ser medida com o uso de um espirômetro. A CPT, a CRF e o VR podem ser determinados pelo método de diluição do hélio ou por um pletismógrafo de corpo.",
+  "reference": "Parte 7 (Respiração), questão 9, p. 193 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Circulação pulmonar",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-010",
+  "statement": "Um homem de 34 anos de idade tem uma ferida no tórax por bala, que provoca pneumotórax. Qual das alternativas a seguir melhor descreve as alterações nos volumes pulmonar e torácico desse paciente, em comparação com o normal?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Volume pulmonar: Diminuído; Volume torácico: Diminuído"
+   },
+   {
+    "id": "b",
+    "text": "Volume pulmonar: Diminuído; Volume torácico: Aumentado"
+   },
+   {
+    "id": "c",
+    "text": "Volume pulmonar: Diminuído; Volume torácico: Sem alteração"
+   },
+   {
+    "id": "d",
+    "text": "Volume pulmonar: Aumentado; Volume torácico: Diminuído"
+   },
+   {
+    "id": "e",
+    "text": "Volume pulmonar: Aumentado; Volume torácico: Aumentado"
+   },
+   {
+    "id": "f",
+    "text": "Volume pulmonar: Sem alteração; Volume torácico: Diminuído"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Tanto o pulmão quanto a caixa torácica são elásticos. Em condições normais, a tendência elástica dos pulmões a colapsar é exatamente equilibrada pela tendência elástica da caixa torácica a se expandir. Quando o ar é introduzido no espaço pleural, a pressão pleural torna-se igual à pressão atmosférica – a parede torácica estende-se para fora, e os pulmões colapsam.",
+  "reference": "Parte 7 (Respiração), questão 10, p. 193 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Circulação pulmonar",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-011",
+  "statement": "Um menino saudável de 10 anos de idade respira silenciosamente em condições de repouso. O volume corrente é de 400 mℓ, e a frequência de ventilação, de 12 incursões/min. Qual das seguintes alternativas descreve melhor a ventilação nas regiões superior, média e inferior dos pulmões nesse menino?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Região superior (zona 1): Mais alta; Região média (zona 2): Mais baixa; Região inferior (zona 3): Intermediária"
+   },
+   {
+    "id": "b",
+    "text": "Região superior (zona 1): Mais alta; Região média (zona 2): Intermediária; Região inferior (zona 3): Mais baixa"
+   },
+   {
+    "id": "c",
+    "text": "Região superior (zona 1): Intermediária; Região média (zona 2): Mais baixa; Região inferior (zona 3): Mais alta"
+   },
+   {
+    "id": "d",
+    "text": "Região superior (zona 1): Mais baixa; Região média (zona 2): Intermediária; Região inferior (zona 3): Mais alta"
+   },
+   {
+    "id": "e",
+    "text": "Região superior (zona 1): A mesma; Região média (zona 2): A mesma; Região inferior (zona 3): A mesma"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "As regiões inferiores do pulmão ventilam melhor do que as regiões superiores, ao passo que as regiões médias apresentam ventilação intermediária. Essas diferenças de ventilação regional podem ser explicadas por diferenças regionais na pressão pleural. Em geral, a pressão pleural é de cerca de –10 cmH2O nas regiões superiores e de cerca de –2,5 cmH2O nas regiões inferiores. Uma pressão pleural menos negativa nas regiões inferiores da cavidade torácica produz menos expansão das regiões inferiores do pulmão em condições de repouso. Por conseguinte, a base do pulmão é relativamente comprimida durante o repouso, porém se expande melhor durante a inspiração, em comparação com o ápice.2",
+  "reference": "Parte 7 (Respiração), questão 11, p. 193 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Mecânica respiratória",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-012",
+  "statement": "Um experimento é realizado em duas pessoas (indivíduos T e V) com VC (1.000 mℓ), volumes de espaço morto (200 mℓ) e frequências de ventilação (20 incursões/min) idênticos. O indivíduo T duplica o seu VC e reduz a sua frequência de ventilação em 50%. Já o indivíduo V duplica a sua frequência de ventilação e reduz o VC em 50%. Qual das alternativas a seguir melhor descreve a ventilação total (também denominada volume minuto) e a ventilação alveolar (VA) dos indivíduos T e V?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Volume minuto: T < V; V A: T – V"
+   },
+   {
+    "id": "b",
+    "text": "Volume minuto: T < V; V A: T > V"
+   },
+   {
+    "id": "c",
+    "text": "Volume minuto: T – V; V A: T < V"
+   },
+   {
+    "id": "d",
+    "text": "Volume minuto: T – V; V A: T – V"
+   },
+   {
+    "id": "e",
+    "text": "Volume minuto: T – V; V A: T > V"
+   },
+   {
+    "id": "f",
+    "text": "Volume minuto: T > V; V A: T < V"
+   },
+   {
+    "id": "g",
+    "text": "Volume minuto: T > V; V A: T – V"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "A ventilação total é igual ao volume corrente (VC) multiplicado pela frequência de ventilação. VA = (VC – VM) × frequência, em que VM é o volume de espaço morto. As duas pessoas apresentam a mesma ventilação total: indivíduo T, 1.000 × 10 = 10 ℓ/min; indivíduo V, 500 × 20 = 10 ℓ/min. Entretanto, o indivíduo T apresenta VA de 18 ℓ [i. e., (2.000 – 200) × 10], ao passo que o indivíduo V tem VA de apenas 12 ℓ [i. e., (500 – 200) × 40]. Esse problema também ilustra que a maneira mais efetiva de aumentar VA consiste em aumentar o VC, e não a frequência respiratória.",
+  "reference": "Parte 7 (Respiração), questão 12, p. 194 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Ventilação-perfusão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-013",
+  "statement": "Uma pessoa com pulmões normais tem consumo de oxigênio (O2) de 750 mℓ de O2/min. A concentração de hemoglobina (Hb) é de 15 g/dℓ. A saturação venosa mista é de 25%. Qual é o débito cardíaco?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "2.500 mℓ/min"
+   },
+   {
+    "id": "b",
+    "text": "5.000 mℓ/min"
+   },
+   {
+    "id": "c",
+    "text": "7.500 mℓ/min"
+   },
+   {
+    "id": "d",
+    "text": "10.000 mℓ/min"
+   },
+   {
+    "id": "e",
+    "text": "20.000 mℓ/min"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Conteúdo arterial = 15 g/dℓ × 1,34 mℓ O2/g Hb = 20 mℓ O2/dℓ (1 dℓ = 100 mℓ). A saturação venosa é de 25%, de modo que o conteúdo venoso é de 20 mℓ O2/dℓ × 0,25 = 5 mℓ O2/dℓ. O princípio de Fick é: consumo de O2 = débito cardíaco (conteúdo arterial – conteúdo venoso). 750 mℓ O2/min = débito cardíaco × (20 mℓ O2/dℓ – 5 mℓ O2/dℓ). Débito cardíaco = (750 mℓ O2/min)/(15 mℓ O2/dℓ) = 5.000 mℓ/min.",
+  "reference": "Parte 7 (Respiração), questão 13, p. 194 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Transporte de O2 e CO2",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-014",
+  "statement": "Um cateterismo cardíaco é realizado em um adulto saudável. A amostra de sangue coletada do cateter revela saturação de O2 de 60%, e o registro da pressão mostra oscilações de um máximo de 27 mmHg até um mínimo de 12 mmHg. Onde estava localizada a ponta do cateter? [Figura no livro, p. 194 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Canal arterial"
+   },
+   {
+    "id": "b",
+    "text": "Forame oval"
+   },
+   {
+    "id": "c",
+    "text": "Átrio esquerdo"
+   },
+   {
+    "id": "d",
+    "text": "Artéria pulmonar"
+   },
+   {
+    "id": "e",
+    "text": "Átrio direito"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O canal arterial está presente no feto, mas não no adulto saudável, no segmento que liga a artéria pulmonar à aorta. Ele não está presente no adulto, pois, caso contrário, as pressões seriam mais altas do que as medidas, visto que esse canal está conectado com a aorta. O forame oval é uma derivação (shunt) cardíaca no coração do feto, do átrio direito para o átrio esquerdo, de modo que as pressões seriam muito baixas. A pressão do átrio esquerdo estaria entre 1 e 5 mmHg. A pressão da artéria pulmonar varia de pressão sistólica de 25 para pressão diastólica de cerca de 12 a 14 mmHg. A pressão atrial direita é de cerca de 0 a 2 mmHg.",
+  "reference": "Parte 7 (Respiração), questão 14, p. 194 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Circulação pulmonar",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-015",
+  "statement": "Um homem de 67 anos de idade é internado com emergência no hospital, devido a uma intensa dor torácica. Um cateter de Swan-Ganz é inserido na artéria pulmonar, o balão é insuflado e a pressão de oclusão da artéria pulmonar é medida. A pressão de oclusão da artéria pulmonar é utilizada clinicamente para monitorar qual das seguintes pressões?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Pressão atrial esquerda"
+   },
+   {
+    "id": "b",
+    "text": "Pressão ventricular esquerda"
+   },
+   {
+    "id": "c",
+    "text": "Pressão diastólica da artéria pulmonar"
+   },
+   {
+    "id": "d",
+    "text": "Pressão sistólica da artéria pulmonar"
+   },
+   {
+    "id": "e",
+    "text": "Pressão capilar pulmonar"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Em geral, não é viável medir diretamente a pressão atrial esquerda em um ser humano normal, visto que é difícil inserir um cateter através das câmaras cardíacas para o átrio esquerdo. O cateter com balão de fluxo dirigido (cateter de Swan-Ganz) foi desenvolvido há quase 30 anos para estimar a pressão atrial esquerda no manejo do infarto agudo do miocárdio. Quando o balão é inflado em um cateter de Swan- Ganz, a pressão medida através do cateter, denominada pressão de oclusão (em cunha), aproxima-se da pressão do átrio esquerdo pela seguinte razão: o fluxo sanguíneo distal à ponta do cateter foi interrompido em todo o seu trajeto até o átrio esquerdo, o que possibilita a estimativa da pressão atrial esquerda. A pressão de oclusão é, na verdade, alguns mmHg maior do que a pressão atrial esquerda, dependendo do local em que o cateter está localizado, porém isso ainda possibilita o monitoramento de alterações da pressão atrial esquerda em pacientes com insuficiência ventricular esquerda.",
+  "reference": "Parte 7 (Respiração), questão 15, p. 194 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Circulação pulmonar",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-016",
+  "statement": "Qual dos diagramas na figura anterior ilustra melhor a vasculatura pulmonar quando o débito cardíaco aumenta até um valor máximo? [Figura no livro, p. 195 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A"
+   },
+   {
+    "id": "b",
+    "text": "B"
+   },
+   {
+    "id": "c",
+    "text": "C"
+   },
+   {
+    "id": "d",
+    "text": "D"
+   },
+   {
+    "id": "e",
+    "text": "E"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "O fluxo sanguíneo pulmonar pode aumentar várias vezes sem causar elevação excessiva da pressão arterial pulmonar por duas razões: a) os vasos previamente fechados se abrem (recrutamento), e seu calibre aumenta (distensão); b) o recrutamento e a distensão dos vasos sanguíneos pulmonares servem para reduzir a resistência vascular pulmonar (mantendo, assim, a pressão arterial pulmonar baixa) quando o débito cardíaco aumenta.",
+  "reference": "Parte 7 (Respiração), questão 16, p. 195 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Circulação pulmonar",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-017",
+  "statement": "Um homem de 19 anos de idade sofre queimaduras de terceiro grau em mais de 60% de sua área de superfície corporal. Ocorre infecção sistêmica por Pseudomonas aeruginosa e há formação de edema pulmonar graveapós 7 dias. São coletados os seguintes dados do paciente: pressão coloidosmótica do plasma de 19 mmHg; pressão hidrostática dos capilares pulmonares de 7 mmHg; e pressão hidrostática do líquido intersticial de 1 mmHg. Qual dos seguintes conjuntos de alterações ocorreu nos pulmões desse paciente como resultado da queimadura e infecção subsequente?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Fluxo linfático: Diminuição; Pressão coloidosmótica do plasma: Diminuição; Permeabilidade dos capilares pulmonares: Diminuição"
+   },
+   {
+    "id": "b",
+    "text": "Fluxo linfático: Aumento; Pressão coloidosmótica do plasma: Diminuição; Permeabilidade dos capilares pulmonares: Diminuição"
+   },
+   {
+    "id": "c",
+    "text": "Fluxo linfático: Aumento; Pressão coloidosmótica do plasma: Diminuição; Permeabilidade dos capilares pulmonares: Aumento"
+   },
+   {
+    "id": "d",
+    "text": "Fluxo linfático: Aumento; Pressão coloidosmótica do plasma: Aumento; Permeabilidade dos capilares pulmonares: Diminuição"
+   },
+   {
+    "id": "e",
+    "text": "Fluxo linfático: Aumento; Pressão coloidosmótica do plasma: Aumento; Permeabilidade dos capilares pulmonares: Aumento"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A infecção por P. aeruginosa pode aumentar a permeabilidade capilar nos pulmões e em outras partes do corpo, levando à perda excessiva de proteínas plasmáticas nos espaços intersticiais. Esse extravasamento de proteínas plasmáticas da vasculatura provoca a diminuição da pressão coloidosmótica do plasma, de um valor normal de cerca de 28 mmHg para 19 mmHg. A pressão hidrostática capilar permaneceu em um valor normal de 7 mmHg, porém às vezes pode aumentar e alcançar níveis mais elevados, exacerbando a formação de edema. A pressão hidrostática do líquido intersticial aumentou de um valor normal de cerca de –5 mmHg para 1 mmHg, o que tende a diminuir a perda de líquido dos capilares. O excesso de líquido nos espaços intersticiais (edema) provoca o aumento do fluxo linfático.",
+  "reference": "Parte 7 (Respiração), questão 17, p. 195 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Circulação pulmonar",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-018",
+  "statement": "São efetuadas medições dos gases sanguíneos em um paciente em repouso que está respirando ar ambiente. O paciente apresenta conteúdo arterial de 19 mℓ de O2/min, com PO2 de 95 mmHg. O conteúdo de O2 do sangue venoso misto é de 4 mℓ de O2/100 mℓ de sangue. Qual das seguintes condições esse paciente apresenta?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Aumento do espaço morto fisiológico"
+   },
+   {
+    "id": "b",
+    "text": "Edema pulmonar"
+   },
+   {
+    "id": "c",
+    "text": "Baixa concentração de Hb"
+   },
+   {
+    "id": "d",
+    "text": "Baixo débito cardíaco"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Com PO2 de 95 e conteúdo de 19 mℓ de O2/dℓ no ar ambiente, o paciente não tem nenhum problema com a relação V/Q ou a formação de edema pulmonar. O conteúdo arterial de 19 mℓ de O2/dℓ e a PO2 de 95 sugerem uma concentração normal de Hb. O baixo débito cardíaco exigiria maior extração de O2 do sangue para o fornecimento de O2 aos tecidos, resultando em diminuição do conteúdo venoso misto.",
+  "reference": "Parte 7 (Respiração), questão 18, p. 195 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Transporte de O2 e CO2",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-019",
+  "statement": "Um indivíduo do sexo masculino normal apresenta as seguintes condições iniciais (no estado estável): PO2 arterial = 92 mmHg Saturação de O2 arterial = 97% Saturação de O2 venoso = 20% PO2 venosa = 30 mmHg Débito cardíaco = 5.600 mℓ/min Consumo de O2 = 256 mℓ/min Concentração de Hb = 12 g/dℓ Se você ignorar a contribuição do O2 dissolvido para o conteúdo de O2, qual é o conteúdo de O2 venoso?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "2,2 mℓ de O2/100 mℓ de sangue"
+   },
+   {
+    "id": "b",
+    "text": "3,2 mℓ de O2/100 mℓ de sangue"
+   },
+   {
+    "id": "c",
+    "text": "4 mℓ de O2/100 mℓ de sangue"
+   },
+   {
+    "id": "d",
+    "text": "4,6 mℓ de O2/100 mℓ de sangue"
+   },
+   {
+    "id": "e",
+    "text": "6,2 mℓ de O2/100 mℓ de sangue"
+   },
+   {
+    "id": "f",
+    "text": "10,8 mℓ de O2/100 mℓ de sangue"
+   },
+   {
+    "id": "g",
+    "text": "16 mℓ de O2/100 mℓ de sangue"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Conteúdo arterial = 12 g Hb/dℓ × 1,34 mℓ de O2/dℓ = 16 mℓ de O2/dℓ. Saturação venosa = 20%, de modo que conteúdo venoso = 16 mℓ de O2/dℓ × 0,2 = 3,2 mℓ de O2/dℓ.",
+  "reference": "Parte 7 (Respiração), questão 19, p. 195 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Transporte de O2 e CO2",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-020",
+  "statement": "Uma mulher de 30 anos de idade realiza uma manobra de Valsalva cerca de 30 minutos após o almoço. Qual das alternativas a seguir descreve melhor as alterações que ocorrem nos volumes sanguíneos pulmonar e sistêmico nessa mulher?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Volume pulmonar: Diminuição; Volume sistêmico: Diminuição"
+   },
+   {
+    "id": "b",
+    "text": "Volume pulmonar: Diminuição; Volume sistêmico: Aumento"
+   },
+   {
+    "id": "c",
+    "text": "Volume pulmonar: Diminuição; Volume sistêmico: Sem alteração"
+   },
+   {
+    "id": "d",
+    "text": "Volume pulmonar: Aumento; Volume sistêmico: Diminuição"
+   },
+   {
+    "id": "e",
+    "text": "Volume pulmonar: Aumento; Volume sistêmico: Aumento"
+   },
+   {
+    "id": "f",
+    "text": "Volume pulmonar: Aumento; Volume sistêmico: Sem alteração"
+   },
+   {
+    "id": "g",
+    "text": "Volume pulmonar: Sem alteração; Volume sistêmico: Diminuição"
+   },
+   {
+    "id": "h",
+    "text": "Volume pulmonar: Sem alteração; Volume sistêmico: Aumento"
+   },
+   {
+    "id": "i",
+    "text": "Volume pulmonar: Sem alteração; Volume sistêmico: Sem alteração"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Quando uma pessoa realiza a manobra de Valsalva (forçando o ar contra a glote fechada), uma alta pressão é produzida nos pulmões, podendo forçar até 250 mℓ de sangue da circulação pulmonar para a circulação sistêmica. Os pulmões desempenham uma importante função como reservatório de sangue, deslocando automaticamente o sangue para a circulação sistêmica como resposta compensatória à hemorragia e a outras condições em que o volume de sangue sistêmico está muito baixo.",
+  "reference": "Parte 7 (Respiração), questão 20, p. 196 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Circulação pulmonar",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-021",
+  "statement": "Uma criança que está comendo balas redondas de aproximadamente 1,5 cm de diâmetro aspira uma delas na via respiratória, bloqueando o brônquio principal esquerdo. Qual das alternativas a seguir descreve as alterações que ocorrem?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "PCO2 alveolar do pulmão esquerdo: ↑; PO2 alveolar do pulmão esquerdo: ↑; PO2 arterial sistêmica: ↔"
+   },
+   {
+    "id": "b",
+    "text": "PCO2 alveolar do pulmão esquerdo: ↑; PO2 alveolar do pulmão esquerdo: ↔; PO2 arterial sistêmica: ↑"
+   },
+   {
+    "id": "c",
+    "text": "PCO2 alveolar do pulmão esquerdo: ↓; PO2 alveolar do pulmão esquerdo: ↓; PO2 arterial sistêmica: ↓"
+   },
+   {
+    "id": "d",
+    "text": "PCO2 alveolar do pulmão esquerdo: ↑; PO2 alveolar do pulmão esquerdo: ↑; PO2 arterial sistêmica: ↑"
+   },
+   {
+    "id": "e",
+    "text": "PCO2 alveolar do pulmão esquerdo: ↑; PO2 alveolar do pulmão esquerdo: ↓; PO2 arterial sistêmica: ↓"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "Quando uma via respiratória é bloqueada, não ocorre nenhum movimento de ar novo. Por conseguinte, o ar nos alvéolos alcança um equilíbrio com o sangue arterial pulmonar. Assim, a PO2 diminuirá de 100 para 40, a PCO2 aumentará de 40 para 45, e a PO2 sistêmica diminuirá, visto que ocorre a redução da captação alveolar de O2 e, portanto, a diminuição da difusão de O2 dos alvéolos para o sangue.",
+  "reference": "Parte 7 (Respiração), questão 21, p. 196 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Circulação pulmonar",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-022",
+  "statement": "As forças que regem a difusão de um gás através de uma membrana biológica incluem a diferença de pressão através da membrana (DP), a área de seção transversa da membrana (A), a solubilidade do gás (S), a distância de difusão (D) e o peso molecular do gás (PM). Qual das seguintes alterações aumenta a difusão de gás através da membrana biológica?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "DP: Aumenta; A: Aumenta; S: Aumenta; D: Aumenta; PM: Aumenta"
+   },
+   {
+    "id": "b",
+    "text": "DP: Aumenta; A: Aumenta; S: Aumenta; D: Aumenta; PM: Diminui"
+   },
+   {
+    "id": "c",
+    "text": "DP: Aumenta; A: Diminui; S: Aumenta; D: Diminui; PM: Diminui"
+   },
+   {
+    "id": "d",
+    "text": "DP: Aumenta; A: Aumenta; S: Aumenta; D: Diminui; PM: Aumenta"
+   },
+   {
+    "id": "e",
+    "text": "DP: Aumenta; A: Aumenta; S: Aumenta; D: Diminui; PM: Diminui"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "De acordo com a lei de Fick da difusão, a velocidade de difusão (D) de um gás através de uma membrana biológica é proporcional à DP, A e S e inversamente proporcional a d e à raiz quadrada do PM do gás [i. e., D α (DP × A × S)/(d × √PM)]. Quanto maior for o gradiente de pressão, mais rápida será a difusão. Quanto maior for a área de seção transversa da membrana, maior será o número total de moléculas que podem se difundir através da membrana. Quanto maior for a solubilidade do gás, maior será o número de moléculas de gás disponíveis para difusão para determinada diferença de pressão. Quando a distância do percurso de difusão é mais curta, será necessário menos tempo para a difusão das moléculas por toda a distância a ser percorrida. Quando o PM da molécula de gás for reduzido, a velocidade de movimento cinético da molécula será maior, o que também aumenta a velocidade de difusão.",
+  "reference": "Parte 7 (Respiração), questão 22, p. 196 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Difusão e trocas gasosas",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-023",
+  "statement": "O VC normal de uma pessoa é de 400 mℓ, com espaço morto de 100 mℓ. A frequência respiratória é de 12 incursões/min. Essa pessoa é submetida à ventilação durante uma cirurgia, e o VC é de 700, com taxa de 12. Qual é a PCO2 alveolar aproximada dessa pessoa?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "10"
+   },
+   {
+    "id": "b",
+    "text": "20"
+   },
+   {
+    "id": "c",
+    "text": "30"
+   },
+   {
+    "id": "d",
+    "text": "40"
+   },
+   {
+    "id": "e",
+    "text": "45"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A PCO2 alveolar normal é de 40 mmHg. A VA normal para essa pessoa é de 3,6 ℓ /min. Com ventilador, a VA é de 7,2 ℓ /min. A duplicação da VA resultará em diminuição da PCO2 alveolar pela metade. Por conseguinte, a PCO2 alveolar seria de 20.",
+  "reference": "Parte 7 (Respiração), questão 23, p. 197 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Ventilação-perfusão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-024",
+  "statement": "Um homem de 45 anos de idade ao nível do mar apresenta pressão de O2 inspirado de 149 mmHg, pressão de nitrogênio de 563 mmHg e pressão de vapor d’água de 47 mmHg. Um pequeno tumor empurra um vaso sanguíneo pulmonar, bloqueando por completo o fluxo sanguíneo para um pequeno grupo de alvéolos. Quais são as pressões de O2 e de dióxido de carbono (CO2) dos alvéolos que não são perfundidos (em mmHg)?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "CO2: 0; O2: 0"
+   },
+   {
+    "id": "b",
+    "text": "CO2: 0; O2: 149"
+   },
+   {
+    "id": "c",
+    "text": "CO2: 40; O2: 104"
+   },
+   {
+    "id": "d",
+    "text": "CO2: 47; O2: 149"
+   },
+   {
+    "id": "e",
+    "text": "CO2: 45; O2: 149"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Normalmente, o ar alveolar equilibra-se com o sangue venoso misto que perfunde os alvéolos; assim, a composição de gás do ar alveolar e do sangue dos capilares pulmonares é idêntica. Quando um grupo de alvéolos não é perfundido, a composição do ar alveolar torna-se igual à composição do gás inspirado, que apresenta pressão de O2 de 149 mmHg e pressão de CO2 de cerca de 0 mmHg.",
+  "reference": "Parte 7 (Respiração), questão 24, p. 197 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Mecânica respiratória",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-025",
+  "statement": "Em quais das condições a seguir a PO2 alveolar aumenta, enquanto a PCO2 alveolar diminui?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Aumento de VA e metabolismo inalterado"
+   },
+   {
+    "id": "b",
+    "text": "Diminuição de VA e metabolismo inalterado"
+   },
+   {
+    "id": "c",
+    "text": "Aumento de metabolismo e VA inalterada"
+   },
+   {
+    "id": "d",
+    "text": "Aumento proporcional de metabolismo e de VA"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A PO2 alveolar depende do gás inspirado e da PCO2 alveolar. A PCO2 alveolar é um equilíbrio entre a VA e a produção de CO2. Para diminuir a PCO2 alveolar, é preciso um aumento da VA em relação ao metabolismo. A PO2 baixa não afetará diretamente a PCO2, mas pode estimular a respiração (se a PO2 for baixa o suficiente), reduzindo, assim, a PCO2. O aumento do metabolismo com VA inalterada aumentará a PCO2. A duplicação no metabolismo com duplicação de VA não terá nenhum efeito sobre a PCO2.",
+  "reference": "Parte 7 (Respiração), questão 25, p. 197 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Difusão e trocas gasosas",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-026",
+  "statement": "O diagrama O2-CO2 anterior mostra uma linha da relação ventilação-perfusão (V/Q) para o pulmão normal. Qual das alternativas a seguir descreve melhor o efeito da redução da relação V/Q sobre a PO2 e a PCO2 alveolaress? [Figura no livro, p. 197 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Pressão de CO2: Diminuição; Pressão de O2: Diminuição"
+   },
+   {
+    "id": "b",
+    "text": "Pressão de CO2: Diminuição; Pressão de O2: Aumento"
+   },
+   {
+    "id": "c",
+    "text": "Pressão de CO2: Diminuição; Pressão de O2: Sem alteração"
+   },
+   {
+    "id": "d",
+    "text": "Pressão de CO2: Aumento; Pressão de O2: Diminuição"
+   },
+   {
+    "id": "e",
+    "text": "Pressão de CO2: Aumento; Pressão de O2: Aumento"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A diminuição da relação VA/Q é representada pelo deslocamento para a esquerda, ao longo da linha de ventilação-perfusão normal mostrada na figura. Sempre que a VA/Q estiver abaixo do normal, há uma ventilação inadequada para fornecer o O2 necessário para uma oxigenação completa do sangue que flui através dos capilares alveolares (i. e., a PO2 alveolar é baixa). Por conseguinte, determinada fração do sangue venoso que passa através dos capilares pulmonares não se torna oxigenada. As áreas pouco ventiladas do pulmão também acumulam CO2, que se difunde nos alvéolos a partir do sangue venoso misto. O resultado da diminuição da VA/Q (deslocamento para a esquerda, ao longo da linha VA/Q) sobre PO2 e PCO2 alveolares é mostrado na figura, isto é, a PO2 diminui, ao passo que a PCO2 aumenta.",
+  "reference": "Parte 7 (Respiração), questão 26, p. 197 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Ventilação-perfusão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-027",
+  "statement": "Um homem de 67 anos de idade apresenta tumor sólido que comprime uma via respiratória, resultando em obstrução parcial do fluxo de ar para os alvéolos distais. Qual ponto da linha V/Q do diagrama O2- CO2 anterior corresponde ao gás alveolar desses alvéolos distais? [Figura no livro, p. 198 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A"
+   },
+   {
+    "id": "b",
+    "text": "B"
+   },
+   {
+    "id": "c",
+    "text": "C"
+   },
+   {
+    "id": "d",
+    "text": "D"
+   },
+   {
+    "id": "e",
+    "text": "E"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Quando a ventilação é reduzida para zero (VA/Q = 0), o ar alveolar equilibra-se com o sangue venoso misto que entra no pulmão, de modo que a composição do gás do ar alveolar se torna idêntica à do sangue. Isso ocorre no ponto A, em que a PO2 alveolar é de 40 mmHg, e a PCO2 alveolar, de 45 mmHg, como mostra a figura. A redução em VA/Q (causada pela obstrução parcial da via respiratória nesse problema) faz a PO2 e a PCO2 alveolares se aproximarem dos valores obtidos quando VA/Q = 0.",
+  "reference": "Parte 7 (Respiração), questão 27, p. 198 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Ventilação-perfusão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-028",
+  "statement": "Um homem de 55 anos de idade apresenta embolia pulmonar, que bloqueia por completo o fluxo sanguíneo para o pulmão direito. Qual ponto na linha V/Q do diagrama O2-CO2 corresponde ao gás alveolar do pulmão direito? [Figura no livro, p. 198 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A"
+   },
+   {
+    "id": "b",
+    "text": "B"
+   },
+   {
+    "id": "c",
+    "text": "C"
+   },
+   {
+    "id": "d",
+    "text": "D"
+   },
+   {
+    "id": "e",
+    "text": "E"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "A embolia pulmonar diminui o fluxo sanguíneo para o pulmão afetado, o que faz a ventilação ultrapassar o fluxo sanguíneo. Quando a embolia bloqueia por completo todo o fluxo sanguíneo para uma área do pulmão, a composição de gás do ar inspirado que entra nos alvéolos equilibra-se com o sangue retido nos capilares alveolares, de modo que, dentro de um curto período, a composição de gás do ar alveolar torna-se idêntica à do ar inspirado. O aumento da VA/Q causado pela obstrução parcial do fluxo sanguíneo nesse problema faz a PO2 e a PCO2 alveolares se aproximarem dos valores obtidos quando VA/Q = ∞. O ponto em que VA/Q é igual ao infinito corresponde ao ponto E na figura (gás inspirado).",
+  "reference": "Parte 7 (Respiração), questão 28, p. 198 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Circulação pulmonar",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-029",
+  "statement": "A figura anterior mostra um pulmão com grande desvio (shunt), em que o sangue venoso misto não passa pelas áreas de troca de O2 do pulmão. A respiração do ar ambiente produz as pressões parciais de O2 mostradas no diagrama. Qual é a pressão de O2 do sangue arterial (em mmHg) quando a pessoa respira O2 a 100% e a pressão parcial de O2 inspirado é maior do que 600 mmHg? [Figura no livro, p. 198 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "40"
+   },
+   {
+    "id": "b",
+    "text": "55"
+   },
+   {
+    "id": "c",
+    "text": "60"
+   },
+   {
+    "id": "d",
+    "text": "175"
+   },
+   {
+    "id": "e",
+    "text": "200"
+   },
+   {
+    "id": "f",
+    "text": "400"
+   },
+   {
+    "id": "g",
+    "text": "600"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A respiração de O2 a 100% tem um efeito limitado sobre a PO2 arterial quando a causa da hipoxemia arterial é uma derivação (shunt) vascular. Entretanto, a respiração de O2 a 100% eleva a PO2 arterial para mais de 600 mmHg no indivíduo normal. Na presença de derivação vascular, a PO2 arterial é determinada (a) pelo sangue capilar final altamente oxigenado (PO2 > 600 mmHg) que passou através das partes ventiladas do pulmão e (b) pelo sangue desviado que não passou pelas porções ventiladas dos pulmões e que, portanto, apresenta pressão parcial de O2 igual à do sangue venoso misto (PO2 = 40 mmHg). A mistura dos dois sangues provoca uma acentuada queda da PO2, visto que a curva de dissociação do O2 é plana em sua parte superior.",
+  "reference": "Parte 7 (Respiração), questão 29, p. 198 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Ventilação-perfusão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-030",
+  "statement": "Um estudante de medicina de 32 anos de idade apresenta aumento de quatro vezes no débito cardíaco durante exercício intenso. Qual curva na figura anterior representa mais provavelmente as mudanças na pressão de O2 que ocorrem à medida que o sangue flui da extremidade arterial para a extremidade venosa dos capilares pulmonares nesse estudante? [Figura no livro, p. 199 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A"
+   },
+   {
+    "id": "b",
+    "text": "B"
+   },
+   {
+    "id": "c",
+    "text": "C"
+   },
+   {
+    "id": "d",
+    "text": "D"
+   },
+   {
+    "id": "e",
+    "text": "E"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "A PO2 do sangue venoso misto que entra nos capilares pulmonares é normalmente de cerca de 40 mmHg, ao passo que a PO2 na extremidade venosa dos capilares é normalmente igual à do gás alveolar (104 mmHg). A PO2 do sangue pulmonar geralmente aumenta para se tornar igual à do ar alveolar no momento em que o sangue alcançou um terço da distância através dos capilares, tornando-se quase 104 mmHg. Assim, a curva B representa o estado de repouso normal. Durante o exercício, o débito cardíaco pode aumentar várias vezes, porém o sangue dos capilares pulmonares ainda se torna quase saturado com O2 durante o seu percurso pelos pulmões. Todavia, devido ao fluxo mais rápido do sangue através dos pulmões durante o exercício, o O2 tem menos tempo para se difundir no sangue dos capilares pulmonares, de modo que a PO2 do sangue capilar não alcança o seu valor máximo até atingir a extremidade venosa dos capilares pulmonares. Embora as curvas D e E mostrem que a saturação de O2 do sangue ocorre próximo à extremidade venosa, observe que apenas a curva E apresenta uma baixa PO2 de 25 mmHg na extremidade arterial dos capilares pulmonares, o que é típico do sangue venoso misto durante o exercício intenso.",
+  "reference": "Parte 7 (Respiração), questão 30, p. 199 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Circulação pulmonar",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-031",
+  "statement": "A figura a seguir mostra as mudanças das pressões parciais de O2 e de CO2 à medida que o sangue flu da extremidade arterial (Art) para a extremidade venosa (Ven) dos capilares pulmonares. Qual diagrama demonstra melhor a relação normal entre a PO2 (linha vermelha) e a PCO2 (linha verde) em condições de repouso? [Figura no livro, p. 199 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A"
+   },
+   {
+    "id": "b",
+    "text": "B"
+   },
+   {
+    "id": "c",
+    "text": "C"
+   },
+   {
+    "id": "d",
+    "text": "D"
+   },
+   {
+    "id": "e",
+    "text": "E"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A PO2 do sangue venoso misto que entra nos capilares pulmonares aumenta durante o seu trânsito através dos capilares pulmonares (de 40 para 104 mmHg), e a PCO2 diminui simultaneamente de 45 para 40 mmHg. Assim, a PO2 é representada pelas linhas vermelhas, ao passo que a PCO2 é representada pelas linhas verdes nos vários diagramas. Em condições de repouso, o O2 tem gradiente de pressão de 64 mmHg (104 – 40 = 64 mmHg), ao passo que o CO2 tem gradiente de pressão de 5 mmHg (45 – 40 = 5 mmHg) entre o sangue na extremidade arterial dos capilares e o ar alveolar. Apesar dessa grande diferença nos gradientes de pressão entre o O2 e o CO2, ambos os gases entram em equilíbrio com o ar alveolar no momento em que o sangue percorreu um terço da distância através dos capilares no estado de repouso normal (alternativa A). Isso é possível porque o CO2 pode se difundir cerca de 20 vezes mais rapidamente do que o O2.",
+  "reference": "Parte 7 (Respiração), questão 31, p. 199 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Circulação pulmonar",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-032",
+  "statement": "Qual das alternativas a seguir é verdadeira se o sangue não tivesse hemácias, apenas plasma, e os pulmões tivessem função normal?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A PO2 arterial seria normal"
+   },
+   {
+    "id": "b",
+    "text": "O conteúdo de O2 do sangue arterial seria normal"
+   },
+   {
+    "id": "c",
+    "text": "As alternativas A e B estão corretas"
+   },
+   {
+    "id": "d",
+    "text": "Nem A nem B estão corretas"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "O O2 difunde-se a partir do pulmão para o sangue e é dissolvido e ligado à Hb. Apesar de não haver hemácias, a PO2 seria normal, visto que o O2 é dissolvido no plasma. O conteúdo seria mínimo, devido ao O2 dissolvido no plasma.",
+  "reference": "Parte 7 (Respiração), questão 32, p. 200 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Respiração",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-033",
+  "statement": "A figura anterior mostra uma curva de dissociação O2-Hb normal. Quais são os valores aproximados da saturação de Hb (% Hb-O2), PO2 e conteúdo de O2 do sangue oxigenado que deixa os pulmões e do sangue reduzido aos tecidos que retorna aos pulmões? [Figura no livro, p. 201 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "% Hb-O2: 100; Sangue oxigenado PO2: 104; Conteúdo de O2: 15; % Hb-O2: 80; Sangue reduzido PO2: 42; Conteúdo de O2: 16"
+   },
+   {
+    "id": "b",
+    "text": "% Hb-O2: 100; Sangue oxigenado PO2: 104; Conteúdo de O2: 20; % Hb-O2: 30; Sangue reduzido PO2: 20; Conteúdo de O2: 6"
+   },
+   {
+    "id": "c",
+    "text": "% Hb-O2: 100; Sangue oxigenado PO2: 104; Conteúdo de O2: 20; % Hb-O2: 75; Sangue reduzido PO2: 40; Conteúdo de O2: 15"
+   },
+   {
+    "id": "d",
+    "text": "% Hb-O2: 90; Sangue oxigenado PO2: 100; Conteúdo de O2: 16; % Hb-O2: 60; Sangue reduzido PO2: 30; Conteúdo de O2: 12"
+   },
+   {
+    "id": "e",
+    "text": "% Hb-O2: 98; Sangue oxigenado PO2: 140; Conteúdo de O2: 20; % Hb-O2: 75; Sangue reduzido PO2: 40; Conteúdo de O2: 15"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "O sangue venoso pulmonar apresenta saturação com O2 de quase 100% e tem PO2 de cerca de 104 mmHg; cada 100 mℓ de sangue transportam cerca de 20 mℓ de O2 (i. e., o conteúdo de O2 é de cerca de 20 vol%). Aproximadamente 25% do O2 transportado no sangue arterial são utilizados pelos tecidos em condições de repouso. Por conseguinte, o sangue no estado reduzido que retorna aos pulmões é cerca de 75% saturado com O2 e apresenta PO2 de cerca de 40 mmHg e conteúdo de O2 de cerca de 15 vol%. Observe que é necessário conhecer apenas um valor para o sangue oxigenado e venoso, e os outros dois valores solicitados na pergunta podem ser obtidos a partir da leitura da curva de dissociação O2-Hb.",
+  "reference": "Parte 7 (Respiração), questão 33, p. 201 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Transporte de O2 e CO2",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-034",
+  "statement": "Um indivíduo com anemia apresenta concentração de Hb de 12 g/dℓ . Ele inicia um exercício físico e utiliza 12 mℓ de O2/dℓ. Qual é a PO2 venosa mista?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "0 mmHg"
+   },
+   {
+    "id": "b",
+    "text": "10 mmHg"
+   },
+   {
+    "id": "c",
+    "text": "20 mmHg"
+   },
+   {
+    "id": "d",
+    "text": "40 mmHg"
+   },
+   {
+    "id": "e",
+    "text": "100 mmHg"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Cada grama de Hb normalmente pode transportar 1,34 mℓ de O2. Hb = 12 g/dℓ. Conteúdo de oxigênio arterial = 12 × 1,34 = 16 mℓ de O2/dℓ. O uso de 12 mℓ de O2/dℓ produz uma saturação venosa mista de 25%. Com uma saturação de 25%, a PO2 venosa deve estar próximo a 20 mmHg.",
+  "reference": "Parte 7 (Respiração), questão 34, p. 201 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Respiração",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-035",
+  "statement": "Quais pontos na figura anterior representam o sangue arterial em um indivíduo com anemia grave? [Figura no livro, p. 202 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Gráfico superior: D; Gráfico inferior: D"
+   },
+   {
+    "id": "b",
+    "text": "Gráfico superior: E; Gráfico inferior: E"
+   },
+   {
+    "id": "c",
+    "text": "Gráfico superior: D; Gráfico inferior: E"
+   },
+   {
+    "id": "d",
+    "text": "Gráfico superior: E; Gráfico inferior: D"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Quando um indivíduo apresenta anemia, existe uma diminuição no conteúdo de O2. A saturação de O2 da Hb do sangue arterial e a pressão parcial de O2 arterial não são afetadas pela concentração de Hb do sangue.",
+  "reference": "Parte 7 (Respiração), questão 35, p. 202 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Transporte de O2 e CO2",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-036",
+  "statement": "Qual das seguintes condições espera-se que ocorra como resultado de um acidente vascular encefálico que destrói a área respiratória do bulbo?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Cessação imediata da respiração"
+   },
+   {
+    "id": "b",
+    "text": "Respiração apnêustica"
+   },
+   {
+    "id": "c",
+    "text": "Respiração atáxica"
+   },
+   {
+    "id": "d",
+    "text": "Respiração rápida (hiperpneia)"
+   },
+   {
+    "id": "e",
+    "text": "A respiração não se altera"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A área respiratória do bulbo controla todos os aspectos da respiração, de modo que a ocorrência de uma destruição dessa área causará a cessação da respiração.",
+  "reference": "Parte 7 (Respiração), questão 36, p. 202 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Controle da respiração",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-037",
+  "statement": "Qual das curvas de dissociação O2-Hb da figura anterior corresponde ao sangue normal (linha vermelha) e ao sangue contendo CO (linha verde)? [Figura no livro, p. 203 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A"
+   },
+   {
+    "id": "b",
+    "text": "B"
+   },
+   {
+    "id": "c",
+    "text": "C"
+   },
+   {
+    "id": "d",
+    "text": "D"
+   },
+   {
+    "id": "e",
+    "text": "E"
+   },
+   {
+    "id": "f",
+    "text": "F"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "O CO combina-se com a Hb no mesmo ponto de O2 da molécula de Hb e, portanto, pode deslocar O2 da Hb, reduzindo a sua saturação de O2. Como o CO liga-se à Hb (para formar carboxi-hemoglobina) com cerca de 250 vezes mais afinidade que o O2, até mesmo pequenas quantidades de CO no sangue podem limitar gravemente a capacidade de transporte de O2 do sangue. A presença de carboxi-hemoglobina também desloca a curva de dissociação do O2 para a esquerda (i. e., o O2 se liga mais firmemente à Hb), o que limita ainda mais a transferência de O2 para os tecidos.",
+  "reference": "Parte 7 (Respiração), questão 37, p. 203 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Transporte de O2 e CO2",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-038",
+  "statement": "Qual das curvas de dissociação O2-Hb corresponde ao sangue de um adulto (linha vermelha) e ao sangue de um feto (linha verde)?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A"
+   },
+   {
+    "id": "b",
+    "text": "B"
+   },
+   {
+    "id": "c",
+    "text": "C"
+   },
+   {
+    "id": "d",
+    "text": "D"
+   },
+   {
+    "id": "e",
+    "text": "E"
+   },
+   {
+    "id": "f",
+    "text": "F"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "As diferenças estruturais entre a Hb fetal e a Hb do adulto tornam a Hb fetal incapaz de reagir com o 2,3-difosfoglicerato (2,3-DPG) e, consequentemente, de ter maior afinidade pelo O2 em determinada PO2. Por conseguinte, a curva de dissociação fetal é deslocada para a esquerda em relação à curva do adulto. Normalmente, as pressões de O2 arteriais do feto são baixas, de modo que o desvio para a esquerda aumenta a captação placentária de O2.",
+  "reference": "Parte 7 (Respiração), questão 38, p. 203 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Transporte de O2 e CO2",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-039",
+  "statement": "Qual é a via mais importante para a resposta respiratória ao CO2 arterial (PCO2) sistêmico?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Ativação dos corpos carotídeos pelo CO2"
+   },
+   {
+    "id": "b",
+    "text": "Ativação dos corpos carotídeos por íons hidrogênio (H+)"
+   },
+   {
+    "id": "c",
+    "text": "Ativação da área quimiossensível do bulbo pelo CO2"
+   },
+   {
+    "id": "d",
+    "text": "Ativação da área quimiossensível do bulbo por H+"
+   },
+   {
+    "id": "e",
+    "text": "Ativação dos receptores nos pulmões pelo CO2"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O CO é o principal controlador da respiração, devido ao efeito direto do H+ sobre a área quimiossensível do bulbo. O H+ não atravessa a barreira hematoencefálica. Por conseguinte, o CO difunde-se através da barreira hematoencefálica e, em seguida, é convertido em H+, que atua sobre a área quimiossensível. A ativação dos corpos carotídeos pelo CO e pelo H+ é mínima sob condições normais.",
+  "reference": "Parte 7 (Respiração), questão 39, p. 203 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Controle da respiração",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-040",
+  "statement": "O ritmo básico da respiração é gerado por neurônios localizados no bulbo. O que limita a duração da inspiração e aumenta a frequência respiratória?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Centro apnêustico"
+   },
+   {
+    "id": "b",
+    "text": "Núcleo respiratório dorsal"
+   },
+   {
+    "id": "c",
+    "text": "Núcleo do trato solitário"
+   },
+   {
+    "id": "d",
+    "text": "Centro pneumotáxico"
+   },
+   {
+    "id": "e",
+    "text": "Grupo respiratório ventral"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O centro pneumotáxico transmite sinais para o grupo respiratório dorsal, os quais “desligam” os sinais inspiratórios, controlando, assim, a duração da fase de enchimento do ciclo pulmonar. Isso tem o efeito secundário de aumentar a frequência respiratória, visto que a limitação da inspiração também encurta a expiração e todo o período da respiração.",
+  "reference": "Parte 7 (Respiração), questão 40, p. 204 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Mecânica respiratória",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-041",
+  "statement": "Quando o impulso respiratório para o aumento da ventilação pulmonar torna-se maior do que o normal, um conjunto especial de neurônios respiratórios que são inativos durante a respiração silenciosa normal torna-se ativo, contribuindo para o impulso (drive) respiratório. Em qual das seguintes estruturas esses neurônios estão localizados?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Centro apnêustico"
+   },
+   {
+    "id": "b",
+    "text": "Grupo respiratório dorsal"
+   },
+   {
+    "id": "c",
+    "text": "Núcleo do trato solitário"
+   },
+   {
+    "id": "d",
+    "text": "Centro pneumotáxico"
+   },
+   {
+    "id": "e",
+    "text": "Grupo respiratório ventral"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "O ritmo básico da respiração é gerado no grupo respiratório dorsal de neurônios, localizado quase inteiramente dentro do núcleo do trato solitário. Quando o impulso respiratório para o aumento da ventilação pulmonar torna-se maior do que o normal, os sinais respiratórios alcançam os neurônios respiratórios ventrais, o que faz a área respiratória ventral contribuir para o impulso respiratório (também denominado drive respiratório). Entretanto, os neurônios do grupo respiratório ventral permanecem quase totalmente inativos durante a respiração silenciosa normal.",
+  "reference": "Parte 7 (Respiração), questão 41, p. 204 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Circulação pulmonar",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-042",
+  "statement": "O CO2 é transportado dos tecidos para os pulmões predominantemente na forma de íon bicarbonato. Em comparação com as hemácias do sangue arterial, qual das alternativas a seguir descreve melhor as hemácia no sangue venoso?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Concentração de cloreto intracelular: Diminuída; Volume celular: Diminuído"
+   },
+   {
+    "id": "b",
+    "text": "Concentração de cloreto intracelular: Diminuída; Volume celular: Aumentado"
+   },
+   {
+    "id": "c",
+    "text": "Concentração de cloreto intracelular: Diminuída; Volume celular: Sem alteração"
+   },
+   {
+    "id": "d",
+    "text": "Concentração de cloreto intracelular: Aumentada; Volume celular: Diminuído"
+   },
+   {
+    "id": "e",
+    "text": "Concentração de cloreto intracelular: Aumentada; Volume celular: Sem alteração"
+   },
+   {
+    "id": "f",
+    "text": "Concentração de cloreto intracelular: Aumentada; Volume celular: Aumentado"
+   },
+   {
+    "id": "g",
+    "text": "Concentração de cloreto intracelular: Sem alteração; Volume celular: Diminuído"
+   },
+   {
+    "id": "h",
+    "text": "Concentração de cloreto intracelular: Sem alteração; Volume celular: Aumentado"
+   },
+   {
+    "id": "i",
+    "text": "Concentração de cloreto intracelular: Sem alteração; Volume celular: Sem alteração"
+   }
+  ],
+  "correctChoiceId": "f",
+  "explanation": "O CO2 dissolvido combina-se com a água nas hemácias para formar ácido carbônico, que se dissocia para produzir bicarbonato e H+. Muitos dos íons bicarbonato se difundem para fora das hemácias enquanto ocorre a difusão de íons cloreto dentro das hemácias para manter a neutralidade elétrica. Esse fenômeno, denominado desvio de cloreto, torna-se possível devido a uma proteína especial carreadora de bicarbonato-cloreto na membrana das hemácias, que transporta os íons em direções opostas. A água move-se para dentro das hemácias, de modo a manter o equilíbrio osmótico, o que resulta em ligeiro intumescimento das hemácias no sangue venoso.",
+  "reference": "Parte 7 (Respiração), questão 42, p. 204 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Difusão e trocas gasosas",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-043",
+  "statement": "Um homem anestesiado está respirando sem assistência. Em seguida, ele é submetido à ventilação artificial por 10 minutos com VC normal, porém com aumento de duas vezes da sua frequência normal. Ele recebe ventilação com uma mistura gasosa de 60% de O2 e 40% de nitrogênio. A ventilação artificial é interrompida, e ele não consegue respirar por vários minutos. Esse episódio apneico ocorre em virtude de qual das seguintes opções?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "PO2 arterial alta, que suprime a atividade dos quimiorreceptores periféricos"
+   },
+   {
+    "id": "b",
+    "text": "Redução do pH arterial, que suprime a atividade dos quimiorreceptores periféricos"
+   },
+   {
+    "id": "c",
+    "text": "PCO2 arterial baixa, que suprime a atividade dos quimiorreceptores do bulbo"
+   },
+   {
+    "id": "d",
+    "text": "PCO2 arterial alta, que suprime a atividade dos quimiorreceptores do bulbo"
+   },
+   {
+    "id": "e",
+    "text": "PCO2 arterial baixa, que suprime a atividade dos quimiorreceptores periféricos"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Esse paciente deve apresentar aumento da VA, o que resulta em diminuição da PCO2 arterial. O efeito da redução da PCO2 consiste em inibição da área quimiossensível e diminuição da ventilação até que a PCO2 retorne ao normal. A respiração de uma grande quantidade de O2 não diminui a atividade nervosa o suficiente para diminuir a respiração. A resposta dos quimiorreceptores periféricos ao CO2 e ao pH é leve e não desempenha um importante papel no controle da respiração.",
+  "reference": "Parte 7 (Respiração), questão 43, p. 204 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Respiração",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-044",
+  "statement": "Qual das alternativas a seguir descreve um paciente com atelectasia pulmonar (pulmões colabados), em comparação com um paciente normal?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "CPT: Normal; VR: Normal; Fluxo expiratório máximo: Normal"
+   },
+   {
+    "id": "b",
+    "text": "CPT: Normal; VR: Normal; Fluxo expiratório máximo: Reduzido"
+   },
+   {
+    "id": "c",
+    "text": "CPT: Normal; VR: Reduzido; Fluxo expiratório máximo: Reduzido"
+   },
+   {
+    "id": "d",
+    "text": "CPT: Reduzida; VR: Normal; Fluxo expiratório máximo: Normal"
+   },
+   {
+    "id": "e",
+    "text": "CPT: Reduzida; VR: Reduzido; Fluxo expiratório máximo: Normal"
+   },
+   {
+    "id": "f",
+    "text": "CPT: Reduzida; VR: Reduzido; Fluxo expiratório máximo: Reduzido"
+   }
+  ],
+  "correctChoiceId": "f",
+  "explanation": "Uma pessoa com áreas colabadas nos pulmões (atelectasia) apresenta redução da CPT e do VR. Como o pulmão não pode se expandir até um tamanho normal, o FEM não pode apresentar valores normais, ficando, portanto, reduzido.",
+  "reference": "Parte 7 (Respiração), questão 44, p. 205 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Doenças pulmonares",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-045",
+  "statement": "Qual diagrama na figura anterior descreve melhor a relação entre a VA e a pressão parcial de CO2 (PCO2) arterial quando a PCO2 sofre mudança aguda ao longo de uma faixa de 35 a 75 mmHg? [Figura no livro, p. 205 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A"
+   },
+   {
+    "id": "b",
+    "text": "B"
+   },
+   {
+    "id": "c",
+    "text": "C"
+   },
+   {
+    "id": "d",
+    "text": "D"
+   },
+   {
+    "id": "e",
+    "text": "E"
+   },
+   {
+    "id": "f",
+    "text": "F"
+   }
+  ],
+  "correctChoiceId": "f",
+  "explanation": "A VA pode aumentar em mais de oito vezes quando a pressão parcial de CO2 arterial é aumentada ao longo de uma faixa fisiológica de cerca de 35 a 75 mmHg. Isso demonstra o enorme efeito exercido pelas mudanças do CO2 no controle da respiração. Em contrapartida, a mudança na respiração causada por uma alteração do pH do sangue ao longo de uma faixa normal de 7,3 a 7,5 é 10 vezes menos efetiva.",
+  "reference": "Parte 7 (Respiração), questão 45, p. 205 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Respiração",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-046",
+  "statement": "Qual diagrama da figura anterior descreve melhor a relação entre a VA e a pressão parcial de O2 (PO2) arterial quando a PO2 sofre mudança aguda ao longo de uma faixa de 0 a 160 mmHg e a PCO2 arterial e a concentração de H+ permanecem normais? [Figura no livro, p. 206 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A"
+   },
+   {
+    "id": "b",
+    "text": "B"
+   },
+   {
+    "id": "c",
+    "text": "C"
+   },
+   {
+    "id": "d",
+    "text": "D"
+   },
+   {
+    "id": "e",
+    "text": "E"
+   },
+   {
+    "id": "f",
+    "text": "F"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A pressão parcial de O2 arterial essencialmente não tem efeito sobre a VA quando é superior a cerca de 100 mmHg, porém a ventilação quase duplica quando a pressão parcial de O2 arterial cai para 60 mmHg e pode aumentar em até cinco vezes na presença de pressões parciais de O2 muito baixas. Essa relação quantitativa entre pressão parcial de O2 arterial e VA foi estabelecida em um ambiente experimental, no qual pressão parcial de CO2 e pH arteriais foram mantidos constantes. O aluno pode imaginar que a resposta ventilatória à hipóxia seria atenuada se a pressão parcial de CO2 pudesse diminuir.",
+  "reference": "Parte 7 (Respiração), questão 46, p. 206 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Respiração",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-047",
+  "statement": "A VA aumenta várias vezes durante o exercício intenso. Qual dos seguintes fatores tem maior probabilidade de estimular a ventilação durante o exercício intenso?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Impulsos colaterais dos centros cerebrais superiores"
+   },
+   {
+    "id": "b",
+    "text": "Diminuição do pH médio arterial"
+   },
+   {
+    "id": "c",
+    "text": "Diminuição da PO2 média arterial"
+   },
+   {
+    "id": "d",
+    "text": "Diminuição da PO2 média venosa"
+   },
+   {
+    "id": "e",
+    "text": "Aumento da PCO2 média arterial"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Como o exercício intenso não modifica de maneira significativa PO2, PCO2 ou pH arteriais médios, é pouco provável que eles desempenhem um papel importante na estimulação do acentuado aumento da ventilação. Embora a PO2 venosa média diminua durante o exercício, a vasculatura venosa não contém quimiorreceptores que possam detectar a PO2. Acredita-se que o cérebro, ao transmitir impulsos motores para os músculos em contração, transmita impulsos colaterais para o tronco encefálico para excitar o centro respiratório. Além disso, acredita-se que o movimento de partes do corpo durante o exercício excite proprioceptores nas articulações e nos músculos, que, em seguida, transmitem impulsos excitatórios ao centro respiratório.",
+  "reference": "Parte 7 (Respiração), questão 47, p. 206 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Respiração",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-048",
+  "statement": "Durante o exercício intenso, o consumo de O2 e a formação de CO2 podem aumentar em até 20 vezes. A aumenta quase exatamente na etapa de aumento do consumo de O2. Qual das alternativas a seguir descreve melhor o que ocorre com a pressão parcial de O2 (PO2), a pressão parcial de CO2 (PCO2) e o pH arteriais em um atleta saudável durante um exercício intenso?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "PO2 arterial: Diminuição; PCO2 arterial: Diminuição; pH arterial: Diminuição"
+   },
+   {
+    "id": "b",
+    "text": "PO2 arterial: Diminuição; PCO2 arterial: Aumento; pH arterial: Diminuição"
+   },
+   {
+    "id": "c",
+    "text": "PO2 arterial: Aumento; PCO2 arterial: Diminuição; pH arterial: Aumento"
+   },
+   {
+    "id": "d",
+    "text": "PO2 arterial: Aumento; PCO2 arterial: Aumento; pH arterial: Aumento"
+   },
+   {
+    "id": "e",
+    "text": "PO2 arterial: Sem alteração; PCO2 arterial: Sem alteração; pH arterial: Sem alteração"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "É notável que PO2, PCO2 e pH arteriais permaneçam quase exatamente normais em um atleta saudável durante o exercício intenso, apesar do aumento de 20 vezes no consumo de O2 e da formação de CO2. Esse fenômeno interessante levanta a seguinte questão: durante o exercício, o que realmente causa a ventilação intensa?",
+  "reference": "Parte 7 (Respiração), questão 48, p. 206 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Respiração",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-049",
+  "statement": "A respiração de Cheyne-Stokes é um padrão de respiração anormal, que se caracteriza por aumento gradual da profundidade da respiração, seguido de diminuição progressiva da profundidade da respiração, que ocorre de modo repetido, aproximadamente a cada minuto. Quais pontos no tempo da figura anterior (V-Z) e Z? associados à maior PCO2 do sangue pulmonar e à maior PCO2 dos neurônios no centro respiratório? [Figura no livro, p. 207 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Sangue pulmonar: V; Centro respiratório: V"
+   },
+   {
+    "id": "b",
+    "text": "Sangue pulmonar: V; Centro respiratório: W"
+   },
+   {
+    "id": "c",
+    "text": "Sangue pulmonar: W; Centro respiratório: W"
+   },
+   {
+    "id": "d",
+    "text": "Sangue pulmonar: X; Centro respiratório: Z"
+   },
+   {
+    "id": "e",
+    "text": "Sangue pulmonar: Y; Centro respiratório: Z"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "O mecanismo básico da respiração de Cheyne-Stokes pode ser atribuído ao acúmulo de CO2 que estimula a hiperventilação, seguida de depressão do centro respiratório, devido à baixa PCO2 dos neurônios respiratórios. Deve ficar claro que a maior profundidade da respiração ocorre quando os neurônios do centro respiratório são expostos aos níveis mais elevados de CO2 (ponto W). Esse aumento da respiração provoca a eliminação do CO2, de modo que a PCO2 do sangue pulmonar alcança o seu valor mais baixo aproximadamente no ponto Y da figura. A PCO2 do sangue pulmonar aumenta gradualmente do ponto Y até o ponto Z, alcançando o seu valor máximo no ponto V. Por conseguinte, é a fase de atraso entre a PCO2 no centro respiratório e a PCO2 do sangue pulmonar que leva a esse tipo de respiração. A fase de retardo com frequência ocorre na insuficiência cardíaca esquerda, devido ao aumento do ventrículo esquerdo, que aumenta o tempo necessário para que o sangue alcance o centro respiratório. Outra causa da respiração de Cheyne-Stokes é o aumento do ganho de feedback negativo nas áreas de controle respiratório, que pode ser causado por traumatismo craniano, acidente vascular encefálico e outros tipos de lesão cerebral.",
+  "reference": "Parte 7 (Respiração), questão 49, p. 207 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Controle da respiração",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-050",
+  "statement": "Um homem de 45 anos de idade inspirou o máximo possível de ar e, em seguida, expirou com esforço máximo até que nenhum ar pudesse ser expirado. Essa ação produziu a curva de fluxo expiratório máximo-volume (FEMV) mostrada na figura anterior. Qual é a capacidade vital forçada (CVF) desse homem (em litros)? [Figura no livro, p. 207 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "1,5"
+   },
+   {
+    "id": "b",
+    "text": "2,5"
+   },
+   {
+    "id": "c",
+    "text": "3,5"
+   },
+   {
+    "id": "d",
+    "text": "4,5"
+   },
+   {
+    "id": "e",
+    "text": "5,5"
+   },
+   {
+    "id": "f",
+    "text": "6,5"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A CVF é igual à diferença entre a CPT e o VR. A CPT e o VR são os pontos de interseção entre a abscissa e a curva de fluxo-volume, isto é, CPT = 5,5 ℓ e VR = 1,0 ℓ. Portanto, CVF = 5,5 – 1,0 = 4,5 ℓ.",
+  "reference": "Parte 7 (Respiração), questão 50, p. 207 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Volumes e espirometria",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-051",
+  "statement": "A curva de FEMV mostrada na figura anterior é utilizada como ferramenta de diagnóstico para identificar doenças pulmonares obstrutivas e restritivas. Em que ponto da curva o colapso das vias respiratórias limita o fluxo expiratório máximo de ar? [Figura no livro, p. 208 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A"
+   },
+   {
+    "id": "b",
+    "text": "B"
+   },
+   {
+    "id": "c",
+    "text": "C"
+   },
+   {
+    "id": "d",
+    "text": "D"
+   },
+   {
+    "id": "e",
+    "text": "E"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A curva de FEMV é criada quando o indivíduo inala o máximo de ar possível (ponto A, capacidade pulmonar total = 5,5 ℓ ) e, em seguida, expira o ar com esforço máximo até que nenhum ar possa ser expirado (ponto E, volume residual = 1,0 ℓ ). A porção descendente da curva indicada pela seta que aponta para baixo representa o FEM em cada volume pulmonar. Essa porção descendente da curva às vezes é designada como porção independente de esforço da curva, visto que o paciente não pode aumentar o fluxo expiratório para um nível mais elevado, mesmo quando realiza maior esforço expiratório.",
+  "reference": "Parte 7 (Respiração), questão 51, p. 208 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Circulação pulmonar",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-052",
+  "statement": "As curvas de FEMV mostradas na figura acima foram obtidas de uma pessoa saudável (curva vermelha) e de um homem de 57 anos de idade com dispneia (curva verde). Qual dos seguintes distúrbios provavelmente afeta o homem com dispneia? [Figura no livro, p. 209 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Asbestose"
+   },
+   {
+    "id": "b",
+    "text": "Enfisema pulmonar"
+   },
+   {
+    "id": "c",
+    "text": "Cifose"
+   },
+   {
+    "id": "d",
+    "text": "Escoliose"
+   },
+   {
+    "id": "e",
+    "text": "Silicose"
+   },
+   {
+    "id": "f",
+    "text": "Tuberculose pulmonar"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Nas doenças obstrutivas, como o enfisema pulmonar e a asma, a curva de FEMV começa e termina em volumes pulmonares anormalmente elevados, e as taxas de fluxo são mais baixas do que o normal para determinado volume pulmonar. A curva também pode ter uma aparência escavada, conforme mostrado na figura. As outras doenças listadas como alternativas são doenças pulmonares constritivas (com frequência, denominadas doenças pulmonares restritivas). Os volumes pulmonares são mais baixos do que o normal nas doenças pulmonares constritivas.",
+  "reference": "Parte 7 (Respiração), questão 52, p. 209 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Circulação pulmonar",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-053",
+  "statement": "Um homem de 62 anos de idade queixa-se de dificuldade para respirar. A figura anterior mostra uma curva de FEMV do paciente (linha verde) e de um indivíduo saudável normal (curva vermelha). Qual das alternativas a seguir explica melhor a curva de FEMV do paciente? [Figura no livro, p. 209 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Asbestose"
+   },
+   {
+    "id": "b",
+    "text": "Asma"
+   },
+   {
+    "id": "c",
+    "text": "Broncospasmo"
+   },
+   {
+    "id": "d",
+    "text": "Enfisema pulmonar"
+   },
+   {
+    "id": "e",
+    "text": "Idade avançada (pulmão senil)"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A asbestose é uma doença pulmonar constritiva caracterizada por fibrose intersticial difusa. Na doença pulmonar constritiva (mais comumente denominada doença pulmonar restritiva), a curva de FEMV começa e termina em volumes pulmonares anormalmente baixos, e, com frequência, as taxas de fluxo são mais altas do que o normal em qualquer volume pulmonar, como mostra a figura. São esperados volumes pulmonares maiores do que os normais na asma, no broncospasmo, no enfisema, na idade avançada e em outros casos nos quais as vias respiratórias estão estreitadas ou a tração radial das vias respiratórias é reduzida, facilitando o seu fechamento.",
+  "reference": "Parte 7 (Respiração), questão 53, p. 209 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Circulação pulmonar",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-054",
+  "statement": "A curva de FEMV mostrada na figura anterior (linha vermelha) foi obtida de um homem de 75 anos de idadeque fumou 40 cigarros por dia durante 60 anos. A curva de fluxo-volume em verde foi obtida desse homemm em condições de repouso. Qual dos seguintes conjuntos de alterações mais provavelmente se aplica a esse homem? [Figura no livro, p. 210 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Tolerância ao exercício: Diminuição; CPT: Diminuição; VR: Diminuição"
+   },
+   {
+    "id": "b",
+    "text": "Tolerância ao exercício: Diminuição; CPT: Aumento; VR: Aumento"
+   },
+   {
+    "id": "c",
+    "text": "Tolerância ao exercício: Diminuição; CPT: Normal; VR: Normal"
+   },
+   {
+    "id": "d",
+    "text": "Tolerância ao exercício: Aumento; CPT: Aumento; VR: Aumento"
+   },
+   {
+    "id": "e",
+    "text": "Tolerância ao exercício: Normal; CPT: Diminuição; VR: Diminuição"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A figura mostra que o esforço respiratório máximo é necessário durante condições de repouso, visto que a taxa de FEM é alcançada durante essas condições. Deve ficar claro que a capacidade desse homem de realizar exercício está acentuadamente reduzida. Ele fumou durante 60 anos, e é provável que tenha enfisema. Portanto, pode-se deduzir que a CPT, a CRF e o VR são maiores do que o normal. A CV é de apenas cerca de 3,4 ℓ, como mostra a figura.",
+  "reference": "Parte 7 (Respiração), questão 54, p. 210 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Volumes e espirometria",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-055",
+  "statement": "A figura anterior mostra uma expiração forçada de uma pessoa saudável (curva X) e de uma pessoa com doença pulmonar (curva Z). Qual é a relação (em porcentagem) de volume expiratório forçado no primeiro segundo expiração (VEF1)/capacidade vital forçada (CVF) nessas pessoas? [Figura no livro, p. 210 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Pessoa X: 80; Pessoa Z: 50"
+   },
+   {
+    "id": "b",
+    "text": "Pessoa X: 80; Pessoa Z: 40"
+   },
+   {
+    "id": "c",
+    "text": "Pessoa X: 100; Pessoa Z: 80"
+   },
+   {
+    "id": "d",
+    "text": "Pessoa X: 100; Pessoa Z: 60"
+   },
+   {
+    "id": "e",
+    "text": "Pessoa X: 90; Pessoa Z: 50"
+   },
+   {
+    "id": "f",
+    "text": "Pessoa X: 90; Pessoa Z: 60"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A CVF é a CV medida em uma expiração forçada. O VEF1 é a quantidade de ar que pode ser expelida dos pulmões durante o primeiro segundo de uma expiração forçada. A relação VEF1/CVF no indivíduo normal (curva X) é de 4 ℓ/5 ℓ = 80%, e, para o paciente (curva Z), de 2 ℓ/4 ℓ = 50%. A relação VEF1/CVF tem valor diagnóstico para diferenciar os padrões normal, obstrutivo e constritivo de uma expiração forçada.",
+  "reference": "Parte 7 (Respiração), questão 55, p. 210 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Volumes e espirometria",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-056",
+  "statement": "A figura anterior mostra expirações forçadas de uma pessoa com pulmões saudáveis (curva X) e de um paciente (curva Z). Qual das seguintes condições o paciente mais provavelmente apresenta? [Figura no livro, p. 211 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Asma"
+   },
+   {
+    "id": "b",
+    "text": "Broncospasmo"
+   },
+   {
+    "id": "c",
+    "text": "Enfisema pulmonar"
+   },
+   {
+    "id": "d",
+    "text": "Idade avançada"
+   },
+   {
+    "id": "e",
+    "text": "Silicose"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "A CVF é a CV medida em uma expiração forçada. O VEF1 é a quantidade de ar que pode ser expelida dos pulmões durante o primeiro segundo de uma expiração forçada. A relação VEF1/CVF para o indivíduo saudável (X) é de 4 ℓ/5 ℓ = 80%, e a relação VEF1/CVF para o paciente Z, de 3,0/3,5 = 86%. Com frequência, essa relação está aumentada na silicose e em outras doenças caracterizadas por fibrose intersticial, devido ao aumento de tração radial das vias respiratórias; isto é, as vias respiratórias são mantidas abertas em maior grau em determinado volume pulmonar, o que reduz a sua resistência ao fluxo de ar. A resistência das vias respiratórias está aumentada (portanto, a relação VEF1/CVF está diminuída) na asma, no broncospasmo, no enfisema e na idade avançada.",
+  "reference": "Parte 7 (Respiração), questão 56, p. 211 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Volumes e espirometria",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-057",
+  "statement": "Qual das alternativas a seguir descreve os gases sanguíneos durante um episódio de pneumonia (que produz áreas de condensação pulmonar)?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "PO2 arterial: Normal; Conteúdo de O2 arterial: Normal; PCO2 arterial: Normal"
+   },
+   {
+    "id": "b",
+    "text": "PO2 arterial: Normal; Conteúdo de O2 arterial: Normal; PCO2 arterial: Aumento"
+   },
+   {
+    "id": "c",
+    "text": "PO2 arterial: Diminuição; Conteúdo de O2 arterial: Normal; PCO2 arterial: Normal"
+   },
+   {
+    "id": "d",
+    "text": "PO2 arterial: Diminuição; Conteúdo de O2 arterial: Diminuição; PCO2 arterial: Aumento"
+   },
+   {
+    "id": "e",
+    "text": "PO2 arterial: Diminuição; Conteúdo de O2 arterial: Diminuição; PCO2 arterial: Diminuição"
+   },
+   {
+    "id": "f",
+    "text": "PO2 arterial: Diminuição; Conteúdo de O2 arterial: Diminuição; PCO2 arterial: Normal"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Na condensação de áreas pulmonares causada pela pneumonia, o pulmão inflamado é preenchido com líquido e restos celulares, resultando em diminuição da área de difusão. Além disso, a relação V/Q está diminuída, levando a hipóxia (diminuição da PO2 e do conteúdo de O2) e hipercapnia (aumento da PCO2).",
+  "reference": "Parte 7 (Respiração), questão 57, p. 211 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Doenças pulmonares",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-058",
+  "statement": "Qual das alternativas a seguir ocorre durante a atelectasia de um pulmão?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Aumento da PCO2 arterial"
+   },
+   {
+    "id": "b",
+    "text": "Redução de 40% na PO2"
+   },
+   {
+    "id": "c",
+    "text": "Fluxo sanguíneo normal no pulmão com atelectasia"
+   },
+   {
+    "id": "d",
+    "text": "Diminuição discreta do conteúdo arterial"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Na atelectasia de um pulmão, ocorre colapso do tecido pulmonar, o que aumenta a resistência ao fluxo sanguíneo. Além disso, a hipóxia no pulmão colapsado provoca vasoconstrição adicional. O efeito final consiste em deslocamento de sangue para o pulmão ventilado oposto, resultando na maior parte do fluxo no pulmão ventilado. Ocorre leve comprometimento da proporção V/Q. Na presença de alterações mínimas da relação V/Q, ocorrerão mudanças mínimas da PO2 e da PCO2. Portanto, deve haver uma discreta redução da PO2 arterial, da saturação e do conteúdo.",
+  "reference": "Parte 7 (Respiração), questão 58, p. 211 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Doenças pulmonares",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-059",
+  "statement": "As curvas de volume-pressão na figura anterior foram obtidas de um indivíduo normal e de um paciente com doença pulmonar. Qual das seguintes anormalidades tem maior probabilidade de estar presente no paciente? [Figura no livro, p. 212 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Asbestose"
+   },
+   {
+    "id": "b",
+    "text": "Enfisema pulmonar"
+   },
+   {
+    "id": "c",
+    "text": "Estenose mitral"
+   },
+   {
+    "id": "d",
+    "text": "Doença reumática (cardite reumática)"
+   },
+   {
+    "id": "e",
+    "text": "Silicose"
+   },
+   {
+    "id": "f",
+    "text": "Tuberculose pulmonar"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A perda das paredes alveolares, com destruição dos leitos capilares associados no pulmão enfisematoso, reduz a elastância (retração elástica) e aumenta a complacência. É importante ressaltar que a complacência é igual à mudança do volume pulmonar para determinada alteração da pressão transpulmonar; isto é, a complacência é igual às inclinações das relações volume-pressão mostradas na figura. A asbestose, a silicose (pneumoconiose causada pelo pó de sílica) e a tuberculose estão associadas à deposição de tecido fibroso nos pulmões, com consequente diminuição da complacência. A estenose mitral e a doença cardíaca reumática (que afeta a valva mitral) podem causar edema pulmonar, o que também diminui a complacência pulmonar.",
+  "reference": "Parte 7 (Respiração), questão 59, p. 212 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Circulação pulmonar",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-060",
+  "statement": "Um estudante de medicina de 34 anos de idade gera as curvas de fluxo-volume mostradas na figura anterior. A curva W é uma curva de FEMV normal gerada quando o estudante estava saudável. Qual das alternativas a seguir explica melhor a curva X? [Figura no livro, p. 212 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Crise de asma"
+   },
+   {
+    "id": "b",
+    "text": "Aspiração de alimento para a traqueia"
+   },
+   {
+    "id": "c",
+    "text": "Exercício físico intenso"
+   },
+   {
+    "id": "d",
+    "text": "Exercício físico leve"
+   },
+   {
+    "id": "e",
+    "text": "Respiração normal em repouso"
+   },
+   {
+    "id": "f",
+    "text": "Pneumonia"
+   },
+   {
+    "id": "g",
+    "text": "Tuberculose pulmonar"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A curva X representa o exercício intenso, com VC de cerca de 3 ℓ . Observe que a taxa de fluxo expiratório alcançou o valor máximo de quase 4,5 ℓ/s durante o exercício intenso. Esse efeito ocorreu devido à necessidade de um fluxo expiratório máximo de ar para deslocar o ar pelas vias respiratórias em virtude da alta frequência ventilatória associada ao exercício intenso. A respiração normal em repouso é representada pela curva Z; observe que o VC é inferior a 1 ℓ em condições de repouso. A curva Y foi registrada durante o exercício leve. Uma crise de asma ou a aspiração de carne aumentariam a resistência ao fluxo de ar dos pulmões, tornando improvável que a taxa de fluxo expiratório de ar se aproxime de seu valor máximo em determinado volume pulmonar. O VC não deve aumentar acentuadamente na pneumonia ou na tuberculose, e não deve ser possível alcançar o fluxo expiratório máximo de ar em determinado volume pulmonar na presença dessas doenças.",
+  "reference": "Parte 7 (Respiração), questão 60, p. 212 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Volumes e espirometria",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-061",
+  "statement": "Qual das alternativas a seguir descreve melhor a comparação da complacência pulmonar e dos níveis de surfactante em um lactente prematuro com síndrome da angústia respiratória infantil versus um lactente a termo normal?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Complacência pulmonar (lactente prematuro versus a termo): ↑; Níveis de surfactante (lactente prematuro versus a termo): ↓"
+   },
+   {
+    "id": "b",
+    "text": "Complacência pulmonar (lactente prematuro versus a termo): ↑; Níveis de surfactante (lactente prematuro versus a termo): ↑"
+   },
+   {
+    "id": "c",
+    "text": "Complacência pulmonar (lactente prematuro versus a termo): ↓; Níveis de surfactante (lactente prematuro versus a termo): ↓"
+   },
+   {
+    "id": "d",
+    "text": "Complacência pulmonar (lactente prematuro versus a termo): ↓; Níveis de surfactante (lactente prematuro versus a termo): ↑"
+   },
+   {
+    "id": "e",
+    "text": "Complacência pulmonar (lactente prematuro versus a termo): ↔; Níveis de surfactante (lactente prematuro versus a termo): ↑"
+   },
+   {
+    "id": "f",
+    "text": "Complacência pulmonar (lactente prematuro versus a termo): ↔; Níveis de surfactante (lactente prematuro versus a termo): ↓"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Um lactente prematuro com síndrome da angústia respiratória apresenta ausência ou níveis reduzidos de surfactante. A perda do surfactante cria maior tensão superficial. Como a tensão superficial é responsável por grande parte da elasticidade pulmonar, o seu aumento causará o aumento da elasticidade pulmonar, tornando o pulmão mais rígido e menos complacente.",
+  "reference": "Parte 7 (Respiração), questão 61, p. 213 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Mecânica respiratória",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-062",
+  "statement": "Em comparação com uma pessoa saudável normal, como a capacidade pulmonar total (CPT) e o fluxo expiratório máximo (FEM) modificam-se na doença pulmonar restritiva?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "CPT: ↑; FRM: ↓"
+   },
+   {
+    "id": "b",
+    "text": "CPT: ↓; FRM: ↓"
+   },
+   {
+    "id": "c",
+    "text": "CPT: ↑; FRM: ↑"
+   },
+   {
+    "id": "d",
+    "text": "CPT: ↓; FRM: ↑"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A capacidade pulmonar total e o FEM estão reduzidos na doença pulmonar restritiva.",
+  "reference": "Parte 7 (Respiração), questão 62, p. 213 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Circulação pulmonar",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-063",
+  "statement": "Um homem de 78 anos de idade que fumou 60 cigarros por dia durante 65 anos queixa-se de dispneia. O paciente é diagnosticado com enfisema pulmonar crônico. Qual dos seguintes conjuntos de alterações está presente nesse homem, em comparação com uma pessoa não fumante saudável?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Complacência pulmonar: Diminuição; Elastância pulmonar: Diminuição; CPT: Diminuição"
+   },
+   {
+    "id": "b",
+    "text": "Complacência pulmonar: Diminuição; Elastância pulmonar: Diminuição; CPT: Aumento"
+   },
+   {
+    "id": "c",
+    "text": "Complacência pulmonar: Diminuição; Elastância pulmonar: Aumento; CPT: Aumento"
+   },
+   {
+    "id": "d",
+    "text": "Complacência pulmonar: Aumento; Elastância pulmonar: Diminuição; CPT: Diminuição"
+   },
+   {
+    "id": "e",
+    "text": "Complacência pulmonar: Aumento; Elastância pulmonar: Diminuição; CPT: Aumento"
+   },
+   {
+    "id": "f",
+    "text": "Complacência pulmonar: Aumento; Elastância pulmonar: Aumento; CPT: Aumento"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "A perda de tecido pulmonar no enfisema leva ao aumento da complacência e à diminuição da elastância dos pulmões. A complacência pulmonar e a elastância sempre mudam em direções opostas; isto é, a complacência é inversamente proporcional à elastância. A CPT, o VR e a CRF estão aumentados no enfisema, porém a CV está diminuída.",
+  "reference": "Parte 7 (Respiração), questão 63, p. 213 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Doenças pulmonares",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-064",
+  "statement": "Enquanto respira ar ambiente, um paciente com doença pulmonar obstrutiva crônica apresenta PCO2 arterial sistêmica de 65 mmHg e PO2 de 40 mmHg. Administra-se oxigênio suplementar em uma concentração fracionada de 40% de oxigênio do gás inspirado (FIO2), resultando em aumento da PO2 para 55 mmHg e da PCO2 para 70 mmHg. Qual das alternativas a seguir descreve o O2 suplementar?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Restaurou o O2 arterial dissolvido para o normal"
+   },
+   {
+    "id": "b",
+    "text": "Não modificou a respiração"
+   },
+   {
+    "id": "c",
+    "text": "Reduziu a estimulação hipóxica da respiração"
+   },
+   {
+    "id": "d",
+    "text": "Aumentou a excreção pulmonar de CO2"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Houve o aumento da PO2, mas não para níveis normais. O aumento da PCO2 indica que ocorreu redução de VA. Nesse paciente, a VA foi impulsionada pela diminuição dos níveis de O2. Se a PCO2 estiver aumentada, não haverá aumento da excreção pulmonar de CO2.",
+  "reference": "Parte 7 (Respiração), questão 64, p. 213 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Circulação pulmonar",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-065",
+  "statement": "Há 35 anos, um homem de 75 anos de idade trabalhou durante 5 anos em uma fábrica em que o asbesto (amianto) era utilizado como isolante. O homem é diagnosticado com asbestose. Qual dos seguintes conjuntos de alterações esse homem apresenta em comparação com uma pessoa com pulmões saudáveis?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Complacência pulmonar: Diminuição; Elastância pulmonar: Diminuição; CPT: Diminuição"
+   },
+   {
+    "id": "b",
+    "text": "Complacência pulmonar: Diminuição; Elastância pulmonar: Aumento; CPT: Aumento"
+   },
+   {
+    "id": "c",
+    "text": "Complacência pulmonar: Diminuição; Elastância pulmonar: Aumento; CPT: Diminuição"
+   },
+   {
+    "id": "d",
+    "text": "Complacência pulmonar: Aumento; Elastância pulmonar: Diminuição; CPT: Diminuição"
+   },
+   {
+    "id": "e",
+    "text": "Complacência pulmonar: Aumento; Elastância pulmonar: Diminuição; CPT: Aumento"
+   },
+   {
+    "id": "f",
+    "text": "Complacência pulmonar: Aumento; Elastância pulmonar: Aumento; CPT: Aumento"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A asbestose é uma das doenças pulmonares ocupacionais (pneumoconioses) associadas à deposição de material fibroso (no caso da asbestose, poeira de amianto) nos pulmões (fibrose pulmonar), o que provoca diminuição da complacência pulmonar (i. e., distensibilidade) e aumento da elastância. A complacência pulmonar e a elastância modificam-se em direções opostas, visto que a complacência é inversamente proporcional à elastância. É um tanto surpreendente saber que a elastância de uma rocha é maior do que a elastância de uma tira de borracha; isto é, quanto mais difícil for deformar um objeto, maior será a sua elastância. A CPT, a CRF, o VR e a CV estão diminuídos em todos os tipos de doença pulmonar fibrótica.",
+  "reference": "Parte 7 (Respiração), questão 65, p. 213 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Circulação pulmonar",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-066",
+  "statement": "Em relação à pressão atmosférica, a pressão pleural em repouso é de –5 cmH2O. Qual deve ser a pressão alveolar ao fim de uma inspiração?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "–5 cmH2O"
+   },
+   {
+    "id": "b",
+    "text": "–2 cmH2O"
+   },
+   {
+    "id": "c",
+    "text": "0 cmH2O"
+   },
+   {
+    "id": "d",
+    "text": "2 cmH2O"
+   },
+   {
+    "id": "e",
+    "text": "5 cmH2O"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "No fim da inspiração, não há nenhum fluxo de ar, de modo que o gradiente de pressão é igual a 0. Por conseguinte, a pressão alveolar deve ser de 0 cmH2O em relação à pressão atmosférica.",
+  "reference": "Parte 7 (Respiração), questão 66, p. 214 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Mecânica respiratória",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-067",
+  "statement": "Em comparação com condições normais, quais das seguintes condições estarão presentes em um indivíduo saudável que corre meia-maratona?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Fluxo sanguíneo no ápice do pulmão: ↔; Condutância vascular pulmonar: ↓; Condutância das vias respiratórias: ↓; PO2 venosa pulmonar: ↔; PO2 do sangue venoso misto: ↔"
+   },
+   {
+    "id": "b",
+    "text": "Fluxo sanguíneo no ápice do pulmão: ↔; Condutância vascular pulmonar: ↑; Condutância das vias respiratórias: ↓; PO2 venosa pulmonar: ↔; PO2 do sangue venoso misto: ↑"
+   },
+   {
+    "id": "c",
+    "text": "Fluxo sanguíneo no ápice do pulmão: ↑; Condutância vascular pulmonar: ↑; Condutância das vias respiratórias: ↑; PO2 venosa pulmonar: ↑; PO2 do sangue venoso misto: ↔"
+   },
+   {
+    "id": "d",
+    "text": "Fluxo sanguíneo no ápice do pulmão: ↑; Condutância vascular pulmonar: ↑; Condutância das vias respiratórias: ↑; PO2 venosa pulmonar: ↑; PO2 do sangue venoso misto: ↓"
+   },
+   {
+    "id": "e",
+    "text": "Fluxo sanguíneo no ápice do pulmão: ↑; Condutância vascular pulmonar: ↑; Condutância das vias respiratórias: ↓; PO2 venosa pulmonar: ↑; PO2 do sangue venoso misto: ↓"
+   },
+   {
+    "id": "f",
+    "text": "Fluxo sanguíneo no ápice do pulmão: ↔; Condutância vascular pulmonar: ↑; Condutância das vias respiratórias: ↓; PO2 venosa pulmonar: ↔; PO2 do sangue venoso misto: ↑"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Com o exercício, há o aumento do débito cardíaco, aumentando, portanto, o fluxo sanguíneo em toda a vasculatura pulmonar. Logo, há maior fluxo na base (zona 3) dos pulmões (por efeito da lei da gravidade), mas também ocorre o aumento de fluxo no ápice (zona 1), melhorando o processo de troca gasosa. Com o aumento do fluxo, ocorre o aumento do diâmetro dos vasos sanguíneos pulmonares, o que, consequentemente, lava ao aumento da condutância vascular. Com o aumento da ventilação, há maior pressão negativa no espaço pleural, com consequente abertura e aumento da condutância das vias respiratórias. A PO2 venosa pulmonar corresponde ao sangue após a sua passagem pelos pulmões. Com o exercício, existe melhor relação V/Q, de modo que a PO2 venosa pulmonar está elevada. A PO2 do sangue venoso misto é a do sangue que chega dos tecidos, de modo que haverá uma queda, devido ao metabolismo aumentado.",
+  "reference": "Parte 7 (Respiração), questão 67, p. 214 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Circulação pulmonar",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-068",
+  "statement": "Qual das alternativas a seguir deve aumentar a condutância das vias respiratórias?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Estimulação dos nervos parassimpáticos que vão para os pulmões"
+   },
+   {
+    "id": "b",
+    "text": "Baixos volumes pulmonares"
+   },
+   {
+    "id": "c",
+    "text": "Liberação de histamina pelos mastócitos"
+   },
+   {
+    "id": "d",
+    "text": "Inspiração até a CPT"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A estimulação dos nervos parassimpáticos para o pulmão diminui o diâmetro das vias respiratórias, levando à diminuição da condutância e ao aumento da resistência. Com baixos volumes pulmonares, ocorre colapso das vias respiratórias, diminuindo a condutância. A histamina diminui diretamente o diâmetro das vias respiratórias, com diminuição da condutância. A inspiração até a CPT resulta em pressão torácica negativa, o que ajuda a abrir as vias respiratórias e aumenta a condutância, diminuindo a resistência.",
+  "reference": "Parte 7 (Respiração), questão 68, p. 214 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Mecânica respiratória",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-069",
+  "statement": "Com o desenvolvimento de insuficiência cardíaca congestiva e a ausência de outras afecções, qual dos seguintes mecanismos é mais importante para a prevenção de edema pulmonar?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Retenção de sal e de água pelos rins"
+   },
+   {
+    "id": "b",
+    "text": "Aumento da pressão alveolar devido à ventilação forçada"
+   },
+   {
+    "id": "c",
+    "text": "Aumento do surfactante"
+   },
+   {
+    "id": "d",
+    "text": "Eliminação de proteínas intersticiais, devido ao aumento da filtração de líquido pelos capilares"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "À medida que a pressão capilar pulmonar aumenta, ocorre a filtração de líquido nos espaços intersticiais. Esse líquido é removido pelos vasos linfáticos, juntamente a proteínas, diminuindo, assim, a pressão osmótica intersticial e minimizando a filtração de líquido dos capilares.",
+  "reference": "Parte 7 (Respiração), questão 69, p. 214 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Circulação pulmonar",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-070",
+  "statement": "Um paciente está deitado em repouso com um cateter em artéria e veia femorais. A PO2 arterial é de 95 mmHg, e a PCO2 arterial, de 38 mmHg. O fluxo sanguíneo total para os músculos da perna direita é de 350 mℓ/min. Com o teste, administra-se acetilcolina, um vasodilatador, na artéria femoral direita. Qual das seguintes alterações deverá ocorrer no sangue venoso da perna direita desse paciente?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "PO2 venosa: ↑; PCO2 venosa: ↓"
+   },
+   {
+    "id": "b",
+    "text": "PO2 venosa: ↓; PCO2 venosa: ↑"
+   },
+   {
+    "id": "c",
+    "text": "PO2 venosa: ↓; PCO2 venosa: ↔"
+   },
+   {
+    "id": "d",
+    "text": "PO2 venosa: ↔; PCO2 venosa: ↑"
+   },
+   {
+    "id": "e",
+    "text": "PO2 venosa: ↑; PCO2 venosa: ↑"
+   },
+   {
+    "id": "f",
+    "text": "PO2 venosa: ↓; PCO2 venosa: ↓"
+   },
+   {
+    "id": "g",
+    "text": "PO2 venosa: ↔; PCO2 venosa: ↔"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "O oxigênio venoso em um tecido depende do equilíbrio entre fluxo e metabolismo. Se houver aumento do fluxo, a PO2 venosa aumentará. Se houver redução do fluxo, a PO2 venosa diminuirá. A PCO2 venosa é um equilíbrio entre o metabolismo tecidual e o fluxo. No metabolismo tecidual em repouso, a diminuição do fluxo resulta em aumento da PCO2 venosa e diminuição da eliminação de CO2. Se o fluxo aumentar, haverá maior eliminação da PCO2, resultando em diminuição da PCO2 venosa.",
+  "reference": "Parte 7 (Respiração), questão 70, p. 214 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Respiração",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-071",
+  "statement": "Mulher de 54 anos com doença pulmonar obstrutiva crônica (DPOC) é admitida no hospital devido à dispneia. A gasometria arterial é a seguinte: PO2 = 75 mmHg PCO2 = 45 mmHg pH = 7,29 Qual das seguintes alterações pulmonares ocorre nessa mulher?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Diminuição do impulso da ventilação, levando à gasometria anormal"
+   },
+   {
+    "id": "b",
+    "text": "Diminuição da resistência das vias respiratórias"
+   },
+   {
+    "id": "c",
+    "text": "Aprisionamento de ar nos alvéolos"
+   },
+   {
+    "id": "d",
+    "text": "Normalização da relação V/Q nos pulmões"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A DPOC indica a presença de ar em excesso nos pulmões, devido à infecção crônica, que inclui obstrução das vias respiratórias por muco, levando ao aumento da resistência das vias respiratórias, juntamente à destruição das paredes alveolares. A gasometria anormal deve-se a anormalidades na difusão e na relação V/Q. Ocorre diminuição da capacidade de difusão dos pulmões. Algumas partes do pulmão apresentam baixa relação V/Q e shunt, ao passo que outras têm alta relação V/Q e espaço morto.",
+  "reference": "Parte 7 (Respiração), questão 71, p. 215 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Circulação pulmonar",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-072",
+  "statement": "Após 40 anos de tabagismo, mulher é diagnosticada com DPOC. Qual dos seguintes conjuntos de alterações essa mulher apresenta, em comparação com uma pessoa com pulmões saudáveis?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Capacidade vital forçada: Diminuição; VEF 1: Diminuição; CPT: Diminuição"
+   },
+   {
+    "id": "b",
+    "text": "Capacidade vital forçada: Diminuição; VEF 1: Aumento; CPT: Aumento"
+   },
+   {
+    "id": "c",
+    "text": "Capacidade vital forçada: Diminuição; VEF 1: Aumento; CPT: Diminuição"
+   },
+   {
+    "id": "d",
+    "text": "Capacidade vital forçada: Aumento; VEF 1: Diminuição; CPT: Diminuição"
+   },
+   {
+    "id": "e",
+    "text": "Capacidade vital forçada: Diminuição; VEF 1: Diminuição; CPT: Aumento"
+   },
+   {
+    "id": "f",
+    "text": "Capacidade vital forçada: Aumento; VEF 1: Aumento; CPT: Aumento"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "Um paciente com DPOC apresenta obstrução das vias respiratórias, o que leva ao aprisionamento de ar e ao aumento da CPT. O indivíduo com obstrução das vias respiratórias expira menos ar no primeiro segundo e VEF1, devido à maior resistência. A capacidade vital forçada é ligeiramente menor no indivíduo com DPOC em comparação com uma pessoa sem essa doença.",
+  "reference": "Parte 7 (Respiração), questão 72, p. 215 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Volumes e espirometria",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-073",
+  "statement": "Se as pressões arterial pulmonar e atrial esquerda médias forem de 25 e 5 mmHg, respectivamente, e o fluxo sanguíneo total for de 5 ℓ/min, qual é a resistência vascular pulmonar?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "0,001 mmHg/mℓ/min"
+   },
+   {
+    "id": "b",
+    "text": "0,002 mmHg/mℓ/min"
+   },
+   {
+    "id": "c",
+    "text": "0,004 mmHg/mℓ/min"
+   },
+   {
+    "id": "d",
+    "text": "0,005 mmHg/mℓ/min"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Fluxo = Dpressão/resistência 5 ℓ/min = 5.000 mℓ/min = (25 – 5 = 20 mmHg)/R R = 20 mmHg/5.000 mℓ/min = 4 mmHg/1.000 mℓ/min = 0,004 mmHg/mℓ/min.",
+  "reference": "Parte 7 (Respiração), questão 73, p. 215 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Circulação pulmonar",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-074",
+  "statement": "Qual das afirmativas a seguir é verdadeira?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Os gases expirados são iguais aos gases alveolares"
+   },
+   {
+    "id": "b",
+    "text": "A PO2 expirada é maior do que a PO2 alveolar"
+   },
+   {
+    "id": "c",
+    "text": "A PCO2 expirada é maior do que a PCO2 alveolar"
+   },
+   {
+    "id": "d",
+    "text": "A PCO2 expirada é menor do que a PCO2 atmosférica"
+   },
+   {
+    "id": "e",
+    "text": "A PCO2 expirada é menor do que a PCO2 alveolar"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "O ar expirado é uma combinação de cerca de 150 mℓ de espaço morto, PO2 elevada (150 mmHg) e CO2 baixo (1 mmHg) e 350 mℓ de ar alveolar, PO2 = 100 e PCO2 = 40. A PO2 expirada é, portanto, mais alta que a PO2 alveolar, e a PCO2 expirada é menor que a PCO2 alveolar.",
+  "reference": "Parte 7 (Respiração), questão 74, p. 215 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Ventilação-perfusão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-075",
+  "statement": "Administra-se uma transfusão de 500 mℓ de sangue, que consiste em 90% de hemácias, a um paciente sem problemas respiratórios e com gasometria normal. O que ocorrerá?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Aumento da PO2 arterial"
+   },
+   {
+    "id": "b",
+    "text": "Redução da PCO2 arterial"
+   },
+   {
+    "id": "c",
+    "text": "Aumento da saturação arterial"
+   },
+   {
+    "id": "d",
+    "text": "Redução do conteúdo de oxigênio arterial"
+   },
+   {
+    "id": "e",
+    "text": "Aumento do conteúdo de oxigênio arterial"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "A PO2 e a PCO2 arteriais fornecem uma medida do que está dissolvido no plasma e não se modificam com o hematócrito. Uma pessoa anêmica com pulmões normais apresentará gasometria normal. Se a PO2 não se modificar, não haverá, portanto, alteração da saturação. A adição de hemácias apenas aumentará o hematócrito, o que aumentará o conteúdo de oxigênio arterial. Conteúdo = g de Hb/100 mℓ × 1,34 mℓ O2/g de Hb.",
+  "reference": "Parte 7 (Respiração), questão 75, p. 215 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Respiração",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-076",
+  "statement": "Um paciente apresenta lesão inflamatória nos nervos intercostais, que inervam os músculos intercostais externos. Qual das seguintes opções deve estar afetada?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Inspiração normal"
+   },
+   {
+    "id": "b",
+    "text": "Expiração normal"
+   },
+   {
+    "id": "c",
+    "text": "Inspiração forçada"
+   },
+   {
+    "id": "d",
+    "text": "Expiração forçada"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Os músculos intercostais externos são utilizados para a inspiração quando há necessidade de respiração acima do normal (hiperventilação). Portanto, esse paciente teria um problema com a inspiração forçada.",
+  "reference": "Parte 7 (Respiração), questão 76, p. 216 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Mecânica respiratória",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-077",
+  "statement": "Um banqueiro de 55 anos de idade começou a sentir desconforto torácico aos esforços há 3 anos. Ele Ele procurou ajuda médica. No entanto, recentemente, ele teve um episódio de dor torácica aguda e intensa e é admitido no hospital. Ele apresentava dispneia e expectorava um líquido espumoso. A radiografia de tórax revelou congestão na vasculatura pulmonar, e o eletrocardiograma (ECG) evidenciou elevação do segmento ST. A PO2 arterial era de 59 mmHg, a PCO2, de 35 mmHg, e o pH, de 7,35. Administrou-se oxigênio a 100%, o, o que produziu um aumento da PO2 arterial para 150 mmHg. Como estavam o espaço morto e o sangue desviado ( shunt) nos pulmões desse paciente em comparação com o fluxo sanguíneo normal?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Espaço morto: ↑; Fluxo de sangue desviado: ↑"
+   },
+   {
+    "id": "b",
+    "text": "Espaço morto: ↑; Fluxo de sangue desviado: ↔"
+   },
+   {
+    "id": "c",
+    "text": "Espaço morto: ↓; Fluxo de sangue desviado: ↓"
+   },
+   {
+    "id": "d",
+    "text": "Espaço morto: ↔; Fluxo de sangue desviado: ↑"
+   },
+   {
+    "id": "e",
+    "text": "Espaço morto: ↓; Fluxo de sangue desviado: ↑"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A PCO2 normal sugere que o controle ventilatório desse paciente está normal. Se a adição de 100% de PO2 não aumentar a PO2 arterial, isso mostra que existe uma quantidade de sangue que é incapaz de captar o oxigênio, devido a algum problema com a difusão. A condição desse paciente sugere edema pulmonar grave e difusão inadequada através dos pulmões. Portanto, o fluxo de sangue pelos alvéolos preenchidos com líquido (pneumonia) está atuando como shunt, de modo que não há difusão de oxigênio.",
+  "reference": "Parte 7 (Respiração), questão 77, p. 216 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Ventilação-perfusão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-078",
+  "statement": "Em um indivíduo normal ao nível do mar com respiração de 50% de O2, qual dos seguintes compartimentos apresenta a menor pressão parcial de CO2?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Veia pulmonar, na região basal dos pulmões"
+   },
+   {
+    "id": "b",
+    "text": "Ar alveolar, na zona II (região média)"
+   },
+   {
+    "id": "c",
+    "text": "Sangue arterial pulmonar"
+   },
+   {
+    "id": "d",
+    "text": "Espaço morto anatômico, ao fim da inspiração"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Mesmo com uma respiração de 50% de O2, não haverá alteração dos níveis de CO2 na artéria pulmonar (45 mmHg), na veia pulmonar (40 mmHg) e nos alvéolos (40 mmHg). O espaço morto anatômico no fim da inspiração é semelhante ao ar atmosférico e tem menos de 1 mmHg CO2.",
+  "reference": "Parte 7 (Respiração), questão 78, p. 216 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Circulação pulmonar",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-079",
+  "statement": "Em comparação com uma curva de dissociação de O2 normal, uma curva desviada para a direita:",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Permite a liberação de mais O2 do sangue para determinada PO2"
+   },
+   {
+    "id": "b",
+    "text": "Permite a liberação de menos CO2 do sangue para determinada queda da PO2"
+   },
+   {
+    "id": "c",
+    "text": "Permite maior carga transportada de oxigênio do sangue nos pulmões"
+   },
+   {
+    "id": "d",
+    "text": "Reduz a quantidade máxima de oxigênio que pode ser transportada pelo sangue"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "O desvio na curva resulta em diminuição da afinidade da hemoglobina pelo oxigênio. Esse desvio ocorre em resposta ao aumento da temperatura, dos íons hidrogênio e do CO2. Normalmente, esses aumentos ocorrem no tecido metabolicamente ativo. O desvio na curva mantém um gradiente para a difusão, liberando mais O2 para os tecidos, o que representa um efeito benéfico.",
+  "reference": "Parte 7 (Respiração), questão 79, p. 216 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Transporte de O2 e CO2",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-080",
+  "statement": "Em uma pessoa anêmica com pulmões normais:",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "O CO2 arterial sistêmico está normal"
+   },
+   {
+    "id": "b",
+    "text": "O O2 venoso sistêmico está normal"
+   },
+   {
+    "id": "c",
+    "text": "O O2 arterial sistêmico está acima do normal"
+   },
+   {
+    "id": "d",
+    "text": "O CO2 venoso sistêmico está abaixo do normal"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "No indivíduo com anemia, os valores de CO2 estarão normais. O conteúdo de oxigênio arterial e venoso estará diminuído.",
+  "reference": "Parte 7 (Respiração), questão 80, p. 216 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Respiração",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-081",
+  "statement": "Um tabagista de longa data é encaminhado para você por um colega que já solicitou a realização de prova funcional pulmonar (PFP). Os resultados são os seguintes (* indica um valor fora do IC 95%):1 Qual é o diagnóstico? (Previsto / medido / % do previsto) CVF (ℓ): 6,0 / 3,8 / 63*; VEF1 (ℓ): 5,0 / 2,2 / 44*; VEF1/CVF (%): 83 / 58* / 67*; CV: 6,0 / 4,0 / 67*; CPT: 7,5 / 8,8 / 117*; VR: 1,8 / 2,2 / 122*; CRF: 3,5 / 3,9 / 111.",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Doença pulmonar obstrutiva"
+   },
+   {
+    "id": "b",
+    "text": "Pulmões colabados (atelectasia)"
+   },
+   {
+    "id": "c",
+    "text": "Obstrução e atelectasia combinadas"
+   },
+   {
+    "id": "d",
+    "text": "Doença vascular periférica"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A diminuição da CVF e do VEF1 com aumento da CPT é classificada como obstrução das vias respiratórias.",
+  "reference": "Parte 7 (Respiração), questão 81, p. 216 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Volumes e espirometria",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-082",
+  "statement": "Os quimiorreceptores periféricos produzirão o maior aumento da ventilação em substituição a qual das seguintes opções?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Respiração de 30% de oxigênio"
+   },
+   {
+    "id": "b",
+    "text": "Anemia que diminui o hematócrito para 30%"
+   },
+   {
+    "id": "c",
+    "text": "Envenenamento moderado por monóxido de carbono"
+   },
+   {
+    "id": "d",
+    "text": "Infusão de ácido láctico"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O aumento do impulso de ventilação pelos quimiorreceptores periféricos deve-se, por ordem de importância, à diminuição da PO , ao aumento da PCO ou da concentração de íons H+ e à redução do pH. Com 30% de O2, a PO2 não diminui. Na anemia, não ocorre redução da PO2 arterial. A respiração de CO resulta em diminuição da ligação do oxigênio à hemoglobina e diminuição de seu conteúdo, porém não ocorre redução da PO arterial. A diminuição do pH e o aumento dos íons H+ após a infusão de ácido láctico ativarão os quimiorreceptores periféricos para aumentar a ventilação.",
+  "reference": "Parte 7 (Respiração), questão 82, p. 217 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Controle da respiração",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-083",
+  "statement": "Em pacientes com hipercapnia (elevação da PCO2) crônica, o impulso  para a respiração é substituído por um impulso .",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Hipóxico; hipercápnico"
+   },
+   {
+    "id": "b",
+    "text": "Hipercápnico; hipóxico"
+   },
+   {
+    "id": "c",
+    "text": "Apnêustico; pneumotáxico"
+   },
+   {
+    "id": "d",
+    "text": "Pneumotáxico; apnêustico"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Em geral, o impulso para a respiração ocorre por meio de mudanças do pH nos quimiorreceptores centrais. Entretanto, se a PCO2 aumentar devido à presença de doença pulmonar grave, o impulso hipóxico dos quimiorreceptores periféricos torna-se mais importante.",
+  "reference": "Parte 7 (Respiração), questão 83, p. 217 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Controle da respiração",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-084",
+  "statement": "Qual das seguintes alterações da PO2 teria maior efeito sobre a saturação de O2 do sangue?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "De 0 mmHg para 20 mmHg"
+   },
+   {
+    "id": "b",
+    "text": "De 20 mmHg para 40 mmHg"
+   },
+   {
+    "id": "c",
+    "text": "de 40 mmHg para 70 mmHg"
+   },
+   {
+    "id": "d",
+    "text": "de 80 mmHg para 100 mmHg"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Ao analisar a curva de dissociação da hemoglobina, constata-se que, em uma PO2 de 0 mmHg, a saturação é de 0, e, em 20 mmHg, a saturação é de 25% (aumento de 25% na saturação). Em 40 mmHg, a saturação é de 75%, o que corresponde a um aumento de 50% na saturação a partir de 20 mmHg.",
+  "reference": "Parte 7 (Respiração), questão 84, p. 217 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Transporte de O2 e CO2",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-085",
+  "statement": "O(A)  da concentração de  do líquido cefalorraquidiano (liquor) é considerado(a) um estímulo direto para o aumento da ventilação alveolar por meio dos quimiorreceptores centrais.",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Aumento; CO2"
+   },
+   {
+    "id": "b",
+    "text": "Diminuição; CO2"
+   },
+   {
+    "id": "c",
+    "text": "Diminuição; H+"
+   },
+   {
+    "id": "d",
+    "text": "Aumento; H+"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Os quimiorreceptores centrais respondem diretamente a mudanças do H+ em resposta ao aumento da PCO2 do sangue.",
+  "reference": "Parte 7 (Respiração), questão 85, p. 217 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Controle da respiração",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-086",
+  "statement": "A hemorragia aguda provoca a redução da concentração de Hb para 60% do normal em um indivíduo saudável nos demais aspectos. Se a ventilação alveolar e a taxa de consumo de oxigênio permanecerem as mesmas de antes da hemorragia, qual das seguintes opções ocorrerá após a hemorragia?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "PO2 arterial normal, PO2 venosa normal"
+   },
+   {
+    "id": "b",
+    "text": "PO2 arterial baixa, PO2 venosa normal"
+   },
+   {
+    "id": "c",
+    "text": "PO2 arterial baixa, PO2 venosa baixa"
+   },
+   {
+    "id": "d",
+    "text": "PO2 arterial normal, PO2 venosa baixa"
+   },
+   {
+    "id": "e",
+    "text": "PO2 arterial alta, PO2 venosa normal"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A hemorragia provoca o enchimento de líquido a partir do espaço intersticial para manter o volume sanguíneo. Isso resulta em diminuição do hematócrito. Com a redução do hematócrito, haverá a diminuição do conteúdo arterial. Entretanto, a PO2 arterial permanecerá normal. Como o metabolismo tecidual permanece inalterado, os tecidos utilizarão, em média, 5 mℓ de O2/100 mℓ de sangue. Iniciando a partir de um conteúdo arterial mais baixo, causado pela hemorragia, o conteúdo de oxigênio venoso será menor, resultando em PO2 venosa mais baixa.",
+  "reference": "Parte 7 (Respiração), questão 86, p. 217 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Respiração",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p07-087",
+  "statement": "Quando um pneumotórax é induzido, a parede torácica , ao passo que os pulmões .",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Colapsa, se expandem"
+   },
+   {
+    "id": "b",
+    "text": "Se expande, colapsam"
+   },
+   {
+    "id": "c",
+    "text": "Não se altera, não se alteram"
+   },
+   {
+    "id": "d",
+    "text": "Colapsa, colapsam"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A pressão negativa no espaço pleural tende a tracionar a parede torácica e a expandir os pulmões. Quando há uma abertura na parede torácica e o espaço pleural é atmosférico, a parede torácica se expande para fora, e os pulmões colapsam. No indivíduo saudável durante a respiração normal, a inspiração geralmente é considerada passiva, devido à tendência natural à expansão da caixa torácica. __________________",
+  "reference": "Parte 7 (Respiração), questão 87, p. 218 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Mecânica respiratória",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ }
+]

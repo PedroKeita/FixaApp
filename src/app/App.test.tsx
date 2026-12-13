@@ -10,6 +10,7 @@ import { STORAGE_KEYS } from '../storage/appDataRepository';
 import { createMemoryStore } from '../storage/local/localKeyValue';
 import type { KeyValueStore } from '../storage/ports/KeyValueStore';
 import { App } from './App';
+import { sampleQuestions } from './sampleQuestions';
 
 let store: KeyValueStore;
 
@@ -25,6 +26,7 @@ async function open(initial: Record<string, string> = {}) {
     <App
       openStore={async () => ({ store, warnings: [] })}
       startScreen="home"
+      defaultQuestions={sampleQuestions}
     />,
   );
 }

@@ -1,0 +1,2864 @@
+[
+ {
+  "id": "guyton-p10-001",
+  "statement": "Qual das alternativas a seguir descreve melhor a potência refrativa de uma lente que focaliza raios de luz paralelos em um ponto situado a uma distância de 2 m do centro de refração da lente (em dioptrias)?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "0,5"
+   },
+   {
+    "id": "b",
+    "text": "1,0"
+   },
+   {
+    "id": "c",
+    "text": "2,0"
+   },
+   {
+    "id": "d",
+    "text": "10,0"
+   },
+   {
+    "id": "e",
+    "text": "20,0"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A potência refrativa de uma lente é medida em dioptrias. A potência refrativa em dioptrias de uma lente convexa é igual a 1 m dividido pela sua distância focal. Assim, uma lente esférica que converge raios de luz paralelos para um ponto focal a 1 m além da lente tem potência refrativa de 1,0 dioptria. Se a lente focalizar raios de luz paralelos em um ponto situado a uma distância de 2 m do centro de refração da lente, a lente tem potência refrativa de 0,5 dioptria (alternativa A). Além disso, uma lente capaz de convergir os raios de luz paralelos para um ponto focal a apenas 10 cm (0,10 m) além da lente tem potência refrativa de +10 dioptrias.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 1, p. 256 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-002",
+  "statement": "Um homem de 62 anos de idade consulta o seu médico devido à dificuldade de enxergar enquanto dirige à noite. O homem apresenta, com frequência, fezes de odor fétido. A análise das fezes revela alto conteúdo de gordura digerida. A diminuição dos níveis de qual das seguintes substâncias tem maior probabilidade de causar a cegueira noturna desse homem?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "2-Monoglicerídios"
+   },
+   {
+    "id": "b",
+    "text": "Aminoácidos"
+   },
+   {
+    "id": "c",
+    "text": "Ácidos graxos livres"
+   },
+   {
+    "id": "d",
+    "text": "Glicose"
+   },
+   {
+    "id": "e",
+    "text": "Vitamina A"
+   },
+   {
+    "id": "f",
+    "text": "Vitamina C"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "A cegueira à noite ocorre em indivíduos com grave deficiência de vitamina A, visto que, na ausência dessa vitamina, as quantidades de retinal e de rodopsina que podem ser formadas estão acentuadamente diminuídas. Essa condição é denominada cegueira noturna, uma vez que a quantidade de luz disponível à noite é muito pequena para possibilitar a visão em pessoas com deficiência de vitamina A. Esse homem está perdendo gordura nas fezes, e a vitamina A é uma vitamina lipossolúvel que também é perdida nas fezes.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 2, p. 256 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-003",
+  "statement": "Uma mulher de 42 anos de idade visita o oftalmologista com queixa de dificuldade de enxergar. Os exames mostram que o olho direito dela apresenta pressão intraocular de 34 mmHg, ao passo que o olho esquerdo tem pressão intraocular de 38 mmHg (faixa de referência, 12 a 20 mmHg). Qual das alternativas a seguir é a causa mais provável do aumento da pressão intraocular dos dois olhos dessa mulher?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Diminuição da resistência hidráulica dos espaços trabeculares"
+   },
+   {
+    "id": "b",
+    "text": "Diminuição da produção de humor aquoso"
+   },
+   {
+    "id": "c",
+    "text": "Aumento da resistência hidráulica dos espaços trabeculares"
+   },
+   {
+    "id": "d",
+    "text": "Aumento da produção de humor aquoso"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "O glaucoma, uma das causas mais comuns de cegueira, é uma doença dos olhos em que a pressão intraocular se torna patologicamente alta, apresentando, às vezes, elevação aguda de até 60 a 70 mmHg. Pressões superiores a 25 a 30 mmHg podem causar perda da visão quando mantidas por longos períodos. Na maioria dos casos, a pressão anormalmente alta resulta do aumento da resistência ao fluxo de líquido através dos espaços trabeculares (alternativa C) para o canal de Schlemm, na junção iridocorneal. Por exemplo, na inflamação ocular aguda, os leucócitos e restos teciduais podem bloquear os espaços trabeculares e causar elevação aguda da pressão intraocular. Nas condições crônicas, particularmente em indivíduos idosos, a oclusão fibrosa dos espaços trabeculares parece constituir a causa mais provável.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 3, p. 256 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-004",
+  "statement": "Uma mulher de 42 anos de idade visita o oftalmologista com queixa de dificuldade de enxergar. Os exames mostram que o olho direito dela apresenta pressão intraocular de 34 mmHg, ao passo que o olho esquerdo tem pressão intraocular de 38 mmHg (faixa de referência, 12 a 20 mmHg). Todas as alternativas a seguir têm probabilidade de ocorrer nos olhos dessa paciente, EXCETO uma. Qual é a EXCEÇÃO?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Compressão dos axônios"
+   },
+   {
+    "id": "b",
+    "text": "Bloqueio do fluxo axonal do citoplasma"
+   },
+   {
+    "id": "c",
+    "text": "Nutrição diminuída dos corpos celulares neuronais"
+   },
+   {
+    "id": "d",
+    "text": "Diminuição da nutrição da retina"
+   },
+   {
+    "id": "e",
+    "text": "Hipertrofia da lente"
+   },
+   {
+    "id": "f",
+    "text": "Isquemia da retina"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "As pressões intraoculares extremamente altas podem causar cegueira em dias ou horas. À medida que a pressão se eleva, os axônios do nervo óptico sofrem compressão, saindo do bulbo do olho no disco óptico. Acredita-se que essa compressão bloqueie o fluxo axônico de citoplasma dos corpos celulares neuronais da retina nas fibras do nervo óptico que levam ao cérebro. O resultado consiste em falta de nutrição adequada das fibras, o que provoca a morte das fibras envolvidas. É possível que a compressão da artéria da retina, que entra no bulbo do olho pelo disco óptico, também contribua para o dano neuronal ao reduzir a nutrição da retina (i. e., ocorre isquemia da retina). Não há motivo para suspeitar de hipertrofia da lente (alternativa E) nessa paciente com glaucoma.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 4, p. 256 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-005",
+  "statement": "Uma menina de 14 anos de idade está sentada em uma sala de cinema escura durante 2 horas e, em seguida, sai do local. Qual das alternativas a seguir descreve melhor a permeabilidade aos íons sódio e potássio nos bastonetes em resposta ao início das condições fotópicas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Diminuição da permeabilidade ao sódio, diminuição da permeabilidade ao potássio"
+   },
+   {
+    "id": "b",
+    "text": "Diminuição da permeabilidade ao sódio, aumento da permeabilidade ao potássio"
+   },
+   {
+    "id": "c",
+    "text": "Diminuição da permeabilidade ao sódio, sem alteração na permeabilidade ao potássio"
+   },
+   {
+    "id": "d",
+    "text": "Aumento da permeabilidade ao sódio, diminuição da permeabilidade ao potássio"
+   },
+   {
+    "id": "e",
+    "text": "Aumento da permeabilidade ao sódio, aumento da permeabilidade ao potássio"
+   },
+   {
+    "id": "f",
+    "text": "Aumento da permeabilidade ao sódio, sem alteração na permeabilidade ao potássio"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Quando a rodopsina no segmento externo do bastonete é exposta à luz, ela é ativada e começa a se decompor. Em seguida, ocorre o fechamento dos canais de sódio dependentes de GMPc, com consequente diminuição da permeabilidade ao sódio (alternativa C). Os canais de potássio não são dependentes de GMPc, de modo que permanecem abertos em condições tanto fotópicas quanto escotópicas.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 5, p. 257 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-006",
+  "statement": "Uma estudante de 32 anos de idade com visão 6/6 redireciona o seu olhar de um prédio distante para a tela do seu computador. Qual das seguintes mudanças descreve mais adequadamente as respostas da lente, do músculo ciliar e do sistema parassimpático à mudança de olhar para a tela do computador?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Lente mais espessa, contração do músculo ciliar, aumento da estimulação parassimpática"
+   },
+   {
+    "id": "b",
+    "text": "Lente mais espessa, contração do músculo ciliar, diminuição da estimulação parassimpática"
+   },
+   {
+    "id": "c",
+    "text": "Lente mais espessa, relaxamento do músculo ciliar, aumento da estimulação parassimpática"
+   },
+   {
+    "id": "d",
+    "text": "Lente mais espessa, relaxamento do músculo ciliar, diminuição da estimulação parassimpática"
+   },
+   {
+    "id": "e",
+    "text": "Lente mais fina, contração do músculo ciliar, aumento da estimulação parassimpática"
+   },
+   {
+    "id": "f",
+    "text": "Lente mais fina, contração do músculo ciliar, diminuição da estimulação parassimpática"
+   },
+   {
+    "id": "g",
+    "text": "Lente mais espessa, relaxamento do músculo ciliar, aumento da estimulação parassimpática"
+   },
+   {
+    "id": "h",
+    "text": "Lente mais fina, contração do músculo ciliar, diminuição da estimulação parassimpática"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "O músculo ciliar é controlado quase totalmente por sinais nervosos parassimpáticos, transmitidos ao olho por meio do terceiro nervo craniano a partir do terceiro núcleo no tronco encefálico, conforme explicado no Capítulo 52 do Tratado de Fisiologia Médica. A estimulação dos nervos parassimpáticos contrai ambos os conjuntos de fibras musculares ciliares, o que relaxa os ligamentos da lente, permitindo, assim, que ela se torne mais fina e aumente a sua potência refrativa. Com esse aumento, o olho focaliza objetos mais próximos do que quando o olho tem menos potência refrativa.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 6, p. 257 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-007",
+  "statement": "Normalmente, a língua humana tem aproximadamente quantas papilas gustativas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "30 a 100"
+   },
+   {
+    "id": "b",
+    "text": "100 a 3.000"
+   },
+   {
+    "id": "c",
+    "text": "3.000 a 10.000"
+   },
+   {
+    "id": "d",
+    "text": "10.000 a 30.000"
+   },
+   {
+    "id": "e",
+    "text": "30.000 a 100.000"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Os adultos apresentam 3.000 a 10.000 papilas gustativas, ao passo que as crianças têm um número um pouco maior. Depois dos 45 anos de idade, muitas papilas gustativas se degeneram, causando a diminuição da sensibilidade gustativa na velhice.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 7, p. 257 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Gustação e olfato",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-008",
+  "statement": "Um operário de fábrica de 25 anos de idade desenvolve perda da audição induzida por ruídos no decorrer de um período de 6 meses, devido à exposição prolongada e repetida a sons intensos. A perda física de qual das seguintes estruturas tem maior probabilidade de contribuir para o déficit auditivo?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Cóclea"
+   },
+   {
+    "id": "b",
+    "text": "Célula ciliada"
+   },
+   {
+    "id": "c",
+    "text": "Órgão de Corti"
+   },
+   {
+    "id": "d",
+    "text": "Rampa do vestíbulo"
+   },
+   {
+    "id": "e",
+    "text": "Reflexo de atenuação"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Cílios minúsculos, ou estereocílios, projetam-se para cima a partir das células ciliadas (alternativa B) e tocam ou são incorporados na superfície de revestimento de gel da membrana tectória, que está situada acima dos estereocílios na rampa média. A curvatura dos cílios em uma direção despolariza as células ciliadas, ao passo que a curvatura na direção oposta as hiperpolariza. Isso excita as fibras nervosas auditivas, que fazem sinapse com as suas bases. As células ciliadas são danificadas quando expostas a sons intensos e prolongados; a perda é permanente.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 8, p. 257 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Audição",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-009",
+  "statement": "Qual das seguintes estruturas desempenha uma função de portão de controle para a transmissão do sinal visual da retina para o sistema nervoso central?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Núcleo geniculado lateral"
+   },
+   {
+    "id": "b",
+    "text": "Radiação óptica"
+   },
+   {
+    "id": "c",
+    "text": "Quiasma óptico"
+   },
+   {
+    "id": "d",
+    "text": "Nervo óptico"
+   },
+   {
+    "id": "e",
+    "text": "Córtex visual"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "As fibras do nervo óptico do sistema visual terminam no núcleo geniculado dorsolateral (alternativa A), localizado na extremidade dorsal do tálamo. O núcleo geniculado dorsolateral desempenha duas funções principais: em primeiro lugar, ele retransmite a informação visual do trato óptico para o córtex visual por meio da radiação óptica; em segundo lugar, ele age como “portão de controle” da transmissão de sinais para o córtex visual – isto é, controla a quantidade de sinal que pode passar para o córtex.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 9, p. 257 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-010",
+  "statement": "Qual dos seguintes fatores descreve melhor a resposta elétrica dos bastonetes na retina a condições fotópicas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Potencial de ação"
+   },
+   {
+    "id": "b",
+    "text": "Descarga capacitiva"
+   },
+   {
+    "id": "c",
+    "text": "Despolarização"
+   },
+   {
+    "id": "d",
+    "text": "Hiperpolarização"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O potencial receptor dos bastonetes é hiperpolarizante, e não despolarizante. Quando o bastonete é exposto a condições fotópicas (luz), o potencial receptor resultante é diferente dos potenciais receptores em quase todos os outros receptores sensoriais, visto que a excitação dos bastonetes desencadeia o aumento de negatividade do potencial de membrana intrabastonete, que é um estado de hiperpolarização. Isso é exatamente o oposto da diminuição de negatividade (o processo de despolarização), que ocorre em quase todos os outros receptores sensoriais.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 10, p. 258 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-011",
+  "statement": "Um homem de 43 anos de idade desperta à noite e acende a luz. Qual das seguintes substâncias tem maior probabilidade de aumentar nos bastonetes da retina quando o homem é exposto a condições de visão fotópica?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "AMPc"
+   },
+   {
+    "id": "b",
+    "text": "GMPc"
+   },
+   {
+    "id": "c",
+    "text": "Metarrodopsina II"
+   },
+   {
+    "id": "d",
+    "text": "Rodopsina"
+   },
+   {
+    "id": "e",
+    "text": "Vitamina A"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Quando a rodopsina no segmento interno do bastonete é exposta à luz, ela é ativada e transforma-se em metarrodopsina II (alternativa C), também denominada rodopsina ativada. A rodopsina ativada estimula uma proteína G, denominada transducina, que, em seguida, ativa a GMPc fosfodiesterase, uma enzima que catalisa a degradação do GMPc em 5¢-GMPc. A redução do GMPc fecha os canais de sódio dependentes de GMPc e diminui a corrente de sódio de entrada.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 11, p. 258 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-012",
+  "statement": "Uma mulher de 30 anos de idade é admitida no serviço de emergência do hospital universitário devido a uma dor súbita e intensa no olho direito. Os exames revelam pressão intraocular de 60 mmHg no olho direito e de 15 mmHg (faixa de referência: 12 a 20 mmHg) no olho esquerdo. Qual das seguintes condições é a causa mais provável da dor ocular aguda dessa mulher?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Glaucoma de ângulo fechado"
+   },
+   {
+    "id": "b",
+    "text": "Glaucoma crônico"
+   },
+   {
+    "id": "c",
+    "text": "Conjuntivite"
+   },
+   {
+    "id": "d",
+    "text": "Abrasão da córnea"
+   },
+   {
+    "id": "e",
+    "text": "Glaucoma de ângulo aberto"
+   },
+   {
+    "id": "f",
+    "text": "Neurite óptica"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "No glaucoma de ângulo fechado, o ângulo iridocorneal é totalmente fechado, devido ao deslocamento da íris para a frente contra a córnea, resultando na incapacidade de fluxo do líquido aquoso da câmara posterior para a câmara anterior e, em seguida, através da rede trabecular. O rápido acúmulo de humor aquoso no glaucoma de ângulo fechado provoca aumento agudo da pressão e dor. O glaucoma de ângulo fechado é uma emergência médica, pois pode ocorrer cegueira rapidamente se não for tratado.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 12, p. 258 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-013",
+  "statement": "Uma mulher de 90 anos de idade consulta o oftalmologista devido à dificuldade de enxergar. Após o exame dos olhos, o oftalmologista prescreve o uso de lentes bifocais. A mulher enxerga bem com os novos óculos prescritos. Qual é o problema visual mais provável nessa mulher?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Cataratas"
+   },
+   {
+    "id": "b",
+    "text": "Emetropia"
+   },
+   {
+    "id": "c",
+    "text": "Glaucoma"
+   },
+   {
+    "id": "d",
+    "text": "Hiperopia (hipermetropia)"
+   },
+   {
+    "id": "e",
+    "text": "Miopia"
+   },
+   {
+    "id": "f",
+    "text": "Presbiopia"
+   }
+  ],
+  "correctChoiceId": "f",
+  "explanation": "À medida que uma pessoa envelhece, a lente fica maior e mais espessa, tornando-se muito menos elástica, em parte devido à desnaturação progressiva de suas proteínas. A capacidade da lente de modificar o seu formato diminui com a idade. O poder de acomodação é reduzido de cerca de 14 dioptrias em uma criança para menos de 2 dioptrias quando a pessoa alcança 45 a 50 anos de idade, chegando a praticamente 0 dioptria aos 70 anos. A partir dessa idade, a lente permanece quase totalmente sem acomodação, condição conhecida como presbiopia (alternativa F).",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 13, p. 258 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-014",
+  "statement": "Qual dos seguintes tipos de célula tem maior probabilidade de desempenhar uma função central na inibição lateral para acentuar o contraste visual?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Células amácrinas"
+   },
+   {
+    "id": "b",
+    "text": "Células bipolares"
+   },
+   {
+    "id": "c",
+    "text": "Cones"
+   },
+   {
+    "id": "d",
+    "text": "Células ganglionares"
+   },
+   {
+    "id": "e",
+    "text": "Células horizontais"
+   },
+   {
+    "id": "f",
+    "text": "Bastonetes"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "As células horizontais conectam-se lateralmente entre os corpos sinápticos dos bastonetes e dos cones, além de se conectarem com os dendritos das células bipolares. Os sinais eferentes das células horizontais são sempre inibitórios. Por conseguinte, a conexão lateral proporciona o mesmo fenômeno da inibição lateral, que é importante em outros sistemas sensoriais – isto é, ajudar a assegurar a transmissão de padrões visuais com contraste visual apropriado.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 14, p. 258 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-015",
+  "statement": "As células ganglionares fixadas aos bastonetes ou cones localizados na parte nasal de cada retina terminam (ou fazem sinapse) em qual das seguintes estruturas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Fissura calcarina do córtex occipital"
+   },
+   {
+    "id": "b",
+    "text": "Núcleo geniculado lateral contralateral"
+   },
+   {
+    "id": "c",
+    "text": "Córtex visual contralateral"
+   },
+   {
+    "id": "d",
+    "text": "Núcleo geniculado lateral ipsilateral"
+   },
+   {
+    "id": "e",
+    "text": "Córtex visual ipsilateral"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Os sinais nervosos visuais partem das retinas através dos nervos ópticos. No quiasma óptico, as fibras do nervo óptico das metades nasais das retinas cruzam para o lado oposto, onde se unem às fibras das retinas temporais opostas para formar os tratos ópticos. Em seguida, as fibras de cada trato óptico fazem sinapse no núcleo geniculado dorsolateral do tálamo; a partir desse ponto, as fibras geniculocalcarinas passam por meio da radiação óptica para o córtex visual primário, na área da fissura calcarina do lobo occipital medial.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 15, p. 259 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-016",
+  "statement": "Qual das seguintes condições é a principal causa de cegueira em todo o mundo?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Albinismo"
+   },
+   {
+    "id": "b",
+    "text": "Catarata"
+   },
+   {
+    "id": "c",
+    "text": "Glaucoma"
+   },
+   {
+    "id": "d",
+    "text": "Presbiopia"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "As cataratas constituem uma anormalidade ocular particularmente comum, que ocorre principalmente em pessoas idosas. A catarata é uma área enevoada ou opaca na lente. No estágio inicial de formação da catarata, as proteínas em algumas fibras da lente sofrem desnaturação. Posteriormente, essas mesmas proteínas coagulam, formando áreas opacas no local das fibras de proteína transparentes normais. Quando a catarata obscurece a transmissão de luz de maneira tão intensa a ponto de comprometer gravemente a visão, a condição pode ser corrigida por meio de remoção cirúrgica da lente. Quando a lente é removida, o olho perde grande parte de sua potência refrativa, que deve ser substituída pela colocação de uma lente convexa plástica implantada na frente do olho.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 16, p. 259 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: sentidos especiais",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-017",
+  "statement": "Quais são os efeitos da aplicação tópica de atropina no olho?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Miose, inibição da acomodação"
+   },
+   {
+    "id": "b",
+    "text": "Miose, estimulação da acomodação"
+   },
+   {
+    "id": "c",
+    "text": "Midríase, inibição da acomodação"
+   },
+   {
+    "id": "d",
+    "text": "Midríase, estimulação da acomodação"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "O mecanismo de acomodação (i. e., o mecanismo de focalização do sistema da lente do olho) é controlado pelos nervos parassimpáticos. Portanto, a acomodação é inibida quando os receptores muscarínicos de acetilcolina são bloqueados pela atropina. A estimulação dos nervos parassimpáticos também excita o músculo esfíncter da pupila, diminuindo, assim, a abertura pupilar; esse processo é denominado miose. Desse modo, quando os receptores de acetilcolina são bloqueados pela atropina, ocorre dilatação das pupilas, processo denominado midríase.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 17, p. 259 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-018",
+  "statement": "Qual das alternativas a seguir descreve melhor a miopia e a hipermetropia (hiperopia)?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Miopia: bulbo do olho longo, visão distante; hipermetropia: bulbo do olho curto, visão curta"
+   },
+   {
+    "id": "b",
+    "text": "Miopia: bulbo do olho longo, visão curta; hipermetropia: bulbo do olho curto, visão distante"
+   },
+   {
+    "id": "c",
+    "text": "Miopia: bulbo do olho curto, visão distante; hipermetropia: bulbo do olho longo, visão curta"
+   },
+   {
+    "id": "d",
+    "text": "Miopia: bulbo do olho curto, visão curta; hipermetropia: bulbo do olho longo, visão distante"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A hipermetropia, também conhecida como hiperopia, geralmente é causada por um bulbo do olho muito curto ou, em certas ocasiões, por um sistema de lentes muito fraco. Na miopia, ou visão curta, quando o músculo ciliar está completamente relaxado, os raios de luz provenientes de objetos distantes são focalizados na frente da retina. Em geral, essa condição deve-se a um bulbo do olho muito alongado, mas também pode resultar de uma potência refrativa excessiva no sistema de lentes do olho.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 18, p. 259 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-019",
+  "statement": "O som de baixa frequência provoca vibração máxima em qual parte da membrana basilar?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Próximo à janela do vestíbulo"
+   },
+   {
+    "id": "b",
+    "text": "Porção média"
+   },
+   {
+    "id": "c",
+    "text": "Ao longo de toda a extensão"
+   },
+   {
+    "id": "d",
+    "text": "Próximo ao helicotrema"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A ressonância de alta frequência da membrana basilar ocorre próximo à base, onde as ondas sonoras entram na cóclea pela janela do vestíbulo. Entretanto, a ressonância de baixa frequência ocorre próximo ao helicotrema (alternativa D), principalmente devido às fibras menos rígidas, mas também devido à carga aumentada com massas extras de líquido, que precisam vibrar ao longo da cóclea.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 19, p. 259 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Audição",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-020",
+  "statement": "Uma menina de 9 anos de idade olha para uma flor com o uso de uma lupa. Ela descobre que a flor deve estar a 10 cm da lente convexa para ficar focalizada. Qual dos seguintes valores descreve melhor a potência refrativa da lente (em dioptrias)?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "0,1"
+   },
+   {
+    "id": "b",
+    "text": "1,0"
+   },
+   {
+    "id": "c",
+    "text": "10"
+   },
+   {
+    "id": "d",
+    "text": "100"
+   },
+   {
+    "id": "e",
+    "text": "1.000"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Potência refrativa de uma lente (em dioptrias) = 1 m/distância focal; se o objeto estiver em foco quando uma lente convexa estiver a 1 m de distância, a lente tem potência refrativa de 1 m/1 m = 1 dioptria. Assim, existe uma relação inversa entre a distância focal e a potência refrativa; uma lente convexa mais espessa tem distância focal mais curta e maior potência refrativa. Nesse problema, a lente precisa estar a uma distância de 10 cm do objeto para estar em foco (distância focal = 100 mm); por conseguinte, 1.000 mm/100 mm = 10 dioptrias. Como a retina do olho está situada a cerca de 17 mm atrás da lente, a potência refrativa da lente do olho é de cerca de 59 dioptrias.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 20, p. 259 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: sentidos especiais",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-021",
+  "statement": "Qual das alternativas a seguir descreve melhor o ponto cego do olho?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Está localizado 5 graus lateralmente ao ponto central da visão"
+   },
+   {
+    "id": "b",
+    "text": "É o ponto de saída do nervo óptico"
+   },
+   {
+    "id": "c",
+    "text": "Contém apenas bastonetes e, portanto, apresenta visão monocromática"
+   },
+   {
+    "id": "d",
+    "text": "Não contém vasos sanguíneos"
+   },
+   {
+    "id": "e",
+    "text": "Trata-se de uma área em que a aberração cromática da lente é maior"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "O ponto cego do olho está localizado 15 graus laterais ao ponto central de visão. Esse é o local onde as fibras que compõem o nervo óptico saem do bulbo do olho. Não há fotorreceptores nessa localização.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 21, p. 259 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-022",
+  "statement": "Uma menina de 10 anos de idade com albinismo é levada ao oftalmologista devido à dificuldade de enxergar. O exame revela redução da acuidade visual. Qual das seguintes condições é a causa mais provável da diminuição da acuidade visual nessa menina?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Cataratas"
+   },
+   {
+    "id": "b",
+    "text": "Hipermetropia"
+   },
+   {
+    "id": "c",
+    "text": "Miopia"
+   },
+   {
+    "id": "d",
+    "text": "Fotofobia"
+   },
+   {
+    "id": "e",
+    "text": "Presbiopia"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A fotofobia é um desconforto ou dor nos olhos devido à exposição à luz; trata-se de uma condição médica, e não de um medo ou fobia. A falta de melanina (pigmento preto) na íris dos olhos torna essa estrutura ligeiramente translúcida, de modo que ela não consegue bloquear efetivamente a luz. A ausência de melanina na camada pigmentar da retina faz a luz se dispersar dentro do bulbo do olho, diminuindo o contraste e a acuidade visual.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 22, p. 260 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-023",
+  "statement": "Qual das seguintes substâncias tem maior probabilidade de produzir a sensação de sabor amargo?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Aldeídos"
+   },
+   {
+    "id": "b",
+    "text": "Alcaloides"
+   },
+   {
+    "id": "c",
+    "text": "Aminoácidos"
+   },
+   {
+    "id": "d",
+    "text": "Íons hidrogênio"
+   },
+   {
+    "id": "e",
+    "text": "Cetonas"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A sensação do sabor amargo é causada por muitas substâncias orgânicas que contêm nitrogênio, bem como pelos alcaloides.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 23, p. 260 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Gustação e olfato",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-024",
+  "statement": "O dano ao VI par craniano tem maior probabilidade de provocar qual dos seguintes déficits nos movimentos oculares?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Incapacidade de movimentar os olhos em um movimento vertical de cima para baixo"
+   },
+   {
+    "id": "b",
+    "text": "Incapacidade de realizar a rotação dos olhos no interior da órbita"
+   },
+   {
+    "id": "c",
+    "text": "Incapacidade de mover os olhos lateralmente em direção à linha média"
+   },
+   {
+    "id": "d",
+    "text": "Incapacidade de mover os olhos lateralmente, afastando-se da linha média"
+   },
+   {
+    "id": "e",
+    "text": "Estrabismo vertical"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O VI par craniano, também conhecido como nervo abducente, inerva o músculo reto lateral, que está ligado à superfície lateral do bulbo do olho. A contração desse músculo resulta em movimento lateral do bulbo do olho, que se afasta da linha média da face em abdução – daí o nome nervo abducente.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 24, p. 260 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-025",
+  "statement": "Qual dos seguintes processos ou condições comumente resulta na ocorrência de catarata?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Desnaturação das proteínas da lente do olho (cristalino)"
+   },
+   {
+    "id": "b",
+    "text": "Alongamento do bulbo do olho"
+   },
+   {
+    "id": "c",
+    "text": "Pupila fixa (irresponsiva) e dilatada"
+   },
+   {
+    "id": "d",
+    "text": "Coagulação das proteínas da lente do olho"
+   },
+   {
+    "id": "e",
+    "text": "Aumento da pressão intraocular"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A catarata é uma condição que faz a lente do olho se tornar opaca e se assemelhar ao aspecto da água em uma cachoeira ou corredeira de um rio, daí o seu nome. A catarata resulta da coagulação progressiva das proteínas que compõem a lente. Pode-se pensar nessa coagulação como semelhante à clara de um ovo, que se torna opaca quando é cozida. O aquecimento da clara do ovo resulta na coagulação das proteínas contidas nele.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 25, p. 260 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-026",
+  "statement": "Qual das seguintes substâncias tem maior probabilidade de produzir a sensação de sabor azedo?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Aldeídos"
+   },
+   {
+    "id": "b",
+    "text": "Alcaloides"
+   },
+   {
+    "id": "c",
+    "text": "Aminoácidos"
+   },
+   {
+    "id": "d",
+    "text": "Íons hidrogênio"
+   },
+   {
+    "id": "e",
+    "text": "Cetonas"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A sensação do sabor azedo é proporcional ao logaritmo da concentração de íons hidrogênio causada pelos ácidos. A sensação do sabor doce é produzida por uma longa lista de substâncias químicas, incluindo açúcares, álcoois, aldeídos, cetonas e aminoácidos.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 26, p. 260 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Gustação e olfato",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-027",
+  "statement": "Qual das seguintes sensações de sabores tem maior probabilidade de ser mais sensível (i. e., ter o menor limiar de estimulação)?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Ácido"
+   },
+   {
+    "id": "b",
+    "text": "Amargo"
+   },
+   {
+    "id": "c",
+    "text": "Salgado"
+   },
+   {
+    "id": "d",
+    "text": "Azedo"
+   },
+   {
+    "id": "e",
+    "text": "Doce"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A sensação do sabor amargo é muito mais sensível do que as outras sensações, visto que desempenha uma importante função protetora contra muitas toxinas perigosas presentes nos alimentos.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 27, p. 260 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Gustação e olfato",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-028",
+  "statement": "Qual das seguintes estruturas descreve melhor o ossículo do ouvido médio que está ligado à membrana timpânica?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Columela"
+   },
+   {
+    "id": "b",
+    "text": "Bigorna"
+   },
+   {
+    "id": "c",
+    "text": "Martelo"
+   },
+   {
+    "id": "d",
+    "text": "Modíolo"
+   },
+   {
+    "id": "e",
+    "text": "Estribo"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "O martelo está ligado à membrana timpânica, ao passo que o estribo está ligado à janela do vestíbulo. A bigorna tem articulações com ambos os ossos.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 28, p. 261 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Audição",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-029",
+  "statement": "A luz que entra no olho passa primeiro através de qual das seguintes camadas da retina?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Camada nuclear interna"
+   },
+   {
+    "id": "b",
+    "text": "Camada nuclear externa"
+   },
+   {
+    "id": "c",
+    "text": "Camada plexiforme externa"
+   },
+   {
+    "id": "d",
+    "text": "Camada de fotorreceptores"
+   },
+   {
+    "id": "e",
+    "text": "Camada ganglionar da retina"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "A luz atravessa o olho e alcança a retina na parte posterior do olho. A camada mais anterior da retina, através da qual a luz passa em primeiro lugar, é a camada ganglionar da retina. Em seguida, a luz passa através das outras camadas de células da retina, até alcançar os fotorreceptores na região posterior da retina.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 29, p. 261 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-030",
+  "statement": "As células ganglionares ligadas aos fotorreceptores localizados na parte temporal da retina projetam-se para qual das seguintes estruturas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Núcleo geniculado lateral contralateral"
+   },
+   {
+    "id": "b",
+    "text": "Núcleo geniculado lateral ipsilateral"
+   },
+   {
+    "id": "c",
+    "text": "Núcleo geniculado medial ipsilateral"
+   },
+   {
+    "id": "d",
+    "text": "Fissura calcarina"
+   },
+   {
+    "id": "e",
+    "text": "Núcleo geniculado medial contralateral"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Os axônios das células ganglionares compõem as fibras do nervo óptico. A primeira sinapse no sistema visual ocorre no núcleo geniculado lateral. As células ganglionares ligadas aos fotorreceptores no lado temporal da retina projetam-se ao núcleo geniculado lateral ipsilateral. As fibras do lado nasal da retina cruzam no quiasma óptico para o núcleo geniculado lateral oposto ou contralateral. O núcleo geniculado medial é um retransmissor sensorial para o sistema auditivo.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 30, p. 261 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-031",
+  "statement": "Qual dos seguintes efeitos tem maior probabilidade de ocorrer quando os raios de luz paralelos passam através de uma lente côncava?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Os raios convergem uns em direção aos outros"
+   },
+   {
+    "id": "b",
+    "text": "Os raios divergem, afastando-se uns dos outros"
+   },
+   {
+    "id": "c",
+    "text": "Os raios mantêm uma relação paralela"
+   },
+   {
+    "id": "d",
+    "text": "Os raios refletem-se de volta à direção de onde vieram"
+   },
+   {
+    "id": "e",
+    "text": "Os raios refratam-se até um ponto focal"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Uma lente côncava diverge os raios de luz; em contrapartida, uma lente convexa converge os raios de luz uns para os outros. Se uma lente convexa tiver a curvatura apropriada, os raios de luz paralelos serão inclinados, de modo que todos passarão através de um único ponto, denominado ponto focal.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 31, p. 261 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-032",
+  "statement": "Qual dos seguintes compartimentos da cóclea contém o órgão de Corti?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Ampola"
+   },
+   {
+    "id": "b",
+    "text": "Sáculo"
+   },
+   {
+    "id": "c",
+    "text": "Rampa média"
+   },
+   {
+    "id": "d",
+    "text": "Rampa do tímpano"
+   },
+   {
+    "id": "e",
+    "text": "Rampa do vestíbulo"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A ampola e o sáculo fazem parte do aparelho vestibular, e não do aparelho coclear. A cóclea tem três compartimentos principais, e o movimento de líquido ocorre na rampa do vestíbulo e na rampa média em resposta às vibrações sonoras. O órgão de Corti está contido dentro da rampa média.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 32, p. 261 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Audição",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-033",
+  "statement": "Quais das seguintes moléculas se combinam para formar a rodopsina?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Batorrodopsina e 11-cis-retinal"
+   },
+   {
+    "id": "b",
+    "text": "Batorrodopsina e todo-trans-retinal"
+   },
+   {
+    "id": "c",
+    "text": "Batorrodopsina e escotopsina"
+   },
+   {
+    "id": "d",
+    "text": "Escotopsina e 11-cis-retinal"
+   },
+   {
+    "id": "e",
+    "text": "Escotopsina e todo-trans-retinal"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A rodopsina é a substância química sensível à luz nos bastonetes. A escotopsina e o todo-trans-retinal são os produtos de degradação da rodopsina, que absorveu a energia luminosa. O todo-trans-retinal é convertido em 11-cis-retinal, que pode se recombinar com a escotopsina para formar a rodopsina.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 33, p. 261 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-034",
+  "statement": "Em qual área visual secundária ocorre a análise dos detalhes visuais?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Área 18 de Brodmann"
+   },
+   {
+    "id": "b",
+    "text": "Regiões anteriores inferior e medial do córtex occipital e do córtex temporal"
+   },
+   {
+    "id": "c",
+    "text": "Lobo frontal"
+   },
+   {
+    "id": "d",
+    "text": "Córtex occipitoparietal"
+   },
+   {
+    "id": "e",
+    "text": "Área mediotemporal posterior"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A informação visual do córtex visual primário (área 16 de Brodmann) é retransmitida para a área 18 de Brodmann e, em seguida, para outras áreas do córtex cerebral para processamento adicional. A análise da posição tridimensional do formato grosseiro e do movimento dos objetos ocorre na área mediotemporal posterior e no córtex occipitoparietal. A análise dos detalhes visuais e da cor ocorre nas regiões inferiores ventral e medial do córtex occipital e do córtex temporal.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 34, p. 262 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: sentidos especiais",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-035",
+  "statement": "Qual das seguintes substâncias tem maior probabilidade de estimular a sensação do sabor umami?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Ácido acético"
+   },
+   {
+    "id": "b",
+    "text": "Tartarato de potássio"
+   },
+   {
+    "id": "c",
+    "text": "Substâncias orgânicas de cadeia longa que contêm nitrogênio"
+   },
+   {
+    "id": "d",
+    "text": "Frutose"
+   },
+   {
+    "id": "e",
+    "text": "Glutamato"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "O termo umami é derivado da palavra japonesa que significa saboroso ou delicioso, e é frequentemente descrito como semelhante ao sabor da carne. Acredita-se que o glutamato seja a substância química que provoca a sensação do sabor umami.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 35, p. 262 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Gustação e olfato",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-036",
+  "statement": "Quais células apresentam potenciais de ação na retina do olho humano?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Células bipolares e células ganglionares"
+   },
+   {
+    "id": "b",
+    "text": "Apenas as células bipolares"
+   },
+   {
+    "id": "c",
+    "text": "Células bipolares, células horizontais e células ganglionares"
+   },
+   {
+    "id": "d",
+    "text": "Células ganglionares e células horizontais"
+   },
+   {
+    "id": "e",
+    "text": "Apenas células ganglionares"
+   },
+   {
+    "id": "f",
+    "text": "Apenas células horizontais"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "As células ganglionares são as únicas células na retina que apresentam potenciais de ação. Os axônios das células ganglionares compõem o nervo óptico. As células bipolares, os cones, os bastonetes, as células horizontais e outros tipos de células na retina sinalizam a informação por meio de condução eletrotônica, que possibilita uma resposta graduada e proporcional à intensidade da luz.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 36, p. 262 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-037",
+  "statement": "As células receptoras olfatórias pertencem a qual grupo de células?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Neurônios bipolares"
+   },
+   {
+    "id": "b",
+    "text": "Fibroblastos"
+   },
+   {
+    "id": "c",
+    "text": "Células epiteliais modificadas"
+   },
+   {
+    "id": "d",
+    "text": "Neurônios multipolares"
+   },
+   {
+    "id": "e",
+    "text": "Neurônios pseudounipolares"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "As células receptoras para a sensação do olfato são células nervosas bipolares, originalmente derivadas do próprio sistema nervoso central.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 37, p. 262 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Gustação e olfato",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-038",
+  "statement": "Em condições de baixa luminosidade ou de luz reduzida, qual é o composto químico responsável pela corrente de sódio de direção interna nos segmentos externos dos fotorreceptores?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Metarrodopsina II"
+   },
+   {
+    "id": "b",
+    "text": "GMPc"
+   },
+   {
+    "id": "c",
+    "text": "11-cis-retinal"
+   },
+   {
+    "id": "d",
+    "text": "AMPc"
+   },
+   {
+    "id": "e",
+    "text": "11-trans-retinal"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Em condições de pouca luminosidade, o nível de GMPc apresenta-se elevado. Os canais de sódio dependentes de GMPc nas porções externas dos bastonetes e dos cones possibilitam a passagem de íons sódio do espaço extracelular para o espaço intracelular do fotorreceptor. Essa passagem resulta em um potencial de membrana que é ligeiramente menor do que o potencial de membrana de repouso de um neurônio típico. O movimento dos íons sódio, com a consequente alteração no potencial elétrico devido a esse aumento de permeabilidade, é conhecido como corrente de escuro.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 38, p. 262 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-039",
+  "statement": "Quais das seguintes células na camada IV do córtex visual primário detectam a orientação de linhas e bordas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Células da margem"
+   },
+   {
+    "id": "b",
+    "text": "Células complexas"
+   },
+   {
+    "id": "c",
+    "text": "Células ganglionares"
+   },
+   {
+    "id": "d",
+    "text": "Células hipercomplexas"
+   },
+   {
+    "id": "e",
+    "text": "Células simples"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "As células simples do córtex visual primário detectam a orientação de linhas e bordas, ao passo que as células complexas detectam linhas orientadas na mesma direção, porém sem posição específica. Ou seja, a linha pode ser deslocada por distâncias moderadas lateral ou verticalmente, e os mesmos neurônios serão estimulados enquanto a linha estiver na mesma direção.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 39, p. 262 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: sentidos especiais",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-040",
+  "statement": "Qual dos seguintes eventos ocorre nos fotorreceptores durante a fototransdução em resposta à luz?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Diminuição da atividade da fosfodiesterase"
+   },
+   {
+    "id": "b",
+    "text": "Diminuição da atividade da transducina"
+   },
+   {
+    "id": "c",
+    "text": "Aumento da hidrólise do GMPc"
+   },
+   {
+    "id": "d",
+    "text": "Aumento da liberação de neurotransmissor"
+   },
+   {
+    "id": "e",
+    "text": "Aumento do número de canais de cálcio dependentes de voltagem abertos"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Em condições de baixa luminosidade, o GMPc ajuda a manter o estado aberto dos canais de sódio na membrana externa dos bastonetes. A hidrólise do GMPc pela luz provoca o fechamento dos canais de sódio. Uma quantidade menor de sódio consegue entrar no segmento externo dos bastonetes, hiperpolarizando, assim, o bastonete.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 40, p. 263 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-041",
+  "statement": "Uma mulher de 50 anos de idade consulta um otorrinolaringologista com queixa de episódios súbitos de tontura, que desaparecem depois de cerca de 20 minutos. Ela também apresenta perdas auditivas temporárias e sensação de plenitude no ouvido direito, no qual ocorrem sons de zumbido de baixa intensidade intermitentemente. O exame físico revela nistagmo durante uma crise de tontura. Qual das seguintes condições é o diagnóstico mais provável?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Neuroma acústico"
+   },
+   {
+    "id": "b",
+    "text": "Pólipo aural"
+   },
+   {
+    "id": "c",
+    "text": "Exostose"
+   },
+   {
+    "id": "d",
+    "text": "Erosão do estribo"
+   },
+   {
+    "id": "e",
+    "text": "Doença de Ménière"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "Essa mulher apresenta doença de Ménière, um distúrbio do ouvido interno que afeta a audição e o equilíbrio. A doença resulta do excesso de endolinfa na rampa média e no labirinto membranáceo. A causa não é conhecida, mas parece ter um componente genético. Os sintomas consistem em vertigem, nistagmo, zumbido de baixo timbre e perda auditiva súbita, porém temporária; a perda da audição pode se tornar permanente. O neuroma acústico é um tumor benigno de crescimento lento que se desenvolve no nervo coclear. O pólipo aural é um crescimento do meato acústico, que pode estar ligado à membrana timpânica ou crescer a partir do ouvido médio. A exostose consiste na formação de um novo osso na superfície de um osso existente; às vezes, ela ocorre no meato acústico de nadadores após a exposição prolongada à água fria, motivo pelo qual também é denominada “ouvido de surfista”. A bigorna é um dos três ossículos do ouvido médio e tem formato característico.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 41, p. 263 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Audição",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-042",
+  "statement": "Uma mulher de 50 anos de idade consulta um otorrinolaringologista com queixa de episódios súbitos de tontura, que desaparecem depois de cerca de 20 minutos. Ela também apresenta perdas auditivas temporárias e sensação de plenitude no ouvido direito, no qual ocorrem sons de zumbido de baixa intensidade intermitentemente. O exame físico revela nistagmo durante uma crise de tontura. O aumento em qual dos seguintes volumes ou pressões tem maior probabilidade de causar a condição dessa paciente?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Apenas a pressão da endolinfa"
+   },
+   {
+    "id": "b",
+    "text": "Apenas o volume da endolinfa"
+   },
+   {
+    "id": "c",
+    "text": "Volume e pressão da endolinfa"
+   },
+   {
+    "id": "d",
+    "text": "Apenas a pressão da perilinfa"
+   },
+   {
+    "id": "e",
+    "text": "Apenas o volume da perilinfa"
+   },
+   {
+    "id": "f",
+    "text": "Volume e pressão da perilinfa"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A ocorrência de aumento tanto do volume quanto da pressão da endolinfa no labirinto membranáceo produz os sintomas da doença de Ménière; a razão para esse acúmulo de endolinfa não é conhecida. O labirinto membranáceo é composto principalmente pela cóclea e pelos órgãos do equilíbrio (canais semicirculares, utrículo e sáculo). A ruptura e a cicatrização repetidas do saco endolinfático do labirinto membranáceo podem ser responsáveis pelos sintomas intermitentes da doença de Ménière. Acredita-se que o saco endolinfático regule a pressão hidrostática da endolinfa por simples expansão ou colapso; além disso, ele pode ter funções secretoras e de absorção.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 42, p. 263 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Audição",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-043",
+  "statement": "A miopia é geralmente corrigida com qual tipo de lente?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Lente composta"
+   },
+   {
+    "id": "b",
+    "text": "Lente convexa"
+   },
+   {
+    "id": "c",
+    "text": "Lente esférica"
+   },
+   {
+    "id": "d",
+    "text": "Lente côncava"
+   },
+   {
+    "id": "e",
+    "text": "Lente cilíndrica"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Na miopia, o ponto focal do sistema de lentes do olho está situado na frente da retina. Uma lente côncava diverge os raios de luz. Ao colocar uma lente côncava adequada na frente do olho, a divergência dos raios de luz moverá o ponto focal da frente da retina para uma posição sobre a retina.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 43, p. 263 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-044",
+  "statement": "Qual dos seguintes lobos do córtex cerebral contém a pequena área cortical bilateral que controla os movimentos de fixação voluntários?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Frontal"
+   },
+   {
+    "id": "b",
+    "text": "Límbico"
+   },
+   {
+    "id": "c",
+    "text": "Occipital"
+   },
+   {
+    "id": "d",
+    "text": "Parietal"
+   },
+   {
+    "id": "e",
+    "text": "Temporal"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A região cortical pré-motora bilateral dos lobos frontais controla os movimentos de fixação voluntários. Uma lesão nessa região faz a pessoa ter dificuldade de desviar os olhos de um ponto de fixação e movimentá-los para outro ponto.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 44, p. 263 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-045",
+  "statement": "Qual dos seguintes sistemas sensoriais tem maior probabilidade de apresentar a menor faixa de discriminação de intensidade?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Auditivo"
+   },
+   {
+    "id": "b",
+    "text": "Gustatório"
+   },
+   {
+    "id": "c",
+    "text": "Olfatório"
+   },
+   {
+    "id": "d",
+    "text": "Somatossensorial"
+   },
+   {
+    "id": "e",
+    "text": "Visual"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Concentrações que são apenas 10 a 50 vezes acima dos valores limiares produzem intensidade máxima do olfato, o que contrasta com a maioria dos outros sistemas sensoriais do corpo, em que a faixa de discriminação de intensidade pode alcançar 1 trilhão para 1. Esse fenômeno talvez possa ser explicado pelo fato de que o olfato está mais relacionado com a detecção ou a presença de odores do que com a detecção quantitativa de suas intensidades.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 45, p. 263 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Gustação e olfato",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-046",
+  "statement": "Quais das seguintes moléculas se movem da endolinfa para os estereocílios e despolarizam a célula ciliada?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Íons cálcio"
+   },
+   {
+    "id": "b",
+    "text": "Íons cloreto"
+   },
+   {
+    "id": "c",
+    "text": "Íons hidrogênio"
+   },
+   {
+    "id": "d",
+    "text": "Íons potássio"
+   },
+   {
+    "id": "e",
+    "text": "Íons sódio"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Embora a maioria das células do sistema nervoso despolarize em resposta à entrada de sódio, as células ciliadas constituem um grupo de células que despolarizam em resposta à entrada de potássio.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 46, p. 264 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: sentidos especiais",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-047",
+  "statement": "Os estereocílios das células ciliadas estão inseridos em qual das seguintes membranas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Basilar"
+   },
+   {
+    "id": "b",
+    "text": "De Reissner"
+   },
+   {
+    "id": "c",
+    "text": "Tectória"
+   },
+   {
+    "id": "d",
+    "text": "Timpânica"
+   },
+   {
+    "id": "e",
+    "text": "Vestibular"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A rampa média é delimitada pela membrana basilar e pela membrana de Reissner e contém uma membrana tectória. A margem apical das células ciliadas tem estereocílios, que estão incorporados à membrana tectória.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 47, p. 264 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: sentidos especiais",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-048",
+  "statement": "Qual dos seguintes nervos cranianos está corretamente pareado com o músculo extraocular que ele inerva?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Nervo abducente – músculo reto medial do bulbo do olho"
+   },
+   {
+    "id": "b",
+    "text": "Nervo oculomotor – músculo oblíquo inferior do bulbo do olho"
+   },
+   {
+    "id": "c",
+    "text": "Nervo oculomotor – músculo reto lateral do bulbo do olho"
+   },
+   {
+    "id": "d",
+    "text": "Nervo oculomotor – músculo oblíquo superior do bulbo do olho"
+   },
+   {
+    "id": "e",
+    "text": "Nervo troclear – músculo reto superior do bulbo do olho"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "O nervo abducente inerva o músculo reto lateral do bulbo do olho. O nervo troclear inerva o músculo oblíquo superior. O nervo oculomotor inerva os músculos reto medial, oblíquo inferior, reto superior e reto inferior do bulbo do olho.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 48, p. 264 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-049",
+  "statement": "Após a ligação das células receptoras olfatórias às moléculas odoríferas, ocorre uma sequência de eventos intracelulares, que culmina com a entrada de íons específicos que despolarizam a célula receptora olfatória. Qual dos seguintes íons tem maior probabilidade de estar envolvido?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Cálcio"
+   },
+   {
+    "id": "b",
+    "text": "Cloreto"
+   },
+   {
+    "id": "c",
+    "text": "Hidrogênio"
+   },
+   {
+    "id": "d",
+    "text": "Potássio"
+   },
+   {
+    "id": "e",
+    "text": "Sódio"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "Mesmo a concentração mínima de uma substância odorífera específica inicia um efeito de cascata, que abre um número extremamente alto de canais de sódio. Esse fenômeno é responsável pela notável sensibilidade dos neurônios olfatórios e até mesmo pelas quantidades mínimas de substâncias odoríferas.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 49, p. 264 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Gustação e olfato",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-050",
+  "statement": "Qual dos seguintes eventos tem maior probabilidade de ocorrer quando o olho se adapta à luz intensa?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "As células bipolares transmitem sinais continuamente em uma taxa máxima possível"
+   },
+   {
+    "id": "b",
+    "text": "As substâncias fotoquímicas nos bastonetes e nos cones são reduzidas a retinal e opsinas"
+   },
+   {
+    "id": "c",
+    "text": "Os níveis de rodopsina tornam-se muito elevados"
+   },
+   {
+    "id": "d",
+    "text": "O tamanho da pupila aumenta"
+   },
+   {
+    "id": "e",
+    "text": "A vitamina A é convertida em retinal"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A redução da rodopsina e dos pigmentos dos cones pela luz diminui as concentrações de substâncias químicas fotossensíveis nos bastonetes e nos cones. Por conseguinte, a sensibilidade do olho à luz é correspondentemente reduzida. Esse fenômeno é denominado adaptação à luz.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 50, p. 264 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-051",
+  "statement": "Qual das alternativas a seguir representa a sequência correta de estruturas encontradas na via auditiva central?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Núcleos cocleares – oliva superior – colículo inferior por meio do lemnisco lateral – corpo geniculado medial – córtex auditivo"
+   },
+   {
+    "id": "b",
+    "text": "Núcleos cocleares – oliva inferior – colículo inferior por meio do lemnisco medial – corpo geniculado medial – córtex auditivo"
+   },
+   {
+    "id": "c",
+    "text": "Núcleos cocleares – oliva superior – colículo superior por meio do lemnisco lateral – corpo geniculado lateral – córtex auditivo"
+   },
+   {
+    "id": "d",
+    "text": "Núcleos cocleares – oliva inferior – colículo inferior por meio do lemnisco lateral – corpo geniculado lateral – córtex auditivo"
+   },
+   {
+    "id": "e",
+    "text": "Núcleos cocleares – corpo trapezoide – estria coclear posterior – colículo inferior por meio do lemnisco lateral – corpo geniculado medial – córtex auditivo"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "As fibras auditivas entram no núcleo coclear. As fibras do núcleo coclear passam para o colículo inferior por meio do lemnisco lateral. As fibras do colículo inferior seguem o seu trajeto para o núcleo geniculado medial e, em seguida, para o córtex auditivo primário.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 51, p. 265 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Audição",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-052",
+  "statement": "Qual dos seguintes eventos leva o sistema auditivo a interpretar um som como intenso?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Um número diminuído de células ciliadas internas torna-se estimulado"
+   },
+   {
+    "id": "b",
+    "text": "Um número diminuído de células ciliadas externas torna-se estimulado"
+   },
+   {
+    "id": "c",
+    "text": "As células ciliadas excitam terminações nervosas em uma frequência diminuída"
+   },
+   {
+    "id": "d",
+    "text": "A amplitude de vibração da membrana basilar diminui"
+   },
+   {
+    "id": "e",
+    "text": "A amplitude de vibração da membrana basilar aumenta"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "O sistema auditivo determina a intensidade em pelo menos três formas. Na primeira, a amplitude de vibração da membrana basilar aumenta, de modo que as células ciliadas excitam as terminações nervosas em frequências mais rápidas. Na segunda forma, um número cada vez maior de células ciliadas nas margens da porção ressonante da membrana basilar são estimuladas. Por fim, as células ciliadas externas são recrutadas em uma taxa significativa.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 52, p. 265 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Audição",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-053",
+  "statement": "Qual das seguintes anormalidades do olho comumente causa hipermetropia?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Diminuição da produção de melanina"
+   },
+   {
+    "id": "b",
+    "text": "Curvatura desigual da córnea"
+   },
+   {
+    "id": "c",
+    "text": "Bulbo do olho mais curto do que o normal"
+   },
+   {
+    "id": "d",
+    "text": "Bulbo do olho mais longo do que o normal"
+   },
+   {
+    "id": "e",
+    "text": "Um sistema de lentes que é muito poderoso e focaliza o objeto na frente da retina"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Na hipermetropia, o ponto focal do sistema de lentes do olho está situado atrás da retina. Em geral, isso resulta de um bulbo do olho muito curto na direção anteroposterior.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 53, p. 265 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-054",
+  "statement": "Quando uma pessoa vira a cabeça para a esquerda em torno do eixo do pescoço, o movimento começa quando o queixo está diretamente sobre o ombro direito e termina com o queixo diretamente apoiado sobre o ombro esquerdo. Qual das alternativas a seguir descreve melhor os movimentos oculares associados a esse tipo de rotação da cabeça em uma pessoa normal?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Enquanto a cabeça está rodando, os olhos estarão se movendo para a direita, e o movimento sacádico dos olhos será para a esquerda"
+   },
+   {
+    "id": "b",
+    "text": "Enquanto a cabeça está rodando, os olhos estarão se movendo na mesma direção que a rotação da cabeça, e o movimento sacádico dos olhos será para a esquerda"
+   },
+   {
+    "id": "c",
+    "text": "Enquanto a cabeça está rodando, os olhos estarão se movendo para a direita, e o movimento sacádico dos olhos será para a direita"
+   },
+   {
+    "id": "d",
+    "text": "Enquanto a cabeça está rodando, os olhos permanecerão estacionários dentro das órbitas, e o movimento sacádico dos olhos será para a direita"
+   },
+   {
+    "id": "e",
+    "text": "Enquanto a cabeça está rodando, os olhos estarão se movendo para a esquerda, e o movimento sacádico dos olhos será para a direita"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Na situação descrita, os olhos fixam um objeto no campo visual e permanecem nesse objeto enquanto a cabeça vira para a esquerda, resultando em um movimento ocular para a direita enquanto a cabeça é rodada para a esquerda. Quando o objeto não está mais no campo central da visão, os olhos passam a exibir um rápido movimento de salto para a esquerda (i. e., na direção da rotação da cabeça) e fixam um novo objeto no campo visual. Esse salto é denominado sacada. Esse processo se repete até que a cabeça tenha rodado totalmente para a esquerda. Durante o movimento sacádico dos olhos, a visão é suprimida.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 54, p. 265 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-055",
+  "statement": "A informação olfatória transmitida ao córtex orbitofrontal passa através de qual dos seguintes núcleos talâmicos?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Dorsomedial"
+   },
+   {
+    "id": "b",
+    "text": "Geniculado lateral"
+   },
+   {
+    "id": "c",
+    "text": "Geniculado medial"
+   },
+   {
+    "id": "d",
+    "text": "Ventral posterolateral"
+   },
+   {
+    "id": "e",
+    "text": "Ventral posteromedial"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Foi descrita uma nova via olfatória que se projeta para o núcleo dorsomedial do tálamo e, em seguida, para o córtex orbitofrontal. Entretanto, as vias olfatórias mais antigas não passam pelo hipotálamo para alcançar o córtex, diferentemente de outros sistemas sensoriais, que apresentam retransmissão talâmica.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 55, p. 265 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Gustação e olfato",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-056",
+  "statement": "Um estudante de 29 anos de idade com visão 6/6 olha para uma cena bonita. Os axônios das células ganglionares que transmitem sinais visuais na forma de potenciais de ação para o córtex visual primário têm maior probabilidade de fazer sinapse com qual das seguintes estruturas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Núcleo geniculado lateral"
+   },
+   {
+    "id": "b",
+    "text": "Núcleo geniculado medial"
+   },
+   {
+    "id": "c",
+    "text": "Quiasma óptico"
+   },
+   {
+    "id": "d",
+    "text": "Radiação óptica"
+   },
+   {
+    "id": "e",
+    "text": "Gânglio cervical superior"
+   },
+   {
+    "id": "f",
+    "text": "Colículo superior"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "As células ganglionares da retina têm conexões sinápticas com o núcleo geniculado lateral (NGL); a partir desse local, os sinais visuais (potenciais de ação) são transmitidos para o córtex visual primário. As células ganglionares na metade nasal da retina fazem sinapse no NGL contralateral, ao passo que as células ganglionares da metade temporal da retina fazem sinapse no NGL ipsilateral. A decussação ocorre no quiasma óptico. Os neurônios pós-sinápticos no NGL seguem nas radiações ópticas e fazem sinapse em forma de leque no córtex visual primário.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 56, p. 266 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-057",
+  "statement": "Qual dos seguintes músculos é contraído como parte do reflexo pupilar à luz?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Músculo ciliar"
+   },
+   {
+    "id": "b",
+    "text": "Músculo dilatador da pupila"
+   },
+   {
+    "id": "c",
+    "text": "Músculo esfíncter da pupila"
+   },
+   {
+    "id": "d",
+    "text": "Fibras radiais da íris"
+   },
+   {
+    "id": "e",
+    "text": "Músculo oblíquo superior"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "No indivíduo normal, a exposição de um dos olhos à luz brilhante resulta em constrição de ambas as pupilas, devido à contração dos músculos esfíncteres da pupila. Em contrapartida, o músculo dilatador da pupila a dilata. O músculo ciliar está envolvido na focalização do olho (acomodação).",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 57, p. 266 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-058",
+  "statement": "Uma mulher de 24 anos de idade sofre laceração no lado direito do pescoço em um acidente de automóvel. O exame físico revela constrição da pupila direita, queda da pálpebra direita, pele seca no lado direito da face e conjuntiva avermelhada do olho direito. Qual é o diagnóstico mais provável?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Distrofia dos cones-bastonetes"
+   },
+   {
+    "id": "b",
+    "text": "Síndrome de Horner"
+   },
+   {
+    "id": "c",
+    "text": "Heterocromia da íris"
+   },
+   {
+    "id": "d",
+    "text": "Retinoblastoma"
+   },
+   {
+    "id": "e",
+    "text": "Xeroftalmia"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Essa mulher apresenta síndrome de Horner, que não é uma doença, mas sim um sintoma de uma doença ou de outro problema. Nesse caso, as lacerações no lado direito do pescoço danificaram os nervos simpáticos para o olho direito e o lado direito da face. Outras causas de síndrome de Horner incluem dissecção da aorta que comprime tecidos adjacentes, dissecção da carótida, tumor de Pancoast do pulmão e tuberculose; além disso, ela pode ser congênita. A ruptura dos nervos simpáticos para o olho provoca miose ipsilateral, ptose e dilatação dos vasos sanguíneos na conjuntiva. A distrofia de cones-bastonetes é uma doença crônica em que os bastonetes e os cones sofrem deterioração ao longo do tempo. A heterocromia da íris é uma diferença na cor da íris entre os dois olhos, o que frequentemente ocorre em indivíduos com síndrome de Horner antes de 2 anos de idade, mas não em adultos, nos quais a cor dos olhos já está estabelecida. O retinoblastoma é um câncer de olho em crianças. A xeroftalmia (também denominada síndrome do olho seco) é uma doença causada pelo ressecamento dos olhos.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 58, p. 266 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-059",
+  "statement": "Uma mulher de 24 anos de idade sofre laceração no lado direito do pescoço em um acidente de automóvel. O exame físico revela constrição da pupila direita, queda da pálpebra direita, pele seca no lado direito da face e conjuntiva avermelhada do olho direito. Qual dos resultados do exame mostrado na figura anterior é mais provável após o tratamento tópico em ambos os olhos com cocaína? [Figura no livro, p. 267 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A"
+   },
+   {
+    "id": "b",
+    "text": "B"
+   },
+   {
+    "id": "c",
+    "text": "C"
+   },
+   {
+    "id": "d",
+    "text": "D"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A cocaína bloqueia a recaptação de noradrenalina, aumentando a sua concentração no terminal do nervo. A noradrenalina relaxa o músculo dilatador da pupila (também denominado esfíncter pupilar), fazendo a pupila se tornar maior. A incapacidade da cocaína de causar dilatação da pupila indica ruptura dos nervos simpáticos para o músculo dilatador da pupila, visto que a noradrenalina não está sendo liberada na junção neuromuscular. Uma abordagem mais recente consiste na aplicação de um agonista alfa-adrenérgico (como apraclonidina) a ambos os olhos. O músculo dilatador da pupila responde à denervação, aumentando o número de receptores α-1 As propriedades α-1 adrenérgicas fracas da apraclonidina não têm nenhum efeito sobre o músculo dilatador da pupila normal, porém causam uma extensa dilatação do músculo dilatador da pupila desnervado hipersensível. Por conseguinte, com a aplicação de apraclonidina, a resposta correta seria C, visto que o olho direito está desnervado e, portanto, hipersensível à estimulação α-1 adrenérgica.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 59, p. 267 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-060",
+  "statement": "Qual dos seguintes neurotransmissores é liberado pelos bastonetes e pelos cones em suas sinapses com as células bipolares?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Acetilcolina"
+   },
+   {
+    "id": "b",
+    "text": "Dopamina"
+   },
+   {
+    "id": "c",
+    "text": "Glutamato"
+   },
+   {
+    "id": "d",
+    "text": "Glicina"
+   },
+   {
+    "id": "e",
+    "text": "Serotonina"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Foram identificados pelo menos oito tipos de substâncias neurotransmissoras para as células amácrinas. Os neurotransmissores utilizados para as células bipolares e horizontais não estão bem esclarecidos, porém sabe-se que os bastonetes e os cones liberam glutamato em suas sinapses com as células bipolares.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 60, p. 267 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-061",
+  "statement": "Qual das alternativas a seguir permite que o aparelho visual determine de maneira acurada a distância de um objeto a partir do olho (percepção de profundidade)?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Visão monocular"
+   },
+   {
+    "id": "b",
+    "text": "Localização da imagem retiniana na retina"
+   },
+   {
+    "id": "c",
+    "text": "Fenômeno de paralaxe estacionária"
+   },
+   {
+    "id": "d",
+    "text": "Fenômeno de estereopsia"
+   },
+   {
+    "id": "e",
+    "text": "O tamanho da imagem na retina se o tamanho do objeto for desconhecido"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Como um olho fica situado a uma distância de pouco mais de 5 centímetros em relação ao outro, as imagens sobre as duas retinas diferem uma da outra. A paralaxe binocular (estereopsia) permite que uma pessoa com dois olhos tenha capacidade muito maior do que uma pessoa com apenas um olho de avaliar distâncias relativas quando os objetos estão próximos.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 61, p. 267 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-062",
+  "statement": "Qual das seguintes estruturas contribui com cerca de dois terços das 59 dioptrias de potência refrativa do olho?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Superfície anterior da córnea"
+   },
+   {
+    "id": "b",
+    "text": "Superfície anterior da lente"
+   },
+   {
+    "id": "c",
+    "text": "Íris"
+   },
+   {
+    "id": "d",
+    "text": "Superfície posterior da córnea"
+   },
+   {
+    "id": "e",
+    "text": "Superfície posterior da lente"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A principal razão pela qual a superfície anterior da córnea fornece a maior parte da potência refrativa do olho é que o índice de refração da córnea é acentuadamente diferente daquele do ar.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 62, p. 267 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-063",
+  "statement": "Qual receptor responde ao espectro mais amplo de comprimentos de onda da luz?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Bastonetes"
+   },
+   {
+    "id": "b",
+    "text": "Cones verdes"
+   },
+   {
+    "id": "c",
+    "text": "Cones azuis"
+   },
+   {
+    "id": "d",
+    "text": "Cones vermelhos"
+   },
+   {
+    "id": "e",
+    "text": "Células que contêm melanina na camada pigmentar"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "De modo intuitivo, poderíamos supor que o bastonete tem a maior amplitude de sensibilidade espectral. Entretanto, é o cone vermelho que tem a sensibilidade espectral mais ampla, seguido dos bastonetes, dos cones verdes e, por fim, dos cones azuis, os quais apresentam a faixa mais estreita de sensibilidade espectral.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 63, p. 268 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-064",
+  "statement": "Qual das seguintes estruturas secreta o líquido intraocular do olho?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Processos ciliares"
+   },
+   {
+    "id": "b",
+    "text": "Córnea"
+   },
+   {
+    "id": "c",
+    "text": "Íris"
+   },
+   {
+    "id": "d",
+    "text": "Lente"
+   },
+   {
+    "id": "e",
+    "text": "Trabéculas"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Os processos ciliares secretam todo o humor aquoso do líquido intraocular a uma taxa média de 2 a 3 μℓ/min. Esses processos consistem em dobras lineares, que se projetam a partir do músculo ciliar para dentro do espaço atrás da íris. O líquido intraocular flui da região atrás da íris, através da pupila, para a câmara anterior do olho.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 64, p. 268 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-065",
+  "statement": "Quais papilas são encontradas na parte posterior da língua?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Circunvaladas"
+   },
+   {
+    "id": "b",
+    "text": "Folhadas"
+   },
+   {
+    "id": "c",
+    "text": "Fungiformes"
+   },
+   {
+    "id": "d",
+    "text": "Fungiformes e circunvaladas"
+   },
+   {
+    "id": "e",
+    "text": "Papila de Vater"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "As papilas circunvaladas estão localizadas na parte posterior da língua, ao passo que as papilas fungiformes se encontram na parte anterior da língua, e as papilas folhadas, na parte lateral da língua. A papila de Vater libera secreções pancreáticas e bile no duodeno.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 65, p. 268 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: sentidos especiais",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-066",
+  "statement": "A informação auditiva é retransmitida por meio de qual núcleo talâmico?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Dorsomedial"
+   },
+   {
+    "id": "b",
+    "text": "Geniculado lateral"
+   },
+   {
+    "id": "c",
+    "text": "Geniculado medial"
+   },
+   {
+    "id": "d",
+    "text": "Ventral posterolateral"
+   },
+   {
+    "id": "e",
+    "text": "Ventral posteromedial"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "O núcleo geniculado medial é o núcleo do tálamo que transmite a informação auditiva do tronco encefálico para o córtex auditivo primário.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 66, p. 268 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Audição",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-067",
+  "statement": "Qual das alternativas a seguir descreve o fenômeno da preferência de sabor?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Um processo do sistema nervoso central"
+   },
+   {
+    "id": "b",
+    "text": "O resultado da estimulação neonatal das papilas circunvaladas"
+   },
+   {
+    "id": "c",
+    "text": "Um comportamento aprendido nos animais"
+   },
+   {
+    "id": "d",
+    "text": "O resultado da maturação das papilas gustativas"
+   },
+   {
+    "id": "e",
+    "text": "O resultado da proliferação das papilas gustativas após a exposição ao ácido glutâmico"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Acredita-se que a preferência de sabor, embora não seja totalmente compreendida, envolva um processo central.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 67, p. 268 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Gustação e olfato",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-068",
+  "statement": "O córtex auditivo primário está situado principalmente em qual lobo do córtex cerebral?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Frontal"
+   },
+   {
+    "id": "b",
+    "text": "Límbico"
+   },
+   {
+    "id": "c",
+    "text": "Occipital"
+   },
+   {
+    "id": "d",
+    "text": "Parietal"
+   },
+   {
+    "id": "e",
+    "text": "Temporal"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "A maior parte do córtex auditivo primário encontra-se no lobo temporal, porém os córtices auditivos de associação estendem-se por grande parte do lobo insular e até mesmo da porção lateral do lobo parietal.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 68, p. 268 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Audição",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-069",
+  "statement": "A primeira sinapse central para neurônios que transmitem a sensação do sabor doce ocorre em qual das seguintes estruturas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Núcleo sensitivo dorsal do nervo vago"
+   },
+   {
+    "id": "b",
+    "text": "Núcleo do trato solitário"
+   },
+   {
+    "id": "c",
+    "text": "Núcleo do nervo olfatório"
+   },
+   {
+    "id": "d",
+    "text": "Núcleo do nervo hipoglosso"
+   },
+   {
+    "id": "e",
+    "text": "Núcleo do nervo facial"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A terminação das fibras gustativas para todas as sensações de sabores está situada no núcleo do trato solitário, no bulbo.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 69, p. 268 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Gustação e olfato",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-070",
+  "statement": "Qual das seguintes estruturas assegura que cada um dos três conjuntos de músculos extraoculares seja reciprocamente inervado, de modo que um músculo do par relaxa, ao passo que o outro se contrai?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Núcleo de Edinger-Westphal"
+   },
+   {
+    "id": "b",
+    "text": "Fascículo longitudinal medial"
+   },
+   {
+    "id": "c",
+    "text": "Núcleo pré-tetal"
+   },
+   {
+    "id": "d",
+    "text": "Colículo superior"
+   },
+   {
+    "id": "e",
+    "text": "Núcleo supraquiasmático"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "O fascículo longitudinal medial é uma via para as fibras nervosas que entram e saem dos núcleos oculomotores, trocleares e abducentes do tronco encefálico, possibilitando, assim, uma comunicação para coordenar a contração dos vários músculos extraoculares.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 70, p. 269 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: sentidos especiais",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-071",
+  "statement": "O líquido intraocular do olho flui do canal de Schlemm (seio venoso escleral) para qual das seguintes localizações?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Câmara anterior"
+   },
+   {
+    "id": "b",
+    "text": "Veias aquosas"
+   },
+   {
+    "id": "c",
+    "text": "Lente"
+   },
+   {
+    "id": "d",
+    "text": "Câmara posterior"
+   },
+   {
+    "id": "e",
+    "text": "Trabécula"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "O líquido intraocular flui da câmara anterior do olho, entre a córnea e a íris, através de uma rede de trabéculas, no interior do canal de Schlemm, que desemboca nas veias aquosas extraoculares.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 71, p. 269 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-072",
+  "statement": "Quais células da retina têm maior probabilidade de apresentar potenciais de ação?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Células bipolares"
+   },
+   {
+    "id": "b",
+    "text": "Células ganglionares"
+   },
+   {
+    "id": "c",
+    "text": "Células horizontais"
+   },
+   {
+    "id": "d",
+    "text": "Fotorreceptores"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Apenas as células ganglionares têm potenciais de ação. Os fotorreceptores, as células bipolares e as células horizontais parecem operar por meio de potenciais graduados.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 72, p. 269 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-073",
+  "statement": "Qual é a estrutura do tronco encefálico que desempenha um importante papel na determinação da direção a partir da qual o som se origina?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Núcleo coclear"
+   },
+   {
+    "id": "b",
+    "text": "Colículo inferior"
+   },
+   {
+    "id": "c",
+    "text": "Lemnisco lateral"
+   },
+   {
+    "id": "d",
+    "text": "Núcleo olivar superior"
+   },
+   {
+    "id": "e",
+    "text": "Corpo trapezoide"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Os núcleos olivares superiores recebem informações auditivas de ambos os ouvidos e iniciam o processo de detecção da direção a partir do local de origem do som. A parte lateral do núcleo olivar superior desempenha essa função ao comparar a diferença de intensidade do som que alcança os dois ouvidos, ao passo que a parte medial do núcleo olivar superior detecta o intervalo de tempo entre os sinais que entram nos dois ouvidos.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 73, p. 269 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Audição",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-074",
+  "statement": "Um estudante de 25 anos de idade estuda para uma prova de fisiologia médica. O contraste visual do objeto é reforçado devido à inibição lateral da entrada visual de que tipo de célula da retina?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Células amácrinas"
+   },
+   {
+    "id": "b",
+    "text": "Células bipolares"
+   },
+   {
+    "id": "c",
+    "text": "Células ganglionares"
+   },
+   {
+    "id": "d",
+    "text": "Células horizontais"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Os sinais eferentes das células horizontais são sempre inibitórios; as suas conexões laterais com os corpos sinápticos dos fotorreceptores (bastonetes e cones) e com os dendritos das células bipolares fornecem uma inibição lateral, a fim de assegurar a transmissão dos padrões visuais com contraste visual adequado. A inibição lateral é de importância crítica em todos os sistemas sensoriais para refinar os sinais sensoriais. Existem muitos tipos de células amácrinas com pelo menos seis tipos de funções; elas transmitem sinais tanto horizontal quanto verticalmente, formando conexões com muitos tipos diferentes de células. As células bipolares transmitem sinais verticalmente a partir dos fotorreceptores e das células horizontais para as células ganglionares e amácrinas na camada plexiforme interna da retina. As células ganglionares transmitem sinais eferentes a partir da retina, por meio do nervo óptico, até o cérebro.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 74, p. 269 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Visão",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p10-075",
+  "statement": "Quais papilas estão localizadas nas dobras ao longo das superfícies laterais da língua?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Papilas circunvaladas"
+   },
+   {
+    "id": "b",
+    "text": "Papilas folhadas"
+   },
+   {
+    "id": "c",
+    "text": "Papilas fungiformes"
+   },
+   {
+    "id": "d",
+    "text": "Papilas fungiformes e circunvaladas"
+   },
+   {
+    "id": "e",
+    "text": "Papila de Vater"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "As papilas folhadas estão localizadas nas dobras ao longo das superfícies laterais da língua, ao passo que as papilas fungiformes se encontram na parte anterior da língua, e as papilas circunvaladas, na parte posterior da língua. A papila de Vater libera secreções pancreáticas e bile no duodeno.",
+  "reference": "Parte 10 (Sistema nervoso: sentidos especiais), questão 75, p. 269 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: sentidos especiais",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ }
+]

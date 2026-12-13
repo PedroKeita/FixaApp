@@ -1,0 +1,1934 @@
+[
+ {
+  "id": "guyton-p13-001",
+  "statement": "Um homem de 54 anos de idade toma uma taça de sorvete. Cinquenta minutos depois, os quilomícrons entram no seu sistema venoso por meio do ducto torácico. Qual é o principal constituinte de um quilomícron típico nesse homem?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Apoproteína B"
+   },
+   {
+    "id": "b",
+    "text": "Colesterol"
+   },
+   {
+    "id": "c",
+    "text": "Monoglicerídios"
+   },
+   {
+    "id": "d",
+    "text": "Fosfolipídios"
+   },
+   {
+    "id": "e",
+    "text": "Triglicerídios"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "Durante a digestão, os triglicerídios são, em sua maioria, clivados em monoglicerídios e ácidos graxos. Em seguida, enquanto passam através das células epiteliais intestinais, os monoglicerídios e os ácidos graxos são ressintetizados em novas moléculas de triglicerídios, que entram na linfa na forma de minúsculas gotículas dispersas, denominadas quilomícrons.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 1, p. 350 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Lipídios",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-002",
+  "statement": "Todos os seguintes tecidos são capazes de utilizar ácidos graxos para o consumo de energia, EXCETO um deles. Qual é essa EXCEÇÃO?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Cérebro"
+   },
+   {
+    "id": "b",
+    "text": "Coração"
+   },
+   {
+    "id": "c",
+    "text": "Rins"
+   },
+   {
+    "id": "d",
+    "text": "Fígado"
+   },
+   {
+    "id": "e",
+    "text": "Músculo esquelético"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "O primeiro estágio da utilização de triglicerídios para fornecer energia é a sua hidrólise em ácidos graxos e glicerol. Em seguida, tanto os ácidos graxos quanto o glicerol são transportados no sangue até os tecidos ativos, onde serão oxidados para fornecer energia. Quase todas as células – com algumas exceções, como o tecido cerebral e as hemácias – podem utilizar os ácidos graxos para a obtenção de energia.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 2, p. 350 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Lipídios",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-003",
+  "statement": "Uma mulher de 56 anos de idade com doença hepática crônica é levada ao médico devido à ocorrência de confusão, nível deprimido de consciência, alterações da personalidade e comprometimento intelectual. Os exames laboratoriais sustentam o diagnóstico de encefalopatia hepática. Qual dos seguintes fatores no sangue é mais provavelmente a causa dessa condição?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Amônia"
+   },
+   {
+    "id": "b",
+    "text": "Arginina"
+   },
+   {
+    "id": "c",
+    "text": "Citrulina"
+   },
+   {
+    "id": "d",
+    "text": "Ornitina"
+   },
+   {
+    "id": "e",
+    "text": "Ureia"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Praticamente toda a ureia formada no corpo humano é sintetizada no fígado a partir da amônia. Na ausência do fígado ou em indivíduos com doença hepática grave, a amônia acumula-se no sangue. Esse acúmulo é extremamente tóxico, particularmente para o cérebro, e pode levar a um estado denominado coma hepático, ou encefalopatia hepática.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 3, p. 350 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Proteínas",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-004",
+  "statement": "A eliminação da bilirrubina do corpo exige várias etapas em condições normais, que incluem: (1) conjugação da bilirrubina com ácido glicurônico, (2) transporte da bilirrubina pela albumina no plasma, (3) excreção da bilirrubina na bile e (4) captação de bilirrubina livre pelos hepatócitos. Qual das alternativas a seguir descreve melhor a ordem temporal correta desses eventos?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "4, 3, 2, 1"
+   },
+   {
+    "id": "b",
+    "text": "3, 1, 4, 2"
+   },
+   {
+    "id": "c",
+    "text": "3, 4, 1, 2"
+   },
+   {
+    "id": "d",
+    "text": "2, 1, 4, 3"
+   },
+   {
+    "id": "e",
+    "text": "4, 2, 1, 3"
+   },
+   {
+    "id": "f",
+    "text": "2, 4, 1, 3"
+   },
+   {
+    "id": "g",
+    "text": "1, 2, 3, 4"
+   },
+   {
+    "id": "h",
+    "text": "1, 3, 2, 4"
+   }
+  ],
+  "correctChoiceId": "f",
+  "explanation": "A bilirrubina é formada durante a degradação das hemácias pelos macrófagos e liberada no plasma, onde se combina com a albumina (item 2). Em seguida, a bilirrubina livre é captada pelos hepatócitos (item 4), onde a maior parte é conjugada com ácido glicurônico (item 1). A bilirrubina conjugada é, então, excretada pelos hepatócitos por um processo de transporte ativo nos canalículos biliares e, em seguida, nos intestinos (item 3).",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 4, p. 350 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Metabolismo e regulação da temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-005",
+  "statement": "Um médico de 45 anos de idade apresenta ingestão compulsiva de álcool 3 a 5 vezes/semana e não se alimenta durante o consumo. Quais das seguintes complicações a longo prazo são possíveis nesse homem?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Icterícia: Não; Ascite: Sim; Varizes esofágicas: Sim; Edema periférico: Não"
+   },
+   {
+    "id": "b",
+    "text": "Icterícia: Não; Ascite: Não; Varizes esofágicas: Sim; Edema periférico: Sim"
+   },
+   {
+    "id": "c",
+    "text": "Icterícia: Sim; Ascite: Sim; Varizes esofágicas: Não; Edema periférico: Sim"
+   },
+   {
+    "id": "d",
+    "text": "Icterícia: Sim; Ascite: Sim; Varizes esofágicas: Sim; Edema periférico: Não"
+   },
+   {
+    "id": "e",
+    "text": "Icterícia: Sim; Ascite: Sim; Varizes esofágicas: Sim; Edema periférico: Sim"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "Quando as células do parênquima hepático são destruídas, elas são substituídas por tecido fibroso, que, por fim, se contrai ao redor dos vasos sanguíneos, impedindo acentuadamente o fluxo de sangue portal através do fígado. Esse processo patológico é conhecido como cirrose hepática, e constitui uma consequência comum do alcoolismo crônico. O bloqueio do fluxo sanguíneo através do fígado eleva a pressão arterial nos órgãos esplâncnicos a montante, causando o acúmulo de líquido ascítico no abdome e o desenvolvimento de varizes na parte inferior do esôfago. O edema periférico pode resultar da incapacidade dos hepatócitos de produzir quantidades normais de albumina (pressão coloidosmótica baixa). A icterícia (hiperbilirrubinemia) desenvolve-se devido à ocorrência de dano aos hepatócitos.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 5, p. 351 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Metabolismo e regulação da temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-006",
+  "statement": "Uma mulher de 54 anos de idade consulta o médico com queixa de dor na parte superior do abdome e vômitos. O exame físico revela hipersensibilidade da parte superior do abdome e diminuição dos sons intestinais. Os exames de sangue revelam aumento de três vezes nos níveis plasmáticos de amilase em comparação com os valores normais. A tomografia computadorizada (TC) mostra a presença de massa na papila de Vater. A ativação de qual das seguintes substâncias constitui a causa mais provável da condição dessa mulher?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Quimiotripsina"
+   },
+   {
+    "id": "b",
+    "text": "Enteroquinase"
+   },
+   {
+    "id": "c",
+    "text": "Lipase"
+   },
+   {
+    "id": "d",
+    "text": "Inibidor da tripsina"
+   },
+   {
+    "id": "e",
+    "text": "Tripsinogênio"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "Essa mulher apresenta pancreatite aguda, causada pelo bloqueio da papila de Vater por um ou mais cálculos biliares. Quando um cálculo biliar bloqueia a papila de Vater, o ducto secretor principal do pâncreas e o ducto colédoco são bloqueados. As enzimas pancreáticas são, então, represadas nos ductos e nos ácinos pancreáticos. Por fim, ocorre o acúmulo de uma quantidade grande de tripsinogênio, a ponto de superar o inibidor da tripsina nas secreções, e uma pequena quantidade de tripsinogênio é ativada para formar tripsina. Quando isso ocorre, a tripsina ativa ainda mais tripsinogênio, bem como o quimiotripsinogênio e a carboxipeptidase, o que resulta em um círculo vicioso até que a maioria das enzimas proteolíticas nos ductos e nos ácinos pancreáticos seja ativada. Essas enzimas digerem rapidamente grandes porções do pâncreas, às vezes destruindo por completo e de forma permanente a capacidade do pâncreas de secretar enzimas digestivas.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 6, p. 351 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Metabolismo e regulação da temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-007",
+  "statement": "Um homem de 64 anos de idade não aclimatado trabalha fora de casa em um dia quente. Em comparação com uma pessoa aclimatada, esse homem tem maior probabilidade de apresentar qual das seguintes alterações?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Apenas perda diminuída de cloreto de sódio no suor"
+   },
+   {
+    "id": "b",
+    "text": "Apenas diminuição da produção de suor"
+   },
+   {
+    "id": "c",
+    "text": "Produção diminuída de suor e aumento da perda de cloreto de sódio no suor"
+   },
+   {
+    "id": "d",
+    "text": "Apenas perda aumentada de cloreto de sódio no suor"
+   },
+   {
+    "id": "e",
+    "text": "Apenas aumento da produção de suor"
+   },
+   {
+    "id": "f",
+    "text": "Aumento da produção de suor e perda diminuída de cloreto de sódio no suor"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Embora uma pessoa normal não aclimatada raramente produza mais do que cerca de 1 ℓ de suor por hora, quando essa pessoa é exposta ao tempo quente durante 1 a 6 semanas, ela começa a suar de maneira mais profusa, aumentando, com frequência, a produção máxima de suor para 2 a 3 ℓ /h. A aclimatação também está associada à redução adicional da concentração de cloreto de sódio no suor, o que permite uma conservação progressivamente melhor de sal corporal. A maior parte desse efeito é causada pelo aumento da secreção de aldosterona pelas glândulas adrenocorticais, o que resulta de uma ligeira diminuição da concentração de cloreto de sódio no líquido extracelular e no plasma. Uma pessoa não aclimatada que transpira profusamente perde, com frequência, 15 a 30 g de sal por dia durante os primeiros dias. Após 4 a 6 semanas de aclimatação, a perda é geralmente de apenas 3 a 5 g/dia.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 7, p. 351 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Metabolismo e regulação da temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-008",
+  "statement": "Um homem de 29 anos de idade senta-se despido em uma sala cuja temperatura é de 21,5°C, com umidade relativa do ar de 50%. Ele tem 1,82 m de altura e pesa 93 kg (índice de massa corporal = 26,3). É mais provável que a maior quantidade de calor corporal seja perdida por qual dos seguintes mecanismos?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Condução para o ar"
+   },
+   {
+    "id": "b",
+    "text": "Condução para objeto"
+   },
+   {
+    "id": "c",
+    "text": "Evaporação"
+   },
+   {
+    "id": "d",
+    "text": "Irradiação"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Os vários métodos pelos quais o calor é perdido da pele para o ambiente incluem irradiação, evaporação e condução para o ar e condução para objetos. Em uma pessoa nua sentada em um ambiente interno com temperatura do ar normal, cerca de 60% da perda de calor total ocorrem por irradiação, 22%, por evaporação, 15%, por condução para o ar, e 3%, por condução para os objetos.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 8, p. 351 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Regulação da temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-009",
+  "statement": "O ponto de ajuste hipotalâmico para o controle da temperatura é normalmente de cerca de 37°C, em média. Qual dos seguintes fatores pode alterar o nível do ponto de ajuste para o controle da temperatura interna?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Apenas a temperatura da pele"
+   },
+   {
+    "id": "b",
+    "text": "Apenas pirogênios"
+   },
+   {
+    "id": "c",
+    "text": "Apenas tiroxina"
+   },
+   {
+    "id": "d",
+    "text": "Apenas temperatura da pele e pirogênios"
+   },
+   {
+    "id": "e",
+    "text": "Temperatura da pele, pirogênios e tiroxina"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O ponto de ajuste da temperatura no hipotálamo é determinado principalmente pelo grau de atividade dos receptores de calor na área hipotalâmica anterior pré-óptica. Entretanto, os sinais de temperatura das áreas periféricas do corpo, particularmente da pele e de certos tecidos corporais profundos (medula espinhal e vísceras abdominais), também contribuem ligeiramente para a regulação da temperatura corporal. Muitas proteínas, produtos de degradação das proteínas e algumas outras substâncias, especialmente toxinas lipopolissacarídicas liberadas das membranas celulares de bactérias, podem causar uma elevação no ponto de ajuste do termostato hipotalâmico. As substâncias que causam esse efeito são denominadas pirogênios.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 9, p. 351 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Regulação da temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-010",
+  "statement": "Qual é o neurotransmissor liberado dos neurônios que inervam as glândulas sudoríparas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Noradrenalina"
+   },
+   {
+    "id": "b",
+    "text": "Acetilcolina"
+   },
+   {
+    "id": "c",
+    "text": "Adrenalina"
+   },
+   {
+    "id": "d",
+    "text": "Dopamina"
+   },
+   {
+    "id": "e",
+    "text": "Glicina"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A principal secreção do suor é um produto secretório ativo das células epiteliais que revestem a porção enovelada da glândula sudorípara. Fibras nervosas simpáticas colinérgicas que terminam sobre ou próximo às células glandulares desencadeiam a secreção. Trata-se de fibras simpáticas pós-ganglionares, que liberam acetilcolina e, portanto, são denominadas fibras simpáticas colinérgicas; elas inervam as glândulas sudoríparas e alguns vasos sanguíneos.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 10, p. 352 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Metabolismo e regulação da temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-011",
+  "statement": "Um estudante de 23 anos de idade se perde em uma tempestade de neve e não tem roupa apropriada ou suprimentos para fazer uma fogueira. Em qual das seguintes temperaturas a capacidade do hipotálamo de regular a temperatura corporal é totalmente perdida (em ºC)?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "35,0"
+   },
+   {
+    "id": "b",
+    "text": "33,6"
+   },
+   {
+    "id": "c",
+    "text": "32,2"
+   },
+   {
+    "id": "d",
+    "text": "30,8"
+   },
+   {
+    "id": "e",
+    "text": "29,4"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "Quando a temperatura corporal cai abaixo de cerca de 29,4°C, o hipotálamo perde a sua capacidade de regular a temperatura; essa capacidade é gravemente comprometida até mesmo quando a temperatura corporal cai abaixo de cerca de 34,4°C. Em parte, a razão dessa diminuição da regulação da temperatura reside no fato de que a taxa de produção química de calor em cada célula está deprimida quase 2 vezes para cada diminuição de 5,5°C na temperatura corporal. Além disso, ocorre um estado de sonolência (seguido de coma), que deprime a atividade dos mecanismos de controle de calor do sistema nervoso central e evita os calafrios.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 11, p. 352 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Regulação da temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-012",
+  "statement": "Qual é a substância de dois carbonos produzida pela degradação dos ácidos graxos nas mitocôndrias?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Acetilcoenzima A"
+   },
+   {
+    "id": "b",
+    "text": "Carnitina"
+   },
+   {
+    "id": "c",
+    "text": "Glicerol"
+   },
+   {
+    "id": "d",
+    "text": "Glicerol 3-fosfato"
+   },
+   {
+    "id": "e",
+    "text": "Ácido oxaloacético"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Os ácidos graxos são degradados nas mitocôndrias pela liberação progressiva de segmentos de dois carbonos na forma de acetilcoenzima A. Esse processo é conhecido como processo de betaoxidação para degradação de ácidos graxos.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 12, p. 352 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Lipídios",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-013",
+  "statement": "Os seguintes eventos ocorreram durante o curso de febre em um menino de 12 anos de idade: (1) vasodilatação cutânea e sudorese; (2) retorno do ponto de ajuste da temperatura para o normal; (3) aumento do ponto de ajuste da temperatura para 39,4°C; e (4) tremores, calafrios e vasoconstrição cutânea. Qual das alternativas a seguir descreve melhor a ordem temporal correta dos eventos durante a febre que ocorreu nesse menino?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "4, 3, 2, 1"
+   },
+   {
+    "id": "b",
+    "text": "3, 4, 2, 1"
+   },
+   {
+    "id": "c",
+    "text": "2, 1, 4, 3"
+   },
+   {
+    "id": "d",
+    "text": "4, 2, 1, 3"
+   },
+   {
+    "id": "e",
+    "text": "3, 4, 1, 2"
+   },
+   {
+    "id": "f",
+    "text": "1, 2, 3, 4"
+   },
+   {
+    "id": "g",
+    "text": "2, 3, 1, 4"
+   },
+   {
+    "id": "h",
+    "text": "1, 3, 2, 4"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A série típica de eventos que ocorrem durante um episódio de febre é mostrada na figura à direita. Quando os pirogênios aumentam o ponto de ajuste da temperatura acima de seu valor normal, o organismo ativa a conservação de calor e os mecanismos de produção de calor, que incluem vasoconstrição cutânea, piloereção, secreção de adrenalina e calafrio. Dentro de vários minutos, a temperatura corporal aumenta até o ponto de ajuste elevado de 39,4°C, nesse exemplo. Se o fator que está causando a temperatura elevada for removido, o ponto de ajuste hipotalâmico da temperatura retorna a um valor normal, de cerca de 37°C, o que leva à ativação dos mecanismos de perda de calor, como sudorese e vasodilatação cutânea. Em seguida, a temperatura corporal retorna ao seu nível basal.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 13, p. 352 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Regulação da temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-014",
+  "statement": "Um homem de 72 anos de idade com histórico de 25 anos de alcoolismo e doença hepática consulta o médico devido a um súbito ganho de peso. Há 1 ano, o homem tinha um índice de massa corporal (IMC) de 24,9 kg/m2; hoje, o seu IMC é e 28,5 kg/m2. O exame físico mostra a presença de edema +3 nos pés e ascite moderada. Qual das seguintes condições tem maior probabilidade de ter promovido o desenvolvimento de ascite e de edema periférico nesse homem?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Diminuição da pressão hidrostática capilar"
+   },
+   {
+    "id": "b",
+    "text": "Diminuição da pressão coloidosmótica do plasma"
+   },
+   {
+    "id": "c",
+    "text": "Aumento da pressão hidrostática capilar"
+   },
+   {
+    "id": "d",
+    "text": "Aumento da pressão coloidosmótica do plasma"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Esse homem apresenta cirrose hepática. O acúmulo de líquido no abdome (ascite) tem duas razões principais: (1) diminuição da pressão coloidosmótica (PCO) plasmática e (2) aumento da pressão hidrostática capilar nos órgãos esplâncnicos. A diminuição da PCO plasmática resulta da produção diminuída de albumina pelos hepatócitos; a albumina é responsável por quase 80% da PCO do plasma. A PCO plasmática baixa também promove a formação de edema na periferia, particularmente nos pés. As células parenquimatosas hepáticas estão danificadas ou destruídas em indivíduos com cirrose hepática. As células são substituídas por tecido fibroso, que, por fim, se contrai ao redor dos vasos sanguíneos, impedindo acentuadamente o fluxo de sangue portal através do fígado. Esse aumento da resistência vascular leva ao aumento da pressão da veia porta, o que, por sua vez, eleva a pressão hidrostática capilar dos órgãos esplâncnicos. Não há nenhum motivo para pressupor que a pressão hidrostática capilar também esteja aumentada acima do normal nos pés desse homem.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 14, p. 352 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Metabolismo e regulação da temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-015",
+  "statement": "Um estudante de 24 anos de idade vai fazer uma caminhada no Deserto de Mojave durante as férias da primavera. A temperatura ambiental é de 40,55°C, e a umidade relativa do ar, de 20%. Qual das alternativas a seguir descreve melhor o principal mecanismo de perda de calor nesse estudante?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Condução para o ar"
+   },
+   {
+    "id": "b",
+    "text": "Condução para objetos"
+   },
+   {
+    "id": "c",
+    "text": "Convecção"
+   },
+   {
+    "id": "d",
+    "text": "Evaporação"
+   },
+   {
+    "id": "e",
+    "text": "Irradiação"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A evaporação constitui o único mecanismo de perda de calor do corpo quando a temperatura ambiental é maior do que a temperatura corporal. Cada grama de água que evapora da superfície do corpo leva à perda de 0,58 kcal de calor do corpo. Mesmo quando uma pessoa não está suando, a água ainda evapora imperceptivelmente da pele e dos pulmões, em uma taxa de 450 a 600 mℓ /dia, o que corresponde a uma perda de calor de cerca de 12 a 16 kcal por hora. A irradiação, a convecção e a condução são mecanismos de perda de calor quando a temperatura corporal é maior do que a temperatura ambiental.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 15, p. 352 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Regulação da temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-016",
+  "statement": "Um estudante de 32 anos de idade consome uma refeição que contém 10% de gordura, 50% de carboidratos e 40% de proteínas. Quatro horas depois, a taxa metabólica dele aumenta para cerca de 30%, embora ele esteja sentado em repouso. Qual das seguintes substâncias tem maior probabilidade de causar o maior aumento da taxa metabólica nesse estudante 4 horas após o consumo da refeição?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Carboidratos"
+   },
+   {
+    "id": "b",
+    "text": "Gordura"
+   },
+   {
+    "id": "c",
+    "text": "Proteínas"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A taxa metabólica aumenta após uma refeição devido a várias reações químicas associadas à digestão, à absorção e ao armazenamento dos alimentos; esse fenômeno é conhecido como efeito termogênico do alimento. Depois de uma refeição contendo principalmente carboidratos e gorduras, a taxa metabólica aumenta geralmente em cerca de 4%. Entretanto, uma refeição rica em proteínas com frequência aumenta a taxa metabólica em até 30%; esse efeito pode ter duração de 3 a 12 horas após a refeição e é denominado ação dinâmica específica das proteínas. Evidentemente, a assimilação de proteínas exige um gasto de energia muito maior em comparação com as gorduras e os carboidratos.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 16, p. 353 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Proteínas",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-017",
+  "statement": "Um homem de 90 anos de idade é encontrado sentado em seu jardim vomitando em um dia quente de verão, com o cortador de grama ligado. O homem está confuso e com tontura. É admitido no hospital como paciente de emergência. A sua temperatura corporal é de 40,6°C, a sua frequência cardíaca é de 110 batimentos por minutos (bpm), e o turgor da pele é baixo. Qual é o sintoma de ocorrência improvável nesse homem?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Cefaleia"
+   },
+   {
+    "id": "b",
+    "text": "Pele quente"
+   },
+   {
+    "id": "c",
+    "text": "Hipotensão"
+   },
+   {
+    "id": "d",
+    "text": "Náuseas"
+   },
+   {
+    "id": "e",
+    "text": "Sudorese"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "Esse homem teve insolação. Quando a temperatura corporal aumenta na faixa de 40,6 a 43,2°C, é provável que ocorra insolação. Os mecanismos de perda de calor são sobrepujados pela produção metabólica excessiva de calor e pelo calor ambiental excessivo. A insolação é geralmente acompanhada de desidratação (o turgor deficiente da pele é comum), que pode produzir náuseas, vômitos, hipotensão e desmaio ou tontura. Curiosamente, com frequência a pele está seca, visto que a área hipotalâmica anterior pré-óptica do cérebro, que normalmente inicia a sudorese, está geralmente comprometida pela elevação da temperatura corporal.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 17, p. 353 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Regulação da temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-018",
+  "statement": "Uma mulher de 43 anos de idade estava em uma viagem de acampamento, porém subestimou as temperaturas frias da noite. Assim, ela se enrola em uma folha fina de filme de poliéster com superfície refletiva (Mylar™), também conhecida como cobertor de emergência ou cobertor espacial. Ela imediatamente se sente aquecida. Qual dos seguintes mecanismos de perda de calor explica mais provavelmente a efetividade desse cobertor refletivo e fino como papel?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Condução para o ar"
+   },
+   {
+    "id": "b",
+    "text": "Condução para objeto"
+   },
+   {
+    "id": "c",
+    "text": "Convecção"
+   },
+   {
+    "id": "d",
+    "text": "Evaporação"
+   },
+   {
+    "id": "e",
+    "text": "Radiação"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "A maior parte da perda de calor do corpo ocorre por irradiação na forma de ondas de calor infravermelhas, um tipo de onda eletromagnética. As ondas de calor irradiam-se de todos os objetos em direção ao corpo, que, por sua vez, irradia as ondas de calor para todos os objetos ao redor. A superfície refletiva do cobertor Mylar™ impede a perda de calor ao refletir as ondas de calor infravermelhas do corpo de volta para ele mesmo, causando o aquecimento do organismo. Na temperatura ambiente, 60% da perda de calor ocorrem por radiação, 22%, por evaporação, 15%, por condução para o ar, e 3%, por condução para objetos. A convecção (i. e., correntes de ar) pode aumentar a perda de calor ao remover a camada inerte de ar próxima à pele.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 18, p. 353 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Regulação da temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-019",
+  "statement": "A presença de quantidades abundantes de trifosfato de adenosina (ATP) no citoplasma da célula inibe qual das seguintes etapas da glicólise?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Conversão da glicose em glicose-6-fosfato"
+   },
+   {
+    "id": "b",
+    "text": "Conversão da frutose-6-fosfato em frutose-1,6-difosfato"
+   },
+   {
+    "id": "c",
+    "text": "Conversão do ácido 1,3-difosfoglicérico em ácido 3-fosfoglicérico"
+   },
+   {
+    "id": "d",
+    "text": "Conversão do ácido fosfoenolpirúvico em ácido pirúvico"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A liberação contínua de energia da glicose quando as células não necessitam de energia seria um processo que levaria a um extremo desperdício. Tanto o ATP quanto o ADP controlam a taxa de reações químicas na sequência do metabolismo energético. Quando o ATP está presente em quantidade abundante na célula, ele ajuda a controlar o metabolismo energético por meio da inibição da conversão da frutose-6- fosfato em frutose-1,6-difosfato. Ele atua dessa maneira ao inibir a enzima fosfofrutoquinase.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 19, p. 354 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Carboidratos e energia",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-020",
+  "statement": "Quantidades abundantes de difosfato de adenosina (ADP) ou de monofosfato de adenosina (AMP) estimulam qual das seguintes etapas da glicólise?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Conversão da glicose em glicose-6-fosfato"
+   },
+   {
+    "id": "b",
+    "text": "Conversão da frutose-6-fosfato em frutose-1,6-difosfato"
+   },
+   {
+    "id": "c",
+    "text": "Conversão do ácido 1,3-difosfoglicérico em ácido 3-fosfoglicérico"
+   },
+   {
+    "id": "d",
+    "text": "Conversão do ácido fosfoenolpirúvico em ácido pirúvico"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Tanto o ADP quanto o AMP aumentam a atividade da enzima fosfofrutoquinase e a conversão da frutose-6-fosfato em frutose-1,6-difosfato.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 20, p. 354 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Metabolismo e regulação da temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-021",
+  "statement": "Uma mulher de 44 anos de idade com cirrose hepática procura o médico para realizar um exame de rotina. O exame físico mostra a presença de ascite. O tempo de protrombina da mulher duplicou desde a sua última consulta, há 3 meses, e o hematócrito é agora de 30%. Qual é a causa mais provável desse hematócrito baixo?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Câncer de cólon"
+   },
+   {
+    "id": "b",
+    "text": "Varizes esofágicas"
+   },
+   {
+    "id": "c",
+    "text": "Icterícia"
+   },
+   {
+    "id": "d",
+    "text": "Pancreatite aguda"
+   },
+   {
+    "id": "e",
+    "text": "Icterícia da esclera"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "As varizes esofágicas são veias submucosas extremamente dilatadas no terço inferior do esôfago. As veias submucosas têm diâmetro normal de cerca de 1 mm, que pode aumentar até 1 a 2 cm na hipertensão portal prolongada, comum em indivíduos com cirrose hepática. A presença de ascite indica que o paciente tem hipertensão portal. As veias esofágicas dilatadas sangram com frequência e, portanto, reduzem o hematócrito. Embora o câncer de cólon também possa apresentar sangramento, não há nenhuma razão para pressupor a presença de câncer de cólon nessa mulher. Pode ocorrer pancreatite em indivíduos com alcoolismo crônico, porém não há evidência para essa condição, e não é comum haver sangramento substancial em indivíduos com pancreatite. A icterícia da pele e a icterícia da esclera (i. e., esclera amarelada) são comuns em indivíduos com cirrose, porém é improvável que essas condições causem sangramento significativo.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 21, p. 355 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Metabolismo e regulação da temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-022",
+  "statement": "Em condições de repouso, cerca de 75% do fluxo sanguíneo através do fígado provêm da veia porta, e o restante da artéria hepática. Qual das alternativas a seguir descreve melhor a circulação hepática em termos de resistência, pressão e fluxo?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Resistência: Alta; Pressão: Alta; Fluxo: Alto"
+   },
+   {
+    "id": "b",
+    "text": "Resistência: Alta; Pressão: Baixa; Fluxo: Alto"
+   },
+   {
+    "id": "c",
+    "text": "Resistência: Baixa; Pressão: Alta; Fluxo: Baixo"
+   },
+   {
+    "id": "d",
+    "text": "Resistência: Baixa; Pressão: Baixa; Fluxo: Alto"
+   },
+   {
+    "id": "e",
+    "text": "Resistência: Baixa; Pressão: Baixa; Fluxo: Baixo"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O fígado tem alto fluxo sanguíneo, baixa resistência vascular e baixa pressão arterial. Em condições de repouso, cerca de 27% do débito cardíaco fluem através do fígado; contudo, a pressão na veia porta que leva ao fígado é, em média, de apenas 9 mmHg. O alto fluxo e a baixa pressão indicam que a resistência ao fluxo sanguíneo através dos sinusoides hepáticos é normalmente muito baixa.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 22, p. 355 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Regulação da temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-023",
+  "statement": "Um mergulhador explora o fluxo de lava subaquática, onde a temperatura da água é de 38,9°C. Qual poderia descreve melhor os mecanismos de perda de calor que são efetivos nesse homem?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Evaporação: Não; Radiação: Não; Convecção: Não; Condução: Sim"
+   },
+   {
+    "id": "b",
+    "text": "Evaporação: Não; Radiação: Não; Convecção: Não; Condução: Não"
+   },
+   {
+    "id": "c",
+    "text": "Evaporação: Sim; Radiação: Sim; Convecção: Não; Condução: Sim"
+   },
+   {
+    "id": "d",
+    "text": "Evaporação: Não; Radiação: Sim; Convecção: Não; Condução: Sim"
+   },
+   {
+    "id": "e",
+    "text": "Evaporação: Sim; Radiação: Sim; Convecção: Sim; Condução: Sim"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Nenhum dos mecanismos de perda de calor é efetivo quando uma pessoa é colocada na água com temperatura maior do que a temperatura corporal. Em vez disso, o corpo continuará ganhando calor até que a temperatura corporal se torne igual à temperatura da água.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 23, p. 355 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Regulação da temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-024",
+  "statement": "Um homem afro-americano de 34 anos de idade é admitido no hospital devido a uma dor intensa e crescente no lado direito superior do abdome. O paciente apresenta náuseas e vômitos. O hematócrito é de 30. A ultrassonografia revela a presença de cálculos biliares. Qual das alternativas a seguir tem maior probabilidade de ser a principal composição dos cálculos biliares nesse homem?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Pigmentos biliares"
+   },
+   {
+    "id": "b",
+    "text": "Carbonato de cálcio"
+   },
+   {
+    "id": "c",
+    "text": "Oxalato de cálcio"
+   },
+   {
+    "id": "d",
+    "text": "Colesterol"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Esse homem apresenta doença falciforme, doença hemolítica que resulta em destruição prematura das hemácias. A liberação de hemoglobina das hemácias danificadas resulta em níveis elevados de bilirrubina no plasma sanguíneo. Esse aumento pode levar ao desenvolvimento de cálculos pigmentados na vesícula biliar, que são compostos principalmente de bilirrubina.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 24, p. 355 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Metabolismo e regulação da temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-025",
+  "statement": "A desaminação significa a retirada dos grupos amino dos aminoácidos. Qual é a substância produzida quando a desaminação ocorre por transaminação?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Acetilcoenzima A"
+   },
+   {
+    "id": "b",
+    "text": "Amônia"
+   },
+   {
+    "id": "c",
+    "text": "Citrulina"
+   },
+   {
+    "id": "d",
+    "text": "Ornitina"
+   },
+   {
+    "id": "e",
+    "text": "Ácido α-cetoglutárico"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A degradação dos aminoácidos ocorre quase inteiramente no fígado e começa com a desaminação, que ocorre principalmente de acordo com o seguinte esquema de transaminação: o grupo amino do aminoácido é transferido para o ácido α-cetoglutárico, que, então, se transforma em ácido glutâmico. A seguir, o ácido glutâmico transfere o grupo amino para outras substâncias ou o libera na forma de amônia. No processo de perda do grupo amino, o ácido glutâmico transforma-se novamente em ácido α-cetoglutárico, de modo que o ciclo possa ser repetido mais uma vez.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 25, p. 355 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Proteínas",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-026",
+  "statement": "A maior parte da energia liberada de uma molécula de glicose ocorre como resultado de qual dos seguintes processos?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Ciclo do ácido cítrico"
+   },
+   {
+    "id": "b",
+    "text": "Glicogênese"
+   },
+   {
+    "id": "c",
+    "text": "Glicogenólise"
+   },
+   {
+    "id": "d",
+    "text": "Glicólise"
+   },
+   {
+    "id": "e",
+    "text": "Fosforilação oxidativa"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "Cerca de 90% do ATP total produzido pelo metabolismo da glicose são formados durante a oxidação dos átomos de hidrogênio liberados nos estágios iniciais da degradação de glicose. Esse processo é denominado fosforilação oxidativa. Apenas duas moléculas de ATP são formadas pela glicólise, e outras duas são produzidas no ciclo do ácido cítrico. O ATP não é formado por glicogênese ou glicogenólise.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 26, p. 355 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Carboidratos e energia",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-027",
+  "statement": "Uma mulher de 32 anos de idade consulta o médico com queixa de perda de apetite, fadiga, náuseas e tontura. O exame físico mostra adelgaçamento dos cabelos. Os exames de sangue revelam hematócrito de 32. A mulher começou a seguir uma dieta vegetariana sugerida por uma amiga há 1 ano. O médico suspeita da deficiência dietética de qual das seguintes substâncias?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Alanina"
+   },
+   {
+    "id": "b",
+    "text": "Glicina"
+   },
+   {
+    "id": "c",
+    "text": "Lisina"
+   },
+   {
+    "id": "d",
+    "text": "Serina"
+   },
+   {
+    "id": "e",
+    "text": "Tirosina"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A lisina é um aminoácido essencial, o que significa que ela precisa ser incluída na dieta, visto que o organismo é incapaz de sintetizá-la. A alanina, a glicina, a serina e a tirosina podem ser sintetizadas pelo organismo e, portanto, são consideradas aminoácidos não essenciais. Essa mulher apresenta deficiência de lisina, que é comum em dietas vegetarianas mal planejadas; os sintomas consistem em náuseas, fadiga, tontura, anemia, perda de apetite e adelgaçamento dos cabelos. As boas fontes dietéticas de lisina incluem ovos, carne, feijão, leguminosas, soja, laticínios e certos peixes (como bacalhau e sardinhas). A l-lisina é um elemento de construção para todas as proteínas no corpo.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 27, p. 356 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Nutrição e obesidade",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-028",
+  "statement": "Um homem de 45 anos de idade é admitido no serviço de emergência após ser encontrado deitado na rua em estado de embriaguez. Ele está acentuadamente pálido, com conjuntiva e pele ictéricas. O seu abdome está distendido e ele apresenta submacicez móvel, indicando a presença de ascite. O fígado está aumentado cerca de 5 cm abaixo da margem costal direita e está hipersensível. O baço não pode ser palpado. O paciente apresenta edema bilateral de grau 2 nas pernas e nos pés. Quais dos seguintes valores de bilirrubinas direta e indireta (em miligramas por decilitro) têm maior probabilidade de estar presentes no plasma desse homem?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Direta: 1,1; Indireta: 1,2"
+   },
+   {
+    "id": "b",
+    "text": "Direta: 1,7; Indireta: 5,4"
+   },
+   {
+    "id": "c",
+    "text": "Direta: 2,4; Indireta: 2,5"
+   },
+   {
+    "id": "d",
+    "text": "Direta: 5,2; Indireta: 1,8"
+   },
+   {
+    "id": "e",
+    "text": "Direta: 5,8; Indireta: 7,2"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Esse homem apresenta cirrose hepática. Nessa condição, a taxa de produção de bilirrubina é normal, e a bilirrubina livre ainda entra nas células hepáticas e sofre conjugação habitual. A bilirrubina conjugada (direta) retorna, em sua maior parte, para o sangue, provavelmente devido à ruptura dos canalículos biliares congestos, de modo que apenas pequenas quantidades entram na bile. O resultado consiste em níveis elevados de bilirrubina conjugada (direta) no plasma, com níveis normais ou quase normais de bilirrubina não conjugada (indireta).",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 28, p. 356 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Metabolismo e regulação da temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-029",
+  "statement": "O diagrama a seguir mostra os efeitos de mudança do ponto de ajuste da temperatura do controlador hipotalâmico de temperatura. A linha vermelha indica a temperatura corporal, ao passo que a linha azul representa o ponto de ajuste hipotalâmico da temperatura. Qual dos seguintes conjuntos de mudanças ocorre no ponto W, em comparação com o ponto V? [Figura no livro, p. 357 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Calafrio: Não; Sudorese: Não; Vasoconstrição: Não; Vasodilatação: Não"
+   },
+   {
+    "id": "b",
+    "text": "Calafrio: Não; Sudorese: Sim; Vasoconstrição: Não; Vasodilatação: Sim"
+   },
+   {
+    "id": "c",
+    "text": "Calafrio: Não; Sudorese: Sim; Vasoconstrição: Sim; Vasodilatação: Não"
+   },
+   {
+    "id": "d",
+    "text": "Calafrio: Sim; Sudorese: Não; Vasoconstrição: Não; Vasodilatação: Sim"
+   },
+   {
+    "id": "e",
+    "text": "Calafrio: Sim; Sudorese: Não; Vasoconstrição: Sim; Vasodilatação: Não"
+   },
+   {
+    "id": "f",
+    "text": "Calafrio: Sim; Sudorese: Sim; Vasoconstrição: Sim; Vasodilatação: Sim"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "Quando o ponto de ajuste de temperatura do hipotálamo é maior do que a temperatura corporal, a pessoa sente frio e apresenta respostas que levam à elevação da temperatura corporal. Essas respostas incluem tremor e vasoconstrição, bem como piloereção e secreção de adrenalina. Os tremores aumentam a produção de calor. O aumento da secreção de adrenalina provoca o aumento imediato da taxa de metabolismo celular, efeito denominado termogênese química. A vasoconstrição dos vasos sanguíneos da pele diminui a perda de calor pela pele.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 29, p. 357 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Regulação da temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-030",
+  "statement": "O diagrama a seguir mostra os efeitos de mudança do ponto de ajuste da temperatura do controlador hipotalâmico de temperatura. A linha vermelha indica a temperatura corporal, ao passo que a linha azul representa o ponto de ajuste hipotalâmico da temperatura. Qual conjunto de mudanças ocorre no ponto Y, em comparação com o ponto V? [Figura no livro, p. 357 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Calafrio: Não; Sudorese: Não; Vasoconstrição: Não; Vasodilatação: Não"
+   },
+   {
+    "id": "b",
+    "text": "Calafrio: Não; Sudorese: Sim; Vasoconstrição: Não; Vasodilatação: Sim"
+   },
+   {
+    "id": "c",
+    "text": "Calafrio: Não; Sudorese: Sim; Vasoconstrição: Sim; Vasodilatação: Não"
+   },
+   {
+    "id": "d",
+    "text": "Calafrio: Sim; Sudorese: Não; Vasoconstrição: Não; Vasodilatação: Sim"
+   },
+   {
+    "id": "e",
+    "text": "Calafrio: Sim; Sudorese: Não; Vasoconstrição: Sim; Vasodilatação: Não"
+   },
+   {
+    "id": "f",
+    "text": "Calafrio: Sim; Sudorese: Sim; Vasoconstrição: Sim; Vasodilatação: Sim"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Quando o ponto de ajuste de temperatura do hipotálamo é menor do que a temperatura corporal, o indivíduo sendo calor e apresenta respostas que causam a diminuição da temperatura corporal. Essas respostas consistem em sudorese e vasodilatação. A sudorese aumenta a perda de calor do corpo por evaporação. Já a vasodilatação dos vasos sanguíneos da pele facilita a perda de calor do organismo por meio do aumento do fluxo sanguíneo na pele.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 30, p. 357 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Regulação da temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-031",
+  "statement": "O diagrama a seguir mostra os efeitos de mudança do ponto de ajuste da temperatura do controlador hipotalâmico de temperatura. A linha vermelha indica a temperatura corporal, ao passo que a linha azul representa o ponto de ajuste hipotalâmico da temperatura. Qual conjunto de mudanças ocorre no ponto X, em comparação com o ponto V? [Figura no livro, p. 357 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Calafrio: Não; Sudorese: Não; Vasoconstrição: Não; Vasodilatação: Não"
+   },
+   {
+    "id": "b",
+    "text": "Calafrio: Não; Sudorese: Sim; Vasoconstrição: Não; Vasodilatação: Sim"
+   },
+   {
+    "id": "c",
+    "text": "Calafrio: Não; Sudorese: Sim; Vasoconstrição: Sim; Vasodilatação: Não"
+   },
+   {
+    "id": "d",
+    "text": "Calafrio: Sim; Sudorese: Não; Vasoconstrição: Não; Vasodilatação: Sim"
+   },
+   {
+    "id": "e",
+    "text": "Calafrio: Sim; Sudorese: Não; Vasoconstrição: Sim; Vasodilatação: Não"
+   },
+   {
+    "id": "f",
+    "text": "Calafrio: Sim; Sudorese: Sim; Vasoconstrição: Sim; Vasodilatação: Sim"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Quando o ponto de ajuste de temperatura do hipotálamo é igual à temperatura corporal, o organismo não apresenta nenhum mecanismo de perda ou de conservação de calor, mesmo quando a temperatura corporal está muito acima do normal. Portanto, o indivíduo não sente calor mesmo quando a temperatura corporal alcança 40°C.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 31, p. 357 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Regulação da temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-032",
+  "statement": "Qual das alternativas a seguir constitui a fonte mais abundante de ligações de fosfato de alta energia nas células?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "ATP"
+   },
+   {
+    "id": "b",
+    "text": "Fosfocreatina"
+   },
+   {
+    "id": "c",
+    "text": "ADP"
+   },
+   {
+    "id": "d",
+    "text": "Creatina"
+   },
+   {
+    "id": "e",
+    "text": "Creatinina"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A fosfocreatina contém ligações de fosfato de alta energia e é três a oito vezes mais abundante do que o ATP ou o ADP em uma célula. A creatina não contém ligações de fosfato de alta energia. A creatinina é um produto de degradação de creatina fosfato no músculo.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 32, p. 357 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Carboidratos e energia",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-033",
+  "statement": "Um homem de 76 anos de idade é admitido no serviço de emergência após ser encontrado deitado no chão em um dia de calor no verão. A temperatura corporal dele é de 41,1°C, a pressão arterial está normal, e a frequência cardíaca é de 160 bpm. Quais conjuntos de alterações têm maior probabilidade de estar presentes nesse homem?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Sudorese: Não; Hiperventilação: Não; Vasodilatação da pele: Não"
+   },
+   {
+    "id": "b",
+    "text": "Sudorese: Não; Hiperventilação: Sim; Vasodilatação da pele: Sim"
+   },
+   {
+    "id": "c",
+    "text": "Sudorese: Sim; Hiperventilação: Não; Vasodilatação da pele: Sim"
+   },
+   {
+    "id": "d",
+    "text": "Sudorese: Sim; Hiperventilação: Sim; Vasodilatação da pele: Não"
+   },
+   {
+    "id": "e",
+    "text": "Sudorese: Sim; Hiperventilação: Sim; Vasodilatação da pele: Sim"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Esse paciente apresenta insolação. Os pacientes com insolação exibem comumente taquipneia e hiperventilação, causadas pela estimulação direta do sistema nervoso central, acidose ou hipóxia. Os vasos sanguíneos na pele estão vasodilatados, e a pele é quente. Em pacientes com insolação verdadeira, a sudorese cessa, mais provavelmente pelo fato de que a alta temperatura, por si só, provoca danos à área hipotalâmica anterior pré-óptica. Os impulsos nervosos dessa área são transmitidos nas vias autonômicas para a medula espinhal e, em seguida, através do fluxo simpático para a pele, causando sudorese.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 33, p. 358 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Regulação da temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-034",
+  "statement": "A maior parte da energia para um exercício intenso de mais de 5 a 10 segundos de duração, porém menos de 1 a 2 minutos, provém de qual das seguintes fontes?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "ATP"
+   },
+   {
+    "id": "b",
+    "text": "Glicólise anaeróbica"
+   },
+   {
+    "id": "c",
+    "text": "Oxidação dos carboidratos"
+   },
+   {
+    "id": "d",
+    "text": "Oxidação do ácido láctico"
+   },
+   {
+    "id": "e",
+    "text": "Conversão de ácido láctico em ácido pirúvico"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A maior parte da energia extra necessária para uma atividade intensa de mais de 5 a 10 segundos de duração, porém menos de 1 a 2 minutos, provém da glicólise anaeróbica. A liberação de energia pela glicólise ocorre muito mais rapidamente do que a liberação oxidativa de energia, que é muito lenta para suprir as necessidades do músculo nos primeiros minutos de exercício. O ATP e a fosfocreatina já presentes nas células sofrem rápida depleção, em menos de 5 a 10 segundos. Após o término da contração muscular, o metabolismo oxidativo é utilizado para reconverter uma grande parte do ácido láctico acumulado em glicose; o restante é transformado em ácido pirúvico, que é degradado e oxidado no ciclo do ácido cítrico.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 34, p. 358 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Carboidratos e energia",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-035",
+  "statement": "As hemácias estão constantemente morrendo e sendo substituídas. O heme da hemoglobina é convertido em qual das seguintes substâncias antes de ser eliminado pelo organismo?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Bilirrubina"
+   },
+   {
+    "id": "b",
+    "text": "Colesterol"
+   },
+   {
+    "id": "c",
+    "text": "Ácido cólico"
+   },
+   {
+    "id": "d",
+    "text": "Globina"
+   },
+   {
+    "id": "e",
+    "text": "Ácido glicurônico"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A hemoglobina é metabolizada pelos macrófagos teciduais (cujo conjunto também é denominado sistema reticuloendotelial). Em primeiro lugar, a hemoglobina é clivada em globina e heme, e o anel heme é aberto para produzir ferro livre e uma cadeia linear de quatro núcleos pirrólicos, a partir dos quais a bilirrubina é finalmente formada. A bilirrubina livre é captada pelas células hepáticas, e a maior parte é conjugada com ácido glicurônico; a bilirrubina conjugada passa para os canalículos biliares e, em seguida, para os intestinos.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 35, p. 358 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Carboidratos e energia",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-036",
+  "statement": "Uma mulher grávida de 32 anos de idade, que está no terceiro trimestre de gestação, é admitida no serviço de emergência devido à dor intensa no quadrante superior direito após consumir uma refeição com bagre frito. A pressão arterial dela é de 130/84 mmHg, a frequência cardíaca é de 105 bpm e a respiração é de 30/min. O IMC dela antes da gravidez era de 45 kg/m2. O exame físico revela defesa abdominal e diaforese. Os níveis séricos de bilirrubina e a contagem de leucócitos estão normais. Qual das alternativas a seguir descreve melhor a condição dessa paciente?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Colelitíase"
+   },
+   {
+    "id": "b",
+    "text": "Constipação intestinal"
+   },
+   {
+    "id": "c",
+    "text": "Hepatite"
+   },
+   {
+    "id": "d",
+    "text": "Pancreatite"
+   },
+   {
+    "id": "e",
+    "text": "Peritonite"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A colelitíase refere-se à presença de cálculos biliares (colélitos) na vesícula biliar ou nos ductos biliares. Essa paciente apresenta sintomas típicos causados por cálculos biliares.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 36, p. 358 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Metabolismo e regulação da temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-037",
+  "statement": "Um dispositivo experimental que contém hepatócitos é desenvolvido para fornecer um suporte efetivo a pacientes com insuficiência hepática que aguardam transplante de fígado. A viabilidade dos hepatócitos é mais bem documentada pelo aumento em qual das seguintes funções?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Captação de lactato desidrogenase"
+   },
+   {
+    "id": "b",
+    "text": "Produção de etanol"
+   },
+   {
+    "id": "c",
+    "text": "Produção de albumina"
+   },
+   {
+    "id": "d",
+    "text": "Captação de ácido glicurônico"
+   },
+   {
+    "id": "e",
+    "text": "Produção de oxigênio"
+   },
+   {
+    "id": "f",
+    "text": "Captação de dióxido de carbono"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Os hepatócitos produzem toda a albumina normalmente presente no sangue. Os hepatócitos viáveis utilizam oxigênio e produzem dióxido de carbono. O ácido glicurônico produzido pelos hepatócitos é utilizado para conjugar a bilirrubina, formando glicuronídio de bilirrubina. A lactato desidrogenase é uma enzima que converte o ácido pirúvico em ácido láctico em condições anaeróbicas.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 37, p. 358 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Metabolismo e regulação da temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-038",
+  "statement": "A taxa metabólica de uma pessoa é normalmente expressa em termos da taxa de liberação de calor que resulta das reações químicas do organismo. Quais dos seguintes fatores tendem a aumentar ou diminuir a taxa metabólica de uma pessoa?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Hormônio do crescimento: Diminuição; Febre: Diminuição; Sono: Diminuição; Desnutrição: Diminuição"
+   },
+   {
+    "id": "b",
+    "text": "Hormônio do crescimento: Diminuição; Febre: Aumento; Sono: Diminuição; Desnutrição: Aumento"
+   },
+   {
+    "id": "c",
+    "text": "Hormônio do crescimento: Aumento; Febre: Aumento; Sono: Aumento; Desnutrição: Aumento"
+   },
+   {
+    "id": "d",
+    "text": "Hormônio do crescimento: Aumento; Febre: Aumento; Sono: Diminuição; Desnutrição: Aumento"
+   },
+   {
+    "id": "e",
+    "text": "Hormônio do crescimento: Aumento; Febre: Aumento; Sono: Diminuição; Desnutrição: Diminuição"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "O hormônio do crescimento pode aumentar a taxa metabólica em 15 a 20%, como resultado da estimulação direta do metabolismo celular. A febre, independentemente de sua causa, aumenta as reações químicas do corpo em cerca de 120%, em média, para cada aumento de 10°C na temperatura. A taxa metabólica diminui 10 a 15% abaixo do normal durante o sono. A desnutrição prolongada pode diminuir a taxa metabólica em 20 a 30%, presumivelmente devido à escassez de substâncias alimentares nas células.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 38, p. 359 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Regulação da temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-039",
+  "statement": "Uma menina de 8 anos de idade é levada ao médico devido à ocorrência de diarreia e exantema descamativo vermelho. O exame físico revela ataxia cerebelar leve. Com base nesses sintomas crônicos, a suspeita é de pelagra. Entretanto, a menina parece estar ingerindo quantidades adequadas de niacina na dieta, que é rica em carne. Um irmão dela apresenta um problema semelhante. A análise da urina mostra a presença de grandes quantidades de aminoácidos livres. Qual é o diagnóstico mais provável?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Alcaptonúria"
+   },
+   {
+    "id": "b",
+    "text": "Beribéri"
+   },
+   {
+    "id": "c",
+    "text": "Doença de Hartnup"
+   },
+   {
+    "id": "d",
+    "text": "Escorbuto"
+   },
+   {
+    "id": "e",
+    "text": "Síndrome de Stickler"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Essa criança apresenta doença de Hartnup. Essa condição assemelha-se à pelagra (devido aos sintomas de demência, diarreia e dermatite) e pode ser diagnosticada incorretamente como deficiência nutricional de niacina. A doença de Hartnup é uma condição autossômica recessiva, causada por um gene defeituoso que codifica um transportador de aminoácidos neutros dependente de sódio e independente de cloreto, expresso principalmente nos rins e no epitélio intestinal. O transporte epitelial deficiente de aminoácidos neutros (como o triptofano) leva à absorção deficiente de aminoácidos da dieta, bem como à excreção excessiva de aminoácidos na urina. O triptofano é um precursor da niacina; trata-se de um aminoácido essencial que precisa ser incluído na dieta. A alcaptonúria, também denominada “doença da urina negra”, é um distúrbio genético do metabolismo da fenilalanina e tirosina. O beribéri é causado por uma deficiência nutricional de tiamina. O escorbuto resulta da deficiência de vitamina C, que é necessária para a síntese de colágeno. A síndrome de Stickler é um grupo de distúrbios genéticos que afetam os tecidos conjuntivos; caracteriza-se por problemas oculares, perda da audição, problemas articulares e anormalidades faciais.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 39, p. 359 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Proteínas",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-040",
+  "statement": "Em uma pessoa com diabetes melito tipo 1 que não está recebendo terapia com insulina e cujo nível de glicemia em jejum é de 400 mg/100 mℓ , qual seria o coeficiente respiratório provável 2 horas após ingerir uma refeição leve contendo 60% carboidratos, 20% de proteínas e 20% de gordura?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "0,5"
+   },
+   {
+    "id": "b",
+    "text": "0,7"
+   },
+   {
+    "id": "c",
+    "text": "0,9"
+   },
+   {
+    "id": "d",
+    "text": "1,0"
+   },
+   {
+    "id": "e",
+    "text": "1,2"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "O diabetes melito tipo 1 caracteriza-se por falta de insulina. Na ausência de insulina adequada, pouco carboidrato consegue ser utilizado pelas células do corpo, e o quociente respiratório permanece próximo ao do metabolismo das gorduras (0,70).",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 40, p. 359 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Proteínas",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-041",
+  "statement": "Um menino branco de 3 anos de idade é extremamente obeso (37,5 kg), e os pais relatam que ele tem um apetite voraz. Qual é a causa mais provável da hiperfagia e da obesidade desse menino?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Lesão ou destruição da parte lateral do hipotálamo"
+   },
+   {
+    "id": "b",
+    "text": "Estimulação excessiva dos núcleos ventromediais do hipotálamo"
+   },
+   {
+    "id": "c",
+    "text": "Mutação que produz uma proteína não funcional do receptor de melanocortina-4"
+   },
+   {
+    "id": "d",
+    "text": "Estimulação excessiva dos neurônios de pró-opiomelanocortina (POMC)"
+   },
+   {
+    "id": "e",
+    "text": "Secreção excessiva de leptina"
+   },
+   {
+    "id": "f",
+    "text": "Mutação que impede a formação do neuropeptídeo Y (NPY) nos neurônios hipotalâmicos"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "As mutações que produzem um receptor de melanocortina-4 não funcional provocam obesidade extrema e podem ser responsáveis por até 5 a 6% dos casos de obesidade mórbida de início precoce em crianças. Todas as outras alterações tendem a reduzir a ingestão de alimento e/ou a aumentar o gasto energético; portanto, causam perda de peso, em vez de obesidade.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 41, p. 359 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Nutrição e obesidade",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-042",
+  "statement": "A deficiência de qual das seguintes vitaminas causaria cegueira noturna em seres humanos?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Vitamina A"
+   },
+   {
+    "id": "b",
+    "text": "Vitamina B1"
+   },
+   {
+    "id": "c",
+    "text": "Vitamina B6"
+   },
+   {
+    "id": "d",
+    "text": "Vitamina B12"
+   },
+   {
+    "id": "e",
+    "text": "Vitamina C"
+   },
+   {
+    "id": "f",
+    "text": "Niacina"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Uma das funções básicas da vitamina A consiste na formação de pigmentos da retina e, portanto, prevenção de cegueira noturna.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 42, p. 359 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Nutrição e obesidade",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-043",
+  "statement": "Qual mudança seria esperada para estimular a fome em uma pessoa que não se alimentou por 24 horas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Aumento do NPY no hipotálamo"
+   },
+   {
+    "id": "b",
+    "text": "Aumento da secreção de leptina"
+   },
+   {
+    "id": "c",
+    "text": "Aumento da secreção de peptídeo YY (PYY)"
+   },
+   {
+    "id": "d",
+    "text": "Diminuição da secreção de grelina"
+   },
+   {
+    "id": "e",
+    "text": "Ativação dos neurônios de POMC hipotalâmicos"
+   },
+   {
+    "id": "f",
+    "text": "Aumento da secreção de colecistoquinina"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "O NPY é um neurotransmissor orexigênico, que estimula a ingestão de alimento e está aumentado durante a privação de alimento. A leptina, o PYY, a colecistoquinina e a ativação dos neurônios de POMC são todos reduzidos pelo jejum. A grelina é aumentada com o jejum, e não diminuída.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 43, p. 360 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Nutrição e obesidade",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-044",
+  "statement": "Qual das alternativas a seguir seria mais importante na contribuição para a saciedade após o consumo de uma grande refeição contendo carboidratos (50%), gordura (40%) e proteína (10%)?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Liberação de colecistoquinina pelo duodeno"
+   },
+   {
+    "id": "b",
+    "text": "Diminuição da secreção de leptina"
+   },
+   {
+    "id": "c",
+    "text": "Aumento da liberação de endorfinas"
+   },
+   {
+    "id": "d",
+    "text": "Aumento da liberação de grelina pelo estômago"
+   },
+   {
+    "id": "e",
+    "text": "Diminuição da liberação de PYY pelo intestino"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A colecistoquinina é liberada principalmente em resposta à entrada de gorduras e proteínas no duodeno e ativa receptores sensoriais no duodeno, enviando mensagens para o tronco encefálico por meio de aferentes vagais, que contribuem para a saciedade e a interrupção da ingestão de alimento. Todas as outras mudanças tendem a aumentar a ingestão de alimento, em vez de diminuí-la.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 44, p. 360 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Proteínas",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-045",
+  "statement": "A deficiência de qual das seguintes vitaminas tem maior probabilidade de causar comprometimento da coagulação sanguínea?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Vitamina A"
+   },
+   {
+    "id": "b",
+    "text": "Vitamina B6"
+   },
+   {
+    "id": "c",
+    "text": "Vitamina C"
+   },
+   {
+    "id": "d",
+    "text": "Vitamina D"
+   },
+   {
+    "id": "e",
+    "text": "Vitamina K"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "A vitamina K é um cofator essencial de uma enzima hepática, pois adiciona um grupo carboxila aos fatores II (protrombina), VII (proconvertina), IX e X, todos importantes na coagulação do sangue. As outras vitaminas listadas não estão diretamente envolvidas na coagulação.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 45, p. 360 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Nutrição e obesidade",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-046",
+  "statement": "A deficiência de qual das seguintes vitaminas constitui a principal causa do beribéri?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Vitamina A"
+   },
+   {
+    "id": "b",
+    "text": "Tiamina (vitamina B1)"
+   },
+   {
+    "id": "c",
+    "text": "Riboflavina (vitamina B2)"
+   },
+   {
+    "id": "d",
+    "text": "Vitamina B12"
+   },
+   {
+    "id": "e",
+    "text": "Piridoxina (vitamina B6)"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A tiamina é necessária para o metabolismo final dos carboidratos e dos aminoácidos. A utilização diminuída desses nutrientes secundariamente à deficiência de tiamina é responsável por muitas das características do beribéri, incluindo vasodilatação periférica e edema, lesões dos sistemas nervosos central e periférico e distúrbios do trato gastrointestinal.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 46, p. 360 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Nutrição e obesidade",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-047",
+  "statement": "Qual das seguintes opções tende a diminuir a fome?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Aumento da liberação de endorfinas"
+   },
+   {
+    "id": "b",
+    "text": "Aumento da liberação de grelina pelo estômago"
+   },
+   {
+    "id": "c",
+    "text": "Aumento da liberação de PYY pelo intestino"
+   },
+   {
+    "id": "d",
+    "text": "Aumento da liberação de NPY pelo hipotálamo"
+   },
+   {
+    "id": "e",
+    "text": "Aumento da liberação de cortisol pelas glândulas adrenais"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "O PYY é liberado pela maior parte do trato intestinal, porém especialmente pelo íleo e pelo cólon, em resposta à ingestão de alimentos. Foi constatado que os níveis elevados de PYY diminuem a ingestão de alimentos. Todas as outras alterações tendem a aumentar a ingestão alimentar.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 47, p. 360 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Metabolismo e regulação da temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-048",
+  "statement": "Qual das seguintes substâncias poderia ser mais útil para estimular o apetite em um paciente com câncer que apresenta anorexia ou caquexia?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Leptina"
+   },
+   {
+    "id": "b",
+    "text": "Hormônio estimulador dos α-melanócitos"
+   },
+   {
+    "id": "c",
+    "text": "PYY"
+   },
+   {
+    "id": "d",
+    "text": "Antagonista do receptor de melanocortina-4"
+   },
+   {
+    "id": "e",
+    "text": "Antagonista da grelina"
+   },
+   {
+    "id": "f",
+    "text": "Antagonista do neuropeptídeo YY"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Foi constatado que os antagonistas dos receptores e melanocortina-4 atenuam acentuadamente a anorexia (i. e., redução da ingestão de alimentos devido à diminuição do apetite) e a caquexia (i. e., aumento do gasto energético, bem como diminuição da ingestão alimentar) ao bloquear os receptores de melanocortina-4 hipotalâmicos. Todas as outras opções tendem a diminuir o apetite e/ou a aumentar o gasto energético, exacerbando a anorexia ou a caquexia de um paciente com câncer.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 48, p. 360 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Nutrição e obesidade",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-049",
+  "statement": "O primeiro estágio no uso de triglicerídios para a obtenção de energia é a hidrólise dos triglicerídios em quais das seguintes substâncias?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Acetilcoenzima A e glicerol"
+   },
+   {
+    "id": "b",
+    "text": "Colesterol e ácidos graxos"
+   },
+   {
+    "id": "c",
+    "text": "Glicerol-3-fosfato e colesterol"
+   },
+   {
+    "id": "d",
+    "text": "Glicerol e ácidos graxos"
+   },
+   {
+    "id": "e",
+    "text": "Fosfolipídios e glicerol"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Os triglicérides (triglicerídios) são hidrolisados a glicerol e ácidos graxos, que, por sua vez, são oxidados para fornecer energia. Quase todas as células, com exceção de alguns tecidos cerebrais, podem utilizar os ácidos graxos quase que de maneira intercambiável com a glicose para o fornecimento de energia.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 49, p. 361 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Lipídios",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p13-050",
+  "statement": "A excreção urinária de nitrogênio medida em um paciente é de 16,0 g em 24 horas. Qual é a quantidade aproximada de degradação de proteína em gramas por 24 horas nesse paciente?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "16"
+   },
+   {
+    "id": "b",
+    "text": "18"
+   },
+   {
+    "id": "c",
+    "text": "100"
+   },
+   {
+    "id": "d",
+    "text": "110"
+   },
+   {
+    "id": "e",
+    "text": "120"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A taxa de metabolismo das proteínas pode ser estimada pela determinação do nitrogênio na urina, acrescentando-se, então, 10% (cerca de 90% do nitrogênio nas proteínas são excretados na urina) e multiplicando-se por 6,25 (100/16), visto que a proteína média contém cerca de 16% de nitrogênio.",
+  "reference": "Parte 13 (Metabolismo e regulação da temperatura), questão 50, p. 361 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Proteínas",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ }
+]

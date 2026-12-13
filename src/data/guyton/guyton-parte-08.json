@@ -1,0 +1,272 @@
+[
+ {
+  "id": "guyton-p08-001",
+  "statement": "Um mergulhador está respirando 21% de oxigênio (O2) a uma profundidade de 40 m. A temperatura corporal do mergulhador é de 37°C, e a pressão parcial de dióxido de carbono (PCO2) é = 40 mmHg. Qual é a pressão parcial alveolar de oxigênio (PO2)?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "149 mmHg"
+   },
+   {
+    "id": "b",
+    "text": "380 mmHg"
+   },
+   {
+    "id": "c",
+    "text": "578 mmHg"
+   },
+   {
+    "id": "d",
+    "text": "738 mmHg"
+   },
+   {
+    "id": "e",
+    "text": "3.703 mmHg"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Quarenta metros são equivalentes a 5 atmosferas de pressão (4 atm da água e 1 atm do ar). A pressão barométrica total é de 760 × 5 = 3.800. A PCO2 seria normal em 40. PO2 alveolar = (3.800 – 47) × 0,21 – (40/0,8) » 738 mmHg.",
+  "reference": "Parte 8 (Fisiologia da aviação, do voo espacial e do mergulho), questão 1, p. 231 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Altitude, aviação e mergulho",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p08-002",
+  "statement": "Um homem planeja deixar Miami (nível do mar) e viajar para o Colorado para escalar o Monte Wilson (4.420 m, pressão barométrica = 450 mmHg). Antes de sua viagem, ele toma acetazolamida, um inibidor da anidrase carbônica que força os rins a excretarem bicarbonato. Qual é a resposta esperada antes de ele fazer essa viagem?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Sangue alcalino"
+   },
+   {
+    "id": "b",
+    "text": "Ventilação normal"
+   },
+   {
+    "id": "c",
+    "text": "Ventilação elevada"
+   },
+   {
+    "id": "d",
+    "text": "Gasometria arterial normal"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A acetazolamida é um medicamento que força os rins a excretarem bicarbonato HCO3–, que é a forma de base (alcalina) do CO2. Essa excreção reacidifica o sangue, equilibrando os efeitos da hiperventilação que ocorre na altitude, em uma tentativa de obter O2. A reacidificação atua como estimulante respiratório, particularmente à noite, reduzindo ou eliminando o padrão respiratório periódico comum em altitude elevada. Isso aumentará a ventilação, resultando em diminuição da PCO2.",
+  "reference": "Parte 8 (Fisiologia da aviação, do voo espacial e do mergulho), questão 2, p. 231 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Altitude, aviação e mergulho",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p08-003",
+  "statement": "Qual dos seguintes conjuntos de alterações descreve melhor um nativo da região da cordilheira dos Himalaias, que vive lá em comparação com um nativo da região ao nível do mar e que vive lá?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Hematócrito: Diminuído; PO2 arterial: Diminuída; Conteúdo de O2 arterial: Diminuído"
+   },
+   {
+    "id": "b",
+    "text": "Hematócrito: Diminuído; PO2 arterial: Diminuída; Conteúdo de O2 arterial: Sem nenhuma diferença"
+   },
+   {
+    "id": "c",
+    "text": "Hematócrito: Diminuído; PO2 arterial: Aumentada; Conteúdo de O2 arterial: Diminuído"
+   },
+   {
+    "id": "d",
+    "text": "Hematócrito: Diminuído; PO2 arterial: Aumentada; Conteúdo de O2 arterial: Sem nenhuma diferença"
+   },
+   {
+    "id": "e",
+    "text": "Hematócrito: Aumentado; PO2 arterial: Diminuída; Conteúdo de O2 arterial: Diminuído"
+   },
+   {
+    "id": "f",
+    "text": "Hematócrito: Aumentado; PO2 arterial: Aumentada; Conteúdo de O2 arterial: Diminuído"
+   },
+   {
+    "id": "g",
+    "text": "Hematócrito: Aumentado; PO2 arterial: Aumentada; Conteúdo de O2 arterial: Sem nenhuma diferença"
+   },
+   {
+    "id": "h",
+    "text": "Hematócrito: Aumentado; PO2 arterial: Diminuída; Conteúdo de O2 arterial: Sem nenhuma diferença"
+   }
+  ],
+  "correctChoiceId": "h",
+  "explanation": "A aclimatação à hipóxia inclui aumento da ventilação pulmonar, aumento das hemácias, aumento da capacidade de difusão dos pulmões, aumento da vascularização dos tecidos e aumento da capacidade das células de utilizar o O2 disponível. O aumento do hematócrito dos nativos em grandes altitudes permite que quantidades normais de O2 (ou até maiores do que a quantidade normal de O2) sejam transportadas no sangue, apesar de a pressão parcial de O2 arterial ser menor do que o normal. Por exemplo, os nativos que vivem em altitudes de 4.570 m apresentam pressão parcial de O2 arterial de apenas 40 mmHg; todavia, devido à maior quantidade de hemoglobina no sangue, a quantidade de O2 transportada no sangue é, com frequência, maior do que a no sangue dos nativos ao nível do mar.",
+  "reference": "Parte 8 (Fisiologia da aviação, do voo espacial e do mergulho), questão 3, p. 231 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Altitude, aviação e mergulho",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p08-004",
+  "statement": "Um piloto está voando em um avião comercial pressurizado (730 mmHg) a 9.100 m; a pressão barométrica é de 226 mmHg. Se a temperatura corporal do piloto for normal e a PO2 alveolar for de 90 mmHg, qual das alternativas a seguir é verdadeira?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A PCO2 arterial será de 40 mmHg"
+   },
+   {
+    "id": "b",
+    "text": "Ocorrerá aumento da ventilação alveolar"
+   },
+   {
+    "id": "c",
+    "text": "O pH arterial será de 7,6"
+   },
+   {
+    "id": "d",
+    "text": "A PCO2 alveolar será de 45 mmHg"
+   },
+   {
+    "id": "e",
+    "text": "O piloto apresentará policitemia"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Como a cabine do avião é pressurizada, o piloto não fica exposto a uma pressão barométrica reduzida. A gasometria deve ser normal.",
+  "reference": "Parte 8 (Fisiologia da aviação, do voo espacial e do mergulho), questão 4, p. 231 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Altitude, aviação e mergulho",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p08-005",
+  "statement": "Qual dos seguintes gases arteriais e pH foram obtidos de um indivíduo saudável uma hora após a sua chegada a uma altitude de 3.000 m? (Pressão barométrica = 523 mmHg.)",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "PO2: 55; PCO2: 36; pH: 7,42"
+   },
+   {
+    "id": "b",
+    "text": "PO2: 70; PCO2: 20; pH: 7,42"
+   },
+   {
+    "id": "c",
+    "text": "PO2: 33; PCO2: 50; pH: 7,28"
+   },
+   {
+    "id": "d",
+    "text": "PO2: 70; PCO2: 15; pH: 7,53"
+   },
+   {
+    "id": "e",
+    "text": "PO2: 55; PCO2: 25; pH: 7,53"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Observe que há um aumento da ventilação quando são alcançadas grandes altitudes, o que resulta em diminuição da PCO . Entretanto, lembre-se de que o íon H+ no quimiorreceptor central é o principal estímulo para o controle da ventilação. Os quimiorreceptores periféricos responderão à diminuição da PO2 por meio de aumento da ventilação; no entanto, a queda do íon H+ limitará o aumento da ventilação. Desse modo, haverá uma pequena queda da PCO2. Além disso, pode-se utilizar a seguinte equação: PO2 alveolar = (pressão barométrica – pressão de vapor d’água) × % de O2 inspirado – (PCO2 do sangue/0,8) = (523 – 47) × 0,21 – (PCO2 do sangue/0,8) = 100 – (PCO2 do sangue/0,8) PO2 prevista com base na PCO2",
+  "reference": "Parte 8 (Fisiologia da aviação, do voo espacial e do mergulho), questão 5, p. 232 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Altitude, aviação e mergulho",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p08-006",
+  "statement": "Um mergulhador com scuba a uma profundidade de 27,5 m deve apresentar:",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Volume corrente menor do que o normal"
+   },
+   {
+    "id": "b",
+    "text": "PCO2 arterial normal"
+   },
+   {
+    "id": "c",
+    "text": "Redução da saturação de hemoglobina"
+   },
+   {
+    "id": "d",
+    "text": "Diminuição do conteúdo de oxigênio arterial"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Um mergulhador com scuba está respirando gases em pressões parciais mais elevadas, o que resulta em PO2 sistêmica elevada. Por conseguinte, a hemoglobina estará 100% saturada, ao passo que o conteúdo de oxigênio arterial estará aumentado (devido ao aumento dos níveis de oxigênio dissolvido). Para remover a quantidade normal de CO2 produzida, o volume corrente precisa ser normal. A PCO2 deve estar normal; caso contrário, ocorrerá mudança na ventilação.",
+  "reference": "Parte 8 (Fisiologia da aviação, do voo espacial e do mergulho), questão 6, p. 232 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Altitude, aviação e mergulho",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p08-007",
+  "statement": "Durante a aclimatação à altitude:",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A sensibilidade dos corpos carotídeos à hipóxia aumenta"
+   },
+   {
+    "id": "b",
+    "text": "A sensibilidade dos quimiorreceptores centrais à hipóxia aumenta"
+   },
+   {
+    "id": "c",
+    "text": "A sensibilidade dos seios carotídeos à hipóxia aumenta"
+   },
+   {
+    "id": "d",
+    "text": "A concentração de HCO3– no sangue aumenta"
+   },
+   {
+    "id": "e",
+    "text": "a concentração de HCO3– no cérebro diminui"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "Com grandes altitudes e baixa pressão barométrica, há uma diminuição da PO2 atmosférica. Isso leva ao aumento da ventilação, que resulta na diminuição da PCO2 e, consequentemente, no desenvolvimento de alcalose. A alcalose resulta em diminuição dos íons H+ no quimiorreceptor central, impedindo, assim, o aumento da ventilação para aumentar a PO2. Para normalizar o pH, o rim excreta HCO3–, de modo que o pH retorne a seu valor normal, o que permite que a PO2 diminuída tenha maior efeito estimulador por meio dos quimiorreceptores periféricos.",
+  "reference": "Parte 8 (Fisiologia da aviação, do voo espacial e do mergulho), questão 7, p. 232 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Altitude, aviação e mergulho",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ }
+]

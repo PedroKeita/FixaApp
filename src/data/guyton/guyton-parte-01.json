@@ -1,0 +1,1176 @@
+[
+ {
+  "id": "guyton-p01-001",
+  "statement": "Se o ganho de um sistema de controle por feedback (retroalimentação) é de –3,0, isso significa que o sistema é:",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Um sistema de feedback negativo capaz de corrigir 1/3 do distúrbio inicial do sistema"
+   },
+   {
+    "id": "b",
+    "text": "Um sistema de feedback negativo capaz de corrigir 2/3 do distúrbio inicial do sistema"
+   },
+   {
+    "id": "c",
+    "text": "Um sistema de feedback negativo capaz de corrigir 3/4 do distúrbio inicial do sistema"
+   },
+   {
+    "id": "d",
+    "text": "Um sistema de feedback positivo capaz de corrigir 1/3 do distúrbio inicial do sistema"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "O ganho de um sistema de controle por feedback (retroalimentação) é calculado como a quantidade de correção dividida pelo erro remanescente do sistema. Um ganho de feedback de –3,0 indica que 3/4 do erro inicial foram corrigidos pelo sistema. Por exemplo, se o erro inicial foi de 4 unidades, e 1 unidade de erro persiste após a correção, conclui-se que a quantidade de correção é de –3 (de 4 para 1), o erro remanescente é de 1, e o ganho de feedback é –3,0.",
+  "reference": "Parte 1 (Introdução à fisiologia: célula e fisiologia geral), questão 1, p. 10 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Controle por feedback e homeostase",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p01-002",
+  "statement": "As células, com exceção das células adiposas (adipócitos) são, em sua maioria, compostas principalmente de:",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Proteínas"
+   },
+   {
+    "id": "b",
+    "text": "Íons"
+   },
+   {
+    "id": "c",
+    "text": "Água"
+   },
+   {
+    "id": "d",
+    "text": "Microfilamentos/citoesqueleto celular"
+   },
+   {
+    "id": "e",
+    "text": "Vesículas secretoras"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A maioria das células, com exceção das células adiposas (adipócitos), é composta principalmente por água, em uma concentração de 70 a 85%. Depois da água, as substâncias mais abundantes encontradas na maioria das células são as proteínas, que normalmente constituem cerca de 10 a 20% da massa celular.",
+  "reference": "Parte 1 (Introdução à fisiologia: célula e fisiologia geral), questão 2, p. 10 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Introdução à fisiologia: célula e fisiologia geral",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p01-003",
+  "statement": "As organelas que neutralizam substâncias e toxinas são:",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Núcleos"
+   },
+   {
+    "id": "b",
+    "text": "Mitocôndrias"
+   },
+   {
+    "id": "c",
+    "text": "Lisossomos"
+   },
+   {
+    "id": "d",
+    "text": "Peroxissomos"
+   },
+   {
+    "id": "e",
+    "text": "Retículo endoplasmático"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Os peroxissomos contêm oxidases capazes de combinar o oxigênio com íons hidrogênio derivados de diferentes substâncias químicas intracelulares para formar peróxido de hidrogênio (H2O2), uma substância altamente oxidante utilizada em associação com a catalase, outra enzima oxidase presente em grandes quantidades nos peroxissomos. Essas enzimas oxidam e neutralizam muitas substâncias e toxinas que, de outro modo, poderiam ser tóxicas para a célula.",
+  "reference": "Parte 1 (Introdução à fisiologia: célula e fisiologia geral), questão 3, p. 10 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Organelas e estrutura celular",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p01-004",
+  "statement": "Os lipídios mais abundantes da membrana celular são:",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Esfingolipídios"
+   },
+   {
+    "id": "b",
+    "text": "Fosfolipídios"
+   },
+   {
+    "id": "c",
+    "text": "Colesterol"
+   },
+   {
+    "id": "d",
+    "text": "Triglicerídios"
+   },
+   {
+    "id": "e",
+    "text": "Esteróis"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A bicamada lipídica básica da membrana celular é composta de proteínas e de três tipos principais de lipídios: fosfolipídios, esfingolipídios e colesterol. A composição aproximada é de 55% de proteínas, 25% de fosfolipídios, 13% de colesterol, 4% de outros lipídios e 3% de carboidratos.",
+  "reference": "Parte 1 (Introdução à fisiologia: célula e fisiologia geral), questão 4, p. 10 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Organelas e estrutura celular",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p01-005",
+  "statement": "O primeiro estágio da mitose é denominado:",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Anáfase"
+   },
+   {
+    "id": "b",
+    "text": "Prófase"
+   },
+   {
+    "id": "c",
+    "text": "Prometáfase"
+   },
+   {
+    "id": "d",
+    "text": "Metáfase"
+   },
+   {
+    "id": "e",
+    "text": "Telófase"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "O primeiro estágio da mitose, o processo pelo qual a célula se divide em duas novas células, é denominado prófase.",
+  "reference": "Parte 1 (Introdução à fisiologia: célula e fisiologia geral), questão 5, p. 10 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Síntese proteica e genética",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p01-006",
+  "statement": "A região de sequências repetitivas de nucleotídios localizada em cada extremidade de uma cromátide é denominada:",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Fragmento de Okazaki"
+   },
+   {
+    "id": "b",
+    "text": "Bifurcação de replicação"
+   },
+   {
+    "id": "c",
+    "text": "Telômero"
+   },
+   {
+    "id": "d",
+    "text": "Centríolo"
+   },
+   {
+    "id": "e",
+    "text": "Fita lenta"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Os telômeros são sequências repetitivas de nucleotídios localizadas em cada extremidade de uma cromátide, que funcionam como capas protetoras para impedir a deterioração do cromossomo durante a divisão celular. Na ausência de telômeros, os genomas progressivamente perderiam a informação e seriam truncados após cada divisão celular.",
+  "reference": "Parte 1 (Introdução à fisiologia: célula e fisiologia geral), questão 6, p. 11 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Síntese proteica e genética",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p01-007",
+  "statement": "Qual das afirmativas a seguir quanto à replicação do DNA está incorreta?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Ambas as fitas do DNA em cada cromossomo são replicadas"
+   },
+   {
+    "id": "b",
+    "text": "Ambas as fitas da hélice do DNA são replicadas em pequenas porções e, em seguida, montadas, de modo semelhante à transcrição do RNA"
+   },
+   {
+    "id": "c",
+    "text": "Antes que o DNA possa ser replicado, a molécula de fita dupla precisa ser descompactada em duas fitas simples"
+   },
+   {
+    "id": "d",
+    "text": "O desenrolamento das hélices de DNA é obtido pelas enzimas DNA helicases"
+   },
+   {
+    "id": "e",
+    "text": "Após a separação das fitas de DNA, um pequeno segmento do DNA, denominado primer de RNA, liga-se à extremidade 3′ da fita principal"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Ambas as fitas inteiras da hélice do DNA em cada cromossomo são replicadas de ponta a ponta, em vez de pequenas porções delas, como ocorre na transcrição do RNA.",
+  "reference": "Parte 1 (Introdução à fisiologia: célula e fisiologia geral), questão 7, p. 11 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Síntese proteica e genética",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p01-008",
+  "statement": "Qual das afirmativas a seguir quanto à diferenciação celular está correta?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A diferenciação resulta da perda seletiva de diferentes genes das células"
+   },
+   {
+    "id": "b",
+    "text": "A diferenciação resulta da repressão seletiva de diferentes promotores de genes"
+   },
+   {
+    "id": "c",
+    "text": "A diferenciação resulta da ativação seletiva da telomerase em diferentes células"
+   },
+   {
+    "id": "d",
+    "text": "A diferenciação resulta principalmente de mutações de genes"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A diferenciação celular refere-se a mudanças nas propriedades físicas e funcionais das células à medida que se proliferam no embrião para formar as diferentes estruturas e órgãos do corpo e não resulta da perda de genes, mas sim da repressão seletiva de diferentes promotores de genes.",
+  "reference": "Parte 1 (Introdução à fisiologia: célula e fisiologia geral), questão 8, p. 11 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Síntese proteica e genética",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p01-009",
+  "statement": "Qual das afirmativas a seguir quanto aos microRNAs (RNAmi) está correta?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Os RNAmi são formados no citoplasma e reprimem a tradução ou promovem a degradação do RNA mensageiro (RNAm) antes que ele possa ser traduzido"
+   },
+   {
+    "id": "b",
+    "text": "Os RNAmi são formados no núcleo e, em seguida, processados no citoplasma pela enzima dicer"
+   },
+   {
+    "id": "c",
+    "text": "Os RNAmi são fragmentos curtos (21 a 23 nucleotídios) de RNA de fita dupla que regulam a expressão gênica"
+   },
+   {
+    "id": "d",
+    "text": "Os RNAmi reprimem a transcrição gênica"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Os RNAmi são formados no citoplasma a partir de pré-RNAmi e processados pela enzima dicer que, em última análise, procede à montagem do complexo de silenciamento induzido por RNA, que, por sua vez, gera os RNAmi. Os RNAmi regulam a expressão gênica por meio de sua ligação à região complementar do RNA e pela repressão da tradução ou promoção da degradação do RNA mensageiro antes que ele possa ser traduzido pelo ribossomo.",
+  "reference": "Parte 1 (Introdução à fisiologia: célula e fisiologia geral), questão 9, p. 11 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Síntese proteica e genética",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p01-010",
+  "statement": "Em comparação com o líquido intracelular, o líquido extracelular apresenta  concentração de íons sódio,  concentração de íons potássio,  concentração de íons cloreto e  concentração de íons fosfato.",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Menor, menor, menor, menor"
+   },
+   {
+    "id": "b",
+    "text": "Menor, maior, menor, menor"
+   },
+   {
+    "id": "c",
+    "text": "Menor, maior, maior, menor"
+   },
+   {
+    "id": "d",
+    "text": "Maior, menor, maior, menor"
+   },
+   {
+    "id": "e",
+    "text": "Maior, maior, menor, maior"
+   },
+   {
+    "id": "f",
+    "text": "Maior, maior, maior, maior"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O líquido extracelular apresenta concentrações relativamente altas de íons sódio e cloreto, porém concentrações menores de potássio e de fosfato em comparação com o líquido intracelular.",
+  "reference": "Parte 1 (Introdução à fisiologia: célula e fisiologia geral), questão 10, p. 11 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Introdução à fisiologia: célula e fisiologia geral",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p01-011",
+  "statement": "Qual dos eventos a seguir não ocorre durante o processo da mitose?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Condensação dos cromossomos"
+   },
+   {
+    "id": "b",
+    "text": "Replicação do genoma"
+   },
+   {
+    "id": "c",
+    "text": "Fragmentação do envelope nuclear"
+   },
+   {
+    "id": "d",
+    "text": "Alinhamento das cromátides ao longo da placa equatorial"
+   },
+   {
+    "id": "e",
+    "text": "Separação das cromátides em dois grupos de 46 cromossomos-filhos"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A replicação do DNA ocorre durante a fase S do ciclo celular e precede a mitose. A condensação dos cromossomos ocorre durante a prófase da mitose. A fragmentação do envelope nuclear ocorre durante a prometáfase da mitose. As cromátides alinham-se na placa equatorial durante a metáfase e separam-se em dois grupos completos de cromossomos-filhos durante a anáfase.",
+  "reference": "Parte 1 (Introdução à fisiologia: célula e fisiologia geral), questão 11, p. 11 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Síntese proteica e genética",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p01-012",
+  "statement": "O termo glicocálice (glicocálix) refere-se:",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Às cadeias de carboidratos de carga negativa que se projetam no citosol a partir de glicolipídios e glicoproteínas integrais"
+   },
+   {
+    "id": "b",
+    "text": "À camada de carboidratos de carga negativa na superfície externa da célula"
+   },
+   {
+    "id": "c",
+    "text": "À camada de ânions alinhados na superfície citosólica da membrana plasmática"
+   },
+   {
+    "id": "d",
+    "text": "Às grandes reservas de glicogênio encontradas nos músculos de contração rápida"
+   },
+   {
+    "id": "e",
+    "text": "Ao mecanismo de adesão intercelular"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "O glicocálice (glicocálix) da célula é a camada frouxa de carboidratos de carga negativa encontrada na superfície externa da membrana celular. Em geral, os carboidratos de membrana ocorrem em combinação com proteínas ou lipídios, na forma de glicoproteínas ou glicolipídios, e a porção glico dessas moléculas quase sempre se projeta para fora da célula.",
+  "reference": "Parte 1 (Introdução à fisiologia: célula e fisiologia geral), questão 12, p. 11 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Organelas e estrutura celular",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p01-013",
+  "statement": "Qual das afirmativas a seguir está incorreta?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "O termo homeostase descreve a manutenção de condições quase constantes no corpo"
+   },
+   {
+    "id": "b",
+    "text": "Na maioria das doenças, os mecanismos homeostáticos não estão mais funcionando no corpo"
+   },
+   {
+    "id": "c",
+    "text": "Os mecanismos compensatórios do corpo frequentemente levam a desvios da variação normal em algumas das funções corporais"
+   },
+   {
+    "id": "d",
+    "text": "Em geral, a doença é considerada um estado de ruptura da homeostase"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "O termo homeostase descreve a manutenção de condições quase constantes no ambiente interno do corpo, e as doenças são geralmente consideradas estados de ruptura da homeostase. Entretanto, mesmo nas doenças, os mecanismos compensatórios homeostáticos continuam atuando, na tentativa de manter as funções corporais em níveis que permitam a continuação da vida. Essas compensações podem resultar em desvios dos níveis normais de algumas funções corporais, como uma troca necessária para a manutenção das funções vitais do corpo.",
+  "reference": "Parte 1 (Introdução à fisiologia: célula e fisiologia geral), questão 13, p. 12 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Controle por feedback e homeostase",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p01-014",
+  "statement": "Identifique o local subcelular mais provável para a ocorrência de proteína deficiente ou mutante. A clivagem anormal de resíduos de manose durante o processo pós-traducional das glicoproteínas resulta em desenvolvimento de uma doença autoimune do tipo lúpus em camundongos. A clivagem anormal é devida a mutação na enzima α-manosidase II.",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Nucléolo"
+   },
+   {
+    "id": "b",
+    "text": "Núcleo"
+   },
+   {
+    "id": "c",
+    "text": "Retículo endoplasmático liso (agranular)"
+   },
+   {
+    "id": "d",
+    "text": "Retículo endoplasmático rugoso (granular)"
+   },
+   {
+    "id": "e",
+    "text": "Complexo de Golgi"
+   },
+   {
+    "id": "f",
+    "text": "Endossomos"
+   },
+   {
+    "id": "g",
+    "text": "Peroxissomos"
+   },
+   {
+    "id": "h",
+    "text": "Lisossomos"
+   },
+   {
+    "id": "i",
+    "text": "Citosol"
+   },
+   {
+    "id": "j",
+    "text": "Citoesqueleto"
+   },
+   {
+    "id": "k",
+    "text": "Glicocálice"
+   },
+   {
+    "id": "l",
+    "text": "Microtúbulos"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "As proteínas de membrana são glicosiladas durante a sua síntese no lúmen do retículo endoplasmático rugoso. Entretanto, a maior parte da modificação pós-traducional das cadeias de oligossacarídeos ocorre durante o transporte da proteína através das camadas da matriz do complexo de Golgi, onde enzimas como a α-manosidase II estão localizadas.",
+  "reference": "Parte 1 (Introdução à fisiologia: célula e fisiologia geral), questão 14, p. 12 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Síntese proteica e genética",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p01-015",
+  "statement": "Identifique o local subcelular mais provável para a ocorrência de proteína deficiente ou mutante. A observação de que a clivagem anormal de resíduos de manose das glicoproteínas provoca uma doença autoimune em camundongos sustenta o papel dessa estrutura na resposta imune normal.",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Nucléolo"
+   },
+   {
+    "id": "b",
+    "text": "Núcleo"
+   },
+   {
+    "id": "c",
+    "text": "Retículo endoplasmático liso (agranular)"
+   },
+   {
+    "id": "d",
+    "text": "Retículo endoplasmático rugoso (granular)"
+   },
+   {
+    "id": "e",
+    "text": "Complexo de Golgi"
+   },
+   {
+    "id": "f",
+    "text": "Endossomos"
+   },
+   {
+    "id": "g",
+    "text": "Peroxissomos"
+   },
+   {
+    "id": "h",
+    "text": "Lisossomos"
+   },
+   {
+    "id": "i",
+    "text": "Citosol"
+   },
+   {
+    "id": "j",
+    "text": "Citoesqueleto"
+   },
+   {
+    "id": "k",
+    "text": "Glicocálice"
+   },
+   {
+    "id": "l",
+    "text": "Microtúbulos"
+   }
+  ],
+  "correctChoiceId": "k",
+  "explanation": "As cadeias de oligossacarídeos, que são adicionadas às glicoproteínas no lado luminal do retículo endoplasmático rugoso e que, subsequentemente, são modificadas durante o seu transporte através do complexo de Golgi, estão ligadas à superfície extracelular da célula. Essa camada de carboidratos de carga negativa é coletivamente denominada glicocálice (glicocálix). Ela participa das interações intercelulares, das interações da célula com o ligante e da resposta imune.",
+  "reference": "Parte 1 (Introdução à fisiologia: célula e fisiologia geral), questão 15, p. 12 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Organelas e estrutura celular",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p01-016",
+  "statement": "Identifique o local subcelular mais provável para a ocorrência de proteína deficiente ou mutante. Exames realizados em um menino de 5 anos de idade mostraram acúmulo de ésteres de colesterol e triglicerídeos no fígado, no baço e no intestino e calcificação de ambas as glândulas adrenais. Exames adicionais indicaram a causa é uma deficiência da atividade da lipase ácida A.",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Nucléolo"
+   },
+   {
+    "id": "b",
+    "text": "Núcleo"
+   },
+   {
+    "id": "c",
+    "text": "Retículo endoplasmático liso (agranular)"
+   },
+   {
+    "id": "d",
+    "text": "Retículo endoplasmático rugoso (granular)"
+   },
+   {
+    "id": "e",
+    "text": "Complexo de Golgi"
+   },
+   {
+    "id": "f",
+    "text": "Endossomos"
+   },
+   {
+    "id": "g",
+    "text": "Peroxissomos"
+   },
+   {
+    "id": "h",
+    "text": "Lisossomos"
+   },
+   {
+    "id": "i",
+    "text": "Citosol"
+   },
+   {
+    "id": "j",
+    "text": "Citoesqueleto"
+   },
+   {
+    "id": "k",
+    "text": "Glicocálice"
+   },
+   {
+    "id": "l",
+    "text": "Microtúbulos"
+   }
+  ],
+  "correctChoiceId": "h",
+  "explanation": "As lipases ácidas, juntamente a outras hidrolases ácidas, estão localizadas nos lisossomos. A fusão das vesículas endocitóticas e autolíticas com os lisossomos inicia o processo intracelular que permite às células digerir os restos celulares e as partículas ingeridas do meio extracelular, incluindo as bactérias. No ambiente ácido normal do lisossomo, as lipases ácidas utilizam hidrogênio para converter lipídios em ácidos graxos e glicerol. Outras lipases ácidas incluem uma variedade de nucleases, proteases e enzimas que hidrolisam polissacarídeos.",
+  "reference": "Parte 1 (Introdução à fisiologia: célula e fisiologia geral), questão 16, p. 12 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Organelas e estrutura celular",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p01-017",
+  "statement": "Correlacione a localização celular desta etapa da síntese e do empacotamento de uma proteína secretada com o termo correto. Condensação e empacotamento de proteína",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Nucléolo"
+   },
+   {
+    "id": "b",
+    "text": "Núcleo"
+   },
+   {
+    "id": "c",
+    "text": "Retículo endoplasmático liso (agranular)"
+   },
+   {
+    "id": "d",
+    "text": "Retículo endoplasmático rugoso (granular)"
+   },
+   {
+    "id": "e",
+    "text": "Complexo de Golgi"
+   },
+   {
+    "id": "f",
+    "text": "Endossomos"
+   },
+   {
+    "id": "g",
+    "text": "Peroxissomos"
+   },
+   {
+    "id": "h",
+    "text": "Lisossomos"
+   },
+   {
+    "id": "i",
+    "text": "Citosol"
+   },
+   {
+    "id": "j",
+    "text": "Citoesqueleto"
+   },
+   {
+    "id": "k",
+    "text": "Glicocálice"
+   },
+   {
+    "id": "l",
+    "text": "Microtúbulos"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "As proteínas secretadas são condensadas, selecionadas e empacotadas em vesículas secretoras nas porções terminais do complexo de Golgi, também conhecidas como rede trans-Golgi. É nesse local que as proteínas destinadas à secreção são separadas daquelas destinadas aos compartimentos intracelulares ou membranas celulares.",
+  "reference": "Parte 1 (Introdução à fisiologia: célula e fisiologia geral), questão 17, p. 13 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Organelas e estrutura celular",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p01-018",
+  "statement": "Correlacione a localização celular desta etapa da síntese e do empacotamento de uma proteína secretada com o termo correto. Início da tradução",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Nucléolo"
+   },
+   {
+    "id": "b",
+    "text": "Núcleo"
+   },
+   {
+    "id": "c",
+    "text": "Retículo endoplasmático liso (agranular)"
+   },
+   {
+    "id": "d",
+    "text": "Retículo endoplasmático rugoso (granular)"
+   },
+   {
+    "id": "e",
+    "text": "Complexo de Golgi"
+   },
+   {
+    "id": "f",
+    "text": "Endossomos"
+   },
+   {
+    "id": "g",
+    "text": "Peroxissomos"
+   },
+   {
+    "id": "h",
+    "text": "Lisossomos"
+   },
+   {
+    "id": "i",
+    "text": "Citosol"
+   },
+   {
+    "id": "j",
+    "text": "Citoesqueleto"
+   },
+   {
+    "id": "k",
+    "text": "Glicocálice"
+   },
+   {
+    "id": "l",
+    "text": "Microtúbulos"
+   }
+  ],
+  "correctChoiceId": "i",
+  "explanation": "O início da tradução, seja de uma proteína citosólica, de uma proteína ligada à membrana ou de uma proteína secretada, ocorre no citosol e envolve um conjunto comum de ribossomos. Somente após o aparecimento da extremidade N-terminal do polipeptídio é que ele é identificado como proteína destinada à secreção. Nesse ponto, o ribossomo liga-se à superfície citosólica do retículo endoplasmático rugoso. A tradução prossegue, e o novo polipeptídio é liberado na matriz do retículo endoplasmático.",
+  "reference": "Parte 1 (Introdução à fisiologia: célula e fisiologia geral), questão 18, p. 13 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Síntese proteica e genética",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p01-019",
+  "statement": "Correlacione a localização celular desta etapa da síntese e do empacotamento de uma proteína secretada com o termo correto. Transcrição gênica",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Nucléolo"
+   },
+   {
+    "id": "b",
+    "text": "Núcleo"
+   },
+   {
+    "id": "c",
+    "text": "Retículo endoplasmático liso (agranular)"
+   },
+   {
+    "id": "d",
+    "text": "Retículo endoplasmático rugoso (granular)"
+   },
+   {
+    "id": "e",
+    "text": "Complexo de Golgi"
+   },
+   {
+    "id": "f",
+    "text": "Endossomos"
+   },
+   {
+    "id": "g",
+    "text": "Peroxissomos"
+   },
+   {
+    "id": "h",
+    "text": "Lisossomos"
+   },
+   {
+    "id": "i",
+    "text": "Citosol"
+   },
+   {
+    "id": "j",
+    "text": "Citoesqueleto"
+   },
+   {
+    "id": "k",
+    "text": "Glicocálice"
+   },
+   {
+    "id": "l",
+    "text": "Microtúbulos"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Todos os eventos da transcrição ocorrem no núcleo, independentemente do destino final do produto proteico. A molécula de RNA mensageiro resultante é transportada através dos poros nucleares na membrana nuclear e traduzida no citosol ou no lúmen do retículo endoplasmático rugoso.",
+  "reference": "Parte 1 (Introdução à fisiologia: célula e fisiologia geral), questão 19, p. 13 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Síntese proteica e genética",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p01-020",
+  "statement": "As organelas gastas são transferidas para os lisossomos por qual das seguintes estruturas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Autofagossomos"
+   },
+   {
+    "id": "b",
+    "text": "Retículo endoplasmático rugoso"
+   },
+   {
+    "id": "c",
+    "text": "Retículo endoplasmático liso"
+   },
+   {
+    "id": "d",
+    "text": "Complexo de Golgi"
+   },
+   {
+    "id": "e",
+    "text": "Mitocôndrias"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A autofagia é um processo de manutenção por meio do qual as organelas obsoletas e os grandes agregados de proteínas são degradados e reciclados. As organelas celulares gastas são transferidas para os lisossomos por estruturas de dupla membrana, denominadas autofagossomos, que são formadas no citosol.",
+  "reference": "Parte 1 (Introdução à fisiologia: célula e fisiologia geral), questão 20, p. 13 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Organelas e estrutura celular",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p01-021",
+  "statement": "Qual das opções a seguir não desempenha um papel direto no processo de transcrição?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Helicase"
+   },
+   {
+    "id": "b",
+    "text": "RNA polimerase"
+   },
+   {
+    "id": "c",
+    "text": "Sequência de terminação da cadeia"
+   },
+   {
+    "id": "d",
+    "text": "Moléculas de RNA ativadas"
+   },
+   {
+    "id": "e",
+    "text": "Sequência promotora"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A helicase é uma das numerosas proteínas envolvidas no processo de replicação do DNA. Ela não exerce nenhum papel na transcrição. A RNA polimerase liga-se à sequência promotora e facilita a adição de moléculas de RNA ativadas para a molécula de RNA em crescimento até a polimerase alcançar a sequência de terminação da cadeia na molécula de molde de DNA.",
+  "reference": "Parte 1 (Introdução à fisiologia: célula e fisiologia geral), questão 21, p. 13 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Síntese proteica e genética",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p01-022",
+  "statement": "Qual das afirmativas a seguir é verdadeira tanto para a pinocitose quanto para a fagocitose?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Envolve o recrutamento de filamentos de actina"
+   },
+   {
+    "id": "b",
+    "text": "Ocorre de maneira espontânea e não seletiva"
+   },
+   {
+    "id": "c",
+    "text": "As vesículas endocitóticas fundem-se com os ribossomos, que liberam hidrolases nas vesículas"
+   },
+   {
+    "id": "d",
+    "text": "Só é observada em macrófagos e neutrófilos"
+   },
+   {
+    "id": "e",
+    "text": "Não exige a presença de ATP"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Tanto a pinocitose quanto a fagocitose envolvem o movimento da membrana plasmática. A pinocitose envolve a invaginação da membrana celular, ao passo que a fagocitose envolve a evaginação. Ambos os eventos exigem o recrutamento da actina e de outros elementos do citoesqueleto. A fagocitose não é espontânea, mas sim seletiva, sendo desencadeada por interações específicas do receptor com o ligante.",
+  "reference": "Parte 1 (Introdução à fisiologia: célula e fisiologia geral), questão 22, p. 13 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Transporte vesicular",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p01-023",
+  "statement": "Qual das afirmativas a seguir está incorreta?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Os proto-oncogenes são genes normais que codificam proteínas que controlam o crescimento celular"
+   },
+   {
+    "id": "b",
+    "text": "Os proto-oncogenes são genes normais que codificam proteínas que controlam a divisão celular"
+   },
+   {
+    "id": "c",
+    "text": "A inativação de antioncogenes protege contra o desenvolvimento de câncer"
+   },
+   {
+    "id": "d",
+    "text": "Com frequência, são necessários vários oncogenes diferentes ativados simultaneamente para causar câncer"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A inativação de antioncogenes, também denominados genes supressores de tumor, pode induzir a ativação de oncogenes, que levam ao câncer. Todas as outras afirmativas estão corretas.",
+  "reference": "Parte 1 (Introdução à fisiologia: célula e fisiologia geral), questão 23, p. 13 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Síntese proteica e genética",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p01-024",
+  "statement": "Qual das afirmativas a seguir sobre os sistemas de controle por feedback (retroalimentação) está incorreta?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A maioria dos sistemas de controle do corpo atua por feedback negativo"
+   },
+   {
+    "id": "b",
+    "text": "O feedback positivo geralmente promove estabilidade em um sistema"
+   },
+   {
+    "id": "c",
+    "text": "A geração de potenciais de ação no nervo envolve o feedback positivo"
+   },
+   {
+    "id": "d",
+    "text": "O controle antecipatório é importante para a regulação da atividade muscular"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "O feedback positivo em um sistema geralmente promove instabilidade, em vez de estabilidade, e, em alguns casos, até mesmo morte. Por esse motivo, o feedback positivo é, com frequência, designado como círculo vicioso. Todavia, em alguns casos, o feedback positivo pode ser útil. Um exemplo disso é o potencial de ação nervoso, em que a estimulação da membrana neural provoca um pequeno vazamento de sódio, que induz à abertura de mais canais de sódio, maior alteração do potencial e maior abertura de canais até que uma explosão de entrada de sódio no interior da fibra nervosa crie o potencial de ação. Outro exemplo é o controle antecipatório, utilizado para informar ao encéfalo se o movimento muscular está sendo executado corretamente. Assim, o encéfalo corrige os sinais que envia aos músculos na próxima vez em que o movimento for necessário. Com frequência, esse mecanismo é denominado controle adaptativo.",
+  "reference": "Parte 1 (Introdução à fisiologia: célula e fisiologia geral), questão 24, p. 13 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Controle por feedback e homeostase",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p01-025",
+  "statement": "Qual das seguintes organelas celulares é responsável pela produção de trifosfato de adenosina (ATP), a moeda de energia da célula?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Retículo endoplasmático"
+   },
+   {
+    "id": "b",
+    "text": "Mitocôndrias"
+   },
+   {
+    "id": "c",
+    "text": "Lisossomos"
+   },
+   {
+    "id": "d",
+    "text": "Complexo de Golgi"
+   },
+   {
+    "id": "e",
+    "text": "Peroxissomos"
+   },
+   {
+    "id": "f",
+    "text": "Ribossomos"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "As mitocôndrias são frequentemente denominadas usinas de energia da célula e contêm enzimas oxidativas, que possibilitam a oxidação dos nutrientes, com consequente formação de dióxido de carbono e água e, ao mesmo tempo, liberação de energia. A energia liberada é utilizada para sintetizar ATP de alta energia.",
+  "reference": "Parte 1 (Introdução à fisiologia: célula e fisiologia geral), questão 25, p. 14 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Organelas e estrutura celular",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p01-026",
+  "statement": "Qual das afirmativas a seguir sobre o RNAm está correta?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "O RNAm carrega o código genético para o citoplasma"
+   },
+   {
+    "id": "b",
+    "text": "O RNAm carrega aminoácidos ativados para os ribossomos"
+   },
+   {
+    "id": "c",
+    "text": "O RNAm é composto por moléculas de RNA de fita simples de 21 a 23 nucleotídios, que podem regular a transcrição gênica"
+   },
+   {
+    "id": "d",
+    "text": "O RNAm forma os ribossomos"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "As moléculas de RNAm são fitas simples e longas de RNA que estão suspensas no citoplasma e são compostas de várias centenas a vários milhares de nucleotídios de RNA em fitas não pareadas. O RNAm carrega o código genético para o citoplasma, a fim de controlar o tipo de proteína sintetizada. O RNA transportador transporta aminoácidos ativados para os ribossomos. O RNA ribossômico, juntamente a cerca de 75 proteínas diferentes, forma os ribossomos. Os RNAmi são moléculas de RNA de fita simples com 21 a 23 nucleotídios, que regulam a transcrição e a tradução gênica.",
+  "reference": "Parte 1 (Introdução à fisiologia: célula e fisiologia geral), questão 26, p. 14 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Síntese proteica e genética",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p01-027",
+  "statement": "A redundância ou degeneração do código genético ocorre durante qual etapa da síntese de proteínas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Replicação de DNA"
+   },
+   {
+    "id": "b",
+    "text": "Transcrição"
+   },
+   {
+    "id": "c",
+    "text": "Modificação pós-transcricional"
+   },
+   {
+    "id": "d",
+    "text": "Tradução"
+   },
+   {
+    "id": "e",
+    "text": "Glicosilação das proteínas"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Durante a replicação e a transcrição, a nova molécula de ácido nucleico é um complemento exato da molécula-mãe de DNA, em decorrência do pareamento previsível e específico de uma base com uma base. Entretanto, durante o processo de tradução, cada aminoácido no novo polipeptídio é codificado por um códon – uma série de três nucleotídios consecutivos. Enquanto cada códon codifica um aminoácido específico, a maioria dos aminoácidos pode ser codificada por múltiplos códons. A redundância resulta do fato de que 60 códons codificam apenas 20 aminoácidos.",
+  "reference": "Parte 1 (Introdução à fisiologia: célula e fisiologia geral), questão 27, p. 14 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Síntese proteica e genética",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ }
+]

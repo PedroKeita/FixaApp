@@ -1,0 +1,2082 @@
+[
+ {
+  "id": "guyton-p06-001",
+  "statement": "Uma mulher de 40 anos de idade chega à clínica com queixa de fadiga. Recentemente, ela foi tratada para infecção. Os valores laboratoriais obtidos são os seguintes: contagem de hemácias de 1,8 × 106/mm3; hemoglobina (Hb) de 5,2 g/dℓ ; hematócrito (Htc) de 15%; contagem de leucócitos de 7,6 × 103/mm3; contagem de plaquetas de 320.000/mm3; volume globular médio (VGM) de 92 f ℓ ; e contagem de reticulócitos de 24%. Qual é a explicação mais provável para essa apresentação?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Anemia aplásica"
+   },
+   {
+    "id": "b",
+    "text": "Anemia hemolítica"
+   },
+   {
+    "id": "c",
+    "text": "Esferocitose hereditária"
+   },
+   {
+    "id": "d",
+    "text": "Deficiência de vitamina B12"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Essa paciente apresenta aumento da produção de hemácias, conforme indicado pela contagem de reticulócitos acentuadamente aumentada no contexto de anemia significativa (baixa contagem de hemácias e valores baixos de hemoglobina e hematócrito). As hemácias produzidas apresentam tamanho normal (VGM = 90); portanto, a paciente não tem esferocitose (hemácias pequenas) nem deficiência de vitamina B12 (hemácias grandes). A contagem de leucócitos normal e o aumento da contagem de reticulócitos sugerem que a medula óssea está funcionando. O aumento da contagem de reticulócitos indica a produção de um grande número de hemácias. Esses valores laboratoriais sustentam a presença de anemia, devido a algum tipo de perda de sangue – neste caso, anemia devido à hemólise.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 1, p. 174 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eritrócitos e anemia",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-002",
+  "statement": "Qual enzima presente nas hemácias facilita o transporte de dióxido de carbono (CO2)?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Mieloperoxidase"
+   },
+   {
+    "id": "b",
+    "text": "Anidrase carbônica"
+   },
+   {
+    "id": "c",
+    "text": "Superóxido dismutase"
+   },
+   {
+    "id": "d",
+    "text": "Globina redutase"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A anidrase carbônica catalisa a reação do CO2 com água para permitir o transporte de grandes quantidades de CO2 no sangue na forma do íon bicarbonato solúvel.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 2, p. 175 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eritrócitos e anemia",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-003",
+  "statement": "Um paciente apresenta hemoglobina de 7,9 g/dℓ, hematócrito de 23% e volume globular médio de 89 fℓ. O nível de eritropoetina está muito baixo. Qual é o diagnóstico mais provável?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Anemia falciforme"
+   },
+   {
+    "id": "b",
+    "text": "Anemia perniciosa"
+   },
+   {
+    "id": "c",
+    "text": "Doença renal terminal"
+   },
+   {
+    "id": "d",
+    "text": "Perda crônica de sangue"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Na doença renal terminal, os rins deixam de produzir eritropoetina, resultando em anemia grave. Os tipos de anemia nas outras três respostas possíveis levam à perda ou à destruição das hemácias e ao aumento da eritropoetina, devido à hipoxemia tecidual.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 3, p. 175 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eritrócitos e anemia",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-004",
+  "statement": "Um paciente apresenta hematócrito de 63% e redução do nível de eritropoetina. Com base nessa informação, qual é o diagnóstico mais provável?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Exposição prolongada e continuada a grandes altitudes"
+   },
+   {
+    "id": "b",
+    "text": "Policitemia vera"
+   },
+   {
+    "id": "c",
+    "text": "Doença pulmonar obstrutiva crônica com hipoxemia"
+   },
+   {
+    "id": "d",
+    "text": "Hemocromatose"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Na policitemia vera autônoma, a produção clonal de hemácias resulta no aumento da hemoglobina, do hematócrito e da contagem de hemácias e na diminuição da eritropoetina, visto que o estímulo hipoxêmico para a sua produção está reduzido. Tanto a exposição a grandes altitudes quanto a doença pulmonar obstrutiva crônica estão associadas à hipoxemia tecidual, que estimula a produção aumentada de eritropoetina. A hemocromatose é um distúrbio de sobrecarga sistêmica de ferro, com produção normal de hemácias.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 4, p. 175 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eritrócitos e anemia",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-005",
+  "statement": "Um homem de 74 anos de idade apresenta hemoglobina de 6,0 g/dℓ, hematócrito de 19%, volume globular médio de 117 e grandes hemácias de formato estranho no esfregaço de sangue periférico. Os níveis séricos de ácido fólico são normais. Qual é a causa provável desse distúrbio?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Fator intrínseco insuficiente"
+   },
+   {
+    "id": "b",
+    "text": "Deficiência de vitamina K"
+   },
+   {
+    "id": "c",
+    "text": "Cirrose hepática"
+   },
+   {
+    "id": "d",
+    "text": "Alfatalassemia"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A apresentação clínica é de anemia megaloblástica, que pode ser causada por deficiência de vitamina B12 ou de ácido fólico. Como os níveis de ácido fólico desse paciente estão normais, a causa deve consistir em deficiência de vitamina B12 causada por atrofia da mucosa gástrica, que resulta em produção insuficiente de fator intrínseco, necessário para a absorção gastrointestinal normal de vitamina B12.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 5, p. 175 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eritrócitos e anemia",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-006",
+  "statement": "Quando as hemácias são degradadas, a porção porfirina da hemoglobina é convertida pelos macrófagos em qual dos produtos a seguir?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Xantina"
+   },
+   {
+    "id": "b",
+    "text": "Aminoácidos de cadeia ramificada"
+   },
+   {
+    "id": "c",
+    "text": "Homocisteína"
+   },
+   {
+    "id": "d",
+    "text": "Bilirrubina"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Os macrófagos convertem a porfirina da hemoglobina em bilirrubina.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 6, p. 175 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eritrócitos e anemia",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-007",
+  "statement": "Quantos átomos de oxigênio podem ser transportados por cada molécula de hemoglobina?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "2"
+   },
+   {
+    "id": "b",
+    "text": "4"
+   },
+   {
+    "id": "c",
+    "text": "8"
+   },
+   {
+    "id": "d",
+    "text": "16"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Cada molécula de hemoglobina tem quatro cadeias de globina (na hemoglobina A, que é a forma predominante em adultos, a molécula de hemoglobina é composta por duas cadeias alfa e duas cadeias beta). Cada cadeia de globina está associada a um grupo heme, que contém um átomo de ferro. Cada um dos quatro átomos de ferro pode ligar-se frouxamente a uma molécula (dois átomos) de oxigênio. Por conseguinte, cada molécula de hemoglobina pode transportar oito átomos de oxigênio.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 7, p. 175 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eritrócitos e anemia",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-008",
+  "statement": "Durante o segundo trimestre de gestação, qual é o local predominante de produção de hemácias no embrião?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Saco vitelino"
+   },
+   {
+    "id": "b",
+    "text": "Medula óssea"
+   },
+   {
+    "id": "c",
+    "text": "Linfonodos"
+   },
+   {
+    "id": "d",
+    "text": "Fígado"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A produção de hemácias se inicia no saco vitelino durante o primeiro trimestre. A produção no saco vitelino diminui no início do segundo trimestre, e o fígado torna-se a fonte predominante de produção de hemácias. A produção de hemácias pela medula óssea aumenta durante o terceiro trimestre e continua durante toda a vida.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 8, p. 175 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eritrócitos e anemia",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-009",
+  "statement": "Qual função desempenhada pela vitamina B12 e pelo ácido fólico é fundamental na hematopoese?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Sustentam a produção de porfirina"
+   },
+   {
+    "id": "b",
+    "text": "Atuam como cofatores para a captação de ferro"
+   },
+   {
+    "id": "c",
+    "text": "Sustentam a diferenciação terminal das células eritroides e mieloides"
+   },
+   {
+    "id": "d",
+    "text": "Sustentam a produção de trifosfato de timidina"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A proliferação celular exige a replicação do DNA, que necessita de um suprimento adequado de trifosfato de timidina. Tanto a vitamina B12 quanto o folato são necessários para produzir trifosfato de timidina.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 9, p. 176 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eritrócitos e anemia",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-010",
+  "statement": "Um homem de 62 anos de idade se queixa de cefaleia, dificuldades visuais e dor torácica. O exame físico revela compleição avermelhada e baço grande. O hemograma completo é o seguinte: Htc de 58%; contagem de leucócitos de 13.300/mm3; e plaquetas de 600.000/mm3. A saturação de oxigênio arterial é de 97% no ar ambiente. Qual dos seguintes tratamentos você recomendaria?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Quimioterapia"
+   },
+   {
+    "id": "b",
+    "text": "Flebotomia"
+   },
+   {
+    "id": "c",
+    "text": "Suplementação de ferro"
+   },
+   {
+    "id": "d",
+    "text": "Terapia com inalação de oxigênio"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Esse paciente apresenta policitemia vera: aumento das hemácias, dos leucócitos e das plaquetas. A saturação de oxigênio arterial normal mostra que não existe nenhuma razão para policitemia compensatória. O hematócrito elevado também aumenta a viscosidade do sangue, resultando em aumento da pós-carga do coração, que provavelmente é a razão da dor torácica desse paciente. Desse modo, há a necessidade de flebotomia para diminuir a contagem elevada de células sanguíneas e a viscosidade do sangue.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 10, p. 176 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Hemostasia e coagulação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-011",
+  "statement": "Uma mulher saudável de 38 anos de idade o procura para uma consulta de rotina. Ela passou os últimos 2 meses fazendo caminhada pelo Himalaia e subiu até o acampamento na base do Monte Everest. Qual dos seguintes resultados você espera encontrar no hemograma completo dessa mulher?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Hematócrito: ↑; Contagem de hemácias: ↑; Contagem de leucócitos: ↑; VGM: ↑"
+   },
+   {
+    "id": "b",
+    "text": "Hematócrito: ↑; Contagem de hemácias: ↑; Contagem de leucócitos: ↔; VGM: ↑"
+   },
+   {
+    "id": "c",
+    "text": "Hematócrito: ↑; Contagem de hemácias: ↑; Contagem de leucócitos: ↔; VGM: ↔"
+   },
+   {
+    "id": "d",
+    "text": "Hematócrito: ↑; Contagem de hemácias: ↔; Contagem de leucócitos: ↔; VGM: ↔"
+   },
+   {
+    "id": "e",
+    "text": "Hematócrito: ↔; Contagem de hemácias: ↑; Contagem de leucócitos: ↑; VGM: ↔"
+   },
+   {
+    "id": "f",
+    "text": "Hematócrito: ↑; Contagem de hemácias: ↔; Contagem de leucócitos: ↑; VGM: ↑"
+   },
+   {
+    "id": "g",
+    "text": "Hematócrito: ↔; Contagem de hemácias: ↑; Contagem de leucócitos: ↔; VGM: ↑"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Houve desenvolvimento de policitemia secundária, devido à exposição a baixos níveis de oxigênio. A paciente terá aumento do hematócrito e da contagem de hemácias, porém com contagem normal de leucócitos. As células estão normais, de modo que o VGM será normal.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 11, p. 176 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eritrócitos e anemia",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-012",
+  "statement": "Um homem afro-americano de 24 anos de idade chega ao serviço de emergência 3 horas após o início de dor intensa nas costas e no tórax. Esses problemas surgiram enquanto ele estava fazendo uma caminhada rápida em um terreno montanhoso. Ele teve episódios semelhantes numerosas vezes no passado e está com dor óbvia, os exames laboratoriais forneceram os seguintes valores: Hemoglobina = 11 g/dℓ Contagem de leucócitos = 22.000/mm3 Contagem de reticulócitos = 3,5% Qual é o diagnóstico desse paciente?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Perda aguda de sangue"
+   },
+   {
+    "id": "b",
+    "text": "Anemia falciforme"
+   },
+   {
+    "id": "c",
+    "text": "Anemia de doença crônica"
+   },
+   {
+    "id": "d",
+    "text": "Doença renal terminal"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Esse homem afro-americano apresenta anemia falciforme, conforme demonstrado pela concentração diminuída de hemoglobina, pela elevação moderada da contagem de reticulócitos e pelo histórico de crises dolorosas. A contagem de leucócitos elevada sugere uma resposta aos hormônios de estresse, com recrutamento de leucócitos maduros na circulação. O aumento da demanda de oxigênio devido à caminhada em terreno montanhoso provavelmente provocou isquemia tecidual, com consequente afoiçamento das hemácias.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 12, p. 176 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eritrócitos e anemia",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-013",
+  "statement": "Após uma pessoa ser colocada em uma atmosfera com baixo nível de oxigênio, quanto tempo leva para que apareça um número aumentado de reticulócitos?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "6 h"
+   },
+   {
+    "id": "b",
+    "text": "12 h"
+   },
+   {
+    "id": "c",
+    "text": "3 dias"
+   },
+   {
+    "id": "d",
+    "text": "5 dias"
+   },
+   {
+    "id": "e",
+    "text": "2 semanas"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Os níveis de eritropoetina aumentam em resposta à diminuição do nível de oxigênio arterial, com ocorrência de produção máxima de eritropoetina nas primeiras 24 horas. São necessários 3 dias para o aparecimento de novos reticulócitos na circulação, os quais, 5 dias após o início da hipoxemia, circularão como hemácias maduras. Como são necessários 1 a 2 dias para que um reticulócito se transforme em uma hemácia, a resposta correta é 3 dias, até haver o aumento do número de reticulócitos.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 13, p. 176 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eritrócitos e anemia",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-014",
+  "statement": "Uma paciente chega ao seu consultório com queixa de fadiga extrema e dispneia ao esforço, que se agravou gradualmente nas últimas 2 últimas semanas. O exame físico revela que ela está bem nutrida, parece confortável, porém com ligeira dispneia. Os sinais vitais incluem pulso de 120, frequência respiratória de 20 e pressão arterial de 120/70. Quando ela fica em pé, o pulso aumenta para 150, ao passo que a pressão arterial cai para 80/50. Os valores hematológicos são os seguintes: Hb de 7 g/dℓ; Htc de 20%; contagem de hemácias de 2 × 106/mm3; e contagem de plaquetas de 400.000/mm3. No esfregaço de sangue periférico, as hemácias são microcíticas e hipocrômicas. Qual é o seu diagnóstico?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Anemia aplásica"
+   },
+   {
+    "id": "b",
+    "text": "Insuficiência renal"
+   },
+   {
+    "id": "c",
+    "text": "Perda aguda e crônica de sangue com anemia ferropriva"
+   },
+   {
+    "id": "d",
+    "text": "Anemia falciforme"
+   },
+   {
+    "id": "e",
+    "text": "Anemia megaloblástica"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A contagem de células sanguíneas mostra que essa paciente está anêmica. A medula óssea está funcionando, e ela apresenta uma contagem normal de plaquetas, porém está produzindo um número diminuído de hemácias anormais. As hemácias microcíticas (pequenas) e hipocrômicas (hemoglobina intracelular diminuída) são um achado clássico da anemia ferropriva, que sugere que a perda de sangue foi sustentada o suficiente para levar à depleção de ferro. A redução da pressão arterial com a posição em pé (hipotensão postural) sugere a diminuição do volume intravascular, indicando que também pode existir um componente de perda aguda de sangue. Se a paciente tivesse insuficiência renal, ela seria anêmica, com hemácias normais. Os indivíduos com anemia falciforme apresentam hemácias deformadas. A anemia megaloblástica caracteriza-se por hemácias macrocíticas (grandes).",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 14, p. 176 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eritrócitos e anemia",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-015",
+  "statement": "Quais dos seguintes fagócitos podem expulsar produtos da digestão e continuar sobrevivendo e desempenhando a sua função durante muitos meses?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Neutrófilos"
+   },
+   {
+    "id": "b",
+    "text": "Basófilos"
+   },
+   {
+    "id": "c",
+    "text": "Macrófagos"
+   },
+   {
+    "id": "d",
+    "text": "Eosinófilos"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Os macrófagos tornam-se ativados e aumentados nos locais de inflamação e são capazes de ingerir até 100 bactérias por célula. Eles podem expulsar o material digerido e permanecer viáveis e ativos por muitos meses. Os basófilos não são fagocíticos, ao passo que os eosinófilos são fagócitos fracos. Os neutrófilos respondem rapidamente à infecção ou à inflamação e ingerem 3 a 20 bactérias ou outras partículas antes de morrer.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 15, p. 177 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Leucócitos e inflamação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-016",
+  "statement": "Quais das seguintes células ingerem material estranho e microrganismos dentro dos sinusoides do fígado?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Células dendríticas"
+   },
+   {
+    "id": "b",
+    "text": "Megacariócitos"
+   },
+   {
+    "id": "c",
+    "text": "Basófilos"
+   },
+   {
+    "id": "d",
+    "text": "Células de Kupffer"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "As células de Kupffer são macrófagos específicos de tecidos que residem nos sinusoides hepáticos.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 16, p. 177 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Leucócitos e inflamação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-017",
+  "statement": "Um homem de 45 anos de idade chega ao serviço de emergência com história de 2 semanas de diarreia, que se agravou progressivamente ao longo dos últimos dias. O débito urinário é mínimo, e o paciente é internado no hospital por desidratação. A amostra de fezes é positiva para ovos de parasitas. Qual tipo de leucócitos deve estar presente em número elevado?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Eosinófilos"
+   },
+   {
+    "id": "b",
+    "text": "Neutrófilos"
+   },
+   {
+    "id": "c",
+    "text": "Linfócitos T"
+   },
+   {
+    "id": "d",
+    "text": "Linfócitos B"
+   },
+   {
+    "id": "e",
+    "text": "Monócitos"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Os eosinófilos normalmente constituem cerca de 2% da contagem total de leucócitos, porém são produzidos em grande número em indivíduos com infecções parasitárias.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 17, p. 177 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Leucócitos e inflamação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-018",
+  "statement": "Um homem de 24 anos de idade chega ao serviço de emergência com fratura da perna. O exame de sangue revela uma contagem de leucócitos de 22 × 103/mm3. Cinco horas depois, um segundo exame de sangue revela contagem de leucócitos de 7 × 103/mm3. Qual é a causa do aumento da contagem de leucócitos no primeiro exame?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Aumento da produção de leucócitos pela medula óssea"
+   },
+   {
+    "id": "b",
+    "text": "Liberação de leucócitos maduros, pré-formados, para a circulação"
+   },
+   {
+    "id": "c",
+    "text": "Diminuição da destruição de leucócitos"
+   },
+   {
+    "id": "d",
+    "text": "Aumento da produção de selectinas"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A maioria dos leucócitos é armazenada na medula óssea, aguardando o aumento dos níveis de citocinas ou de hormônios do estresse (p. ex., adrenalina, corticosteroides) para estimular a sua liberação na circulação. O traumatismo ósseo pode resultar em liberação de leucócitos na circulação. Esse aumento na contagem de leucócitos não é primariamente devido a qualquer resposta inflamatória, porém é atribuído ao trauma mecânico e às respostas associadas ao estresse.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 18, p. 177 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Leucócitos e inflamação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-019",
+  "statement": "Um homem de 62 anos de idade com contagens hematológica e diferencial normais obtidas há 3 meses apresenta palidez, dor óssea, equimose e contagem de leucócitos de 42.000. Na circulação, 85% das células consistem em granulócitos imaturos. Qual é o diagnóstico?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Leucemia linfocítica aguda"
+   },
+   {
+    "id": "b",
+    "text": "Leucemia mielocítica aguda"
+   },
+   {
+    "id": "c",
+    "text": "Leucemia linfocítica crônica"
+   },
+   {
+    "id": "d",
+    "text": "Leucemia mielocítica crônica"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A contagem de leucócitos de 42.000 está acima da faixa comumente observada como resposta à infecção e sugere a presença de leucemia. A apresentação clínica característica do paciente indica um processo agudo, e os achados de valores normais no hemograma realizado há 3 meses confirmam que esse paciente tem leucemia aguda. Os granulócitos são células mieloides, e a constatação de sua presença na circulação enquanto ainda estão imaturos é totalmente compatível com leucemia. Portanto, o paciente apresenta leucemia mielocítica aguda (também conhecida como mielógena ou mieloide).",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 19, p. 177 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Leucócitos e inflamação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-020",
+  "statement": "Qual tipo de célula pode interagir com a imunoglobulina E (IgE) e liberar grandes quantidades de histamina, bradicinina, serotonina, heparina, enzimas lisossômicas e outros mediadores inflamatórios?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Neutrófilos"
+   },
+   {
+    "id": "b",
+    "text": "Basófilos e mastócitos"
+   },
+   {
+    "id": "c",
+    "text": "Eosinófilos"
+   },
+   {
+    "id": "d",
+    "text": "Monócitos"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A ligação cruzada dos receptores de IgE na superfície dos basófilos e dos mastócitos resulta na sua desgranulação, liberando uma variedade de mediadores inflamatórios.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 20, p. 178 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Leucócitos e inflamação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-021",
+  "statement": "No exame físico de rotina, constata-se que um homem de 60 anos de idade apresenta uma elevação significativa da contagem de leucócitos de 22.000/mm3, e 80% das células consistem em células de aparência madura com grandes núcleos redondos e citoplasma escasso. A análise do prontuário revela que a contagem de leucócitos esteve moderadamente elevada durante, pelo menos, 18 meses. Qual é o diagnóstico provável?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Leucemia linfocítica aguda"
+   },
+   {
+    "id": "b",
+    "text": "Leucemia linfocítica crônica"
+   },
+   {
+    "id": "c",
+    "text": "Leucemia mielocítica aguda"
+   },
+   {
+    "id": "d",
+    "text": "Leucemia mielocítica crônica"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A contagem de leucócitos permaneceu elevada por mais de 1 ano, e as células presentes em números excessivos consistem em células de aparência madura, que claramente são linfócitos. Por conseguinte, trata-se de leucemia linfocítica crônica (LLC). Os pacientes com LLC com frequência permanecem assintomáticos durante longos períodos, estendendo-se geralmente por muitos anos.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 21, p. 178 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Leucócitos e inflamação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-022",
+  "statement": "Onde ocorre a transmigração dos leucócitos em resposta a agentes infecciosos?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Arteríolas"
+   },
+   {
+    "id": "b",
+    "text": "Ductos linfáticos"
+   },
+   {
+    "id": "c",
+    "text": "Capilares e vênulas"
+   },
+   {
+    "id": "d",
+    "text": "Artérias inflamadas"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A transmigração de leucócitos ocorre através de partes da vasculatura que têm paredes muito finas e camadas mínimas de músculo liso vascular. Isso inclui os capilares e as vênulas.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 22, p. 178 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Leucócitos e inflamação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-023",
+  "statement": "Um menino de 8 anos de idade é frequentemente levado à clínica devido a infecções persistentes na pele, que não cicatrizam dentro de um período normal. Ele teve uma recuperação normal de sarampo. A avaliação dos anticorpos após as vacinas demonstrou uma resposta normal dos anticorpos. Em qual das seguintes células a ocorrência de um defeito seria a causa mais provável das infecções frequentes e prolongadas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Linfócitos B"
+   },
+   {
+    "id": "b",
+    "text": "Plasmócitos"
+   },
+   {
+    "id": "c",
+    "text": "Neutrófilos"
+   },
+   {
+    "id": "d",
+    "text": "Macrófagos"
+   },
+   {
+    "id": "e",
+    "text": "Linfócitos T CD4"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A destruição bacteriana nas infecções agudas é mediada, em grande parte, pelos neutrófilos, que produzem agentes bactericidas, incluindo espécies reativas de oxigênio. Para que a resposta imunológica adquirida funcione normalmente, são necessários linfócitos T e B e plasmócitos, juntamente a macrófagos.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 23, p. 178 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Imunidade",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-024",
+  "statement": "Qual tipo de célula migra para os locais de inflamação para remover o tecido necrótico e dirigir a remodelagem tecidual?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Neutrófilo"
+   },
+   {
+    "id": "b",
+    "text": "Macrófago"
+   },
+   {
+    "id": "c",
+    "text": "Célula dendrítica"
+   },
+   {
+    "id": "d",
+    "text": "Eosinófilo"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Os macrófagos seguem o influxo inicial de neutrófilos para o local de inflamação. Enquanto os neutrófilos ingerem um número modesto de bactérias por célula antes de morrer, os macrófagos persistem no local, onde “ingerem” e “digerem” microrganismos infecciosos e material necrótico e produzem citocinas, que direcionam a remodelação tecidual por fibroblastos e outros tipos de células. As células dendríticas são células residentes apresentadoras de antígenos, ao passo que os eosinófilos são células fracamente fagocíticas, cujos produtos (p. ex., proteína básica principal) são capazes de matar parasitas sem a ingestão destes pelos eosinófilos.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 24, p. 178 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Leucócitos e inflamação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-025",
+  "statement": "Uma criança de 3 anos de idade que apresentava infecções frequentes de ouvido tem níveis reduzidos de imunoglobulina e não responde à vacina com toxoide tetânico. Entretanto, ela apresenta reatividade normal ao teste cutâneo (vermelhidão tardia e endurecimento) a um antígeno ambiental comum. Qual linhagem celular não está funcionando normalmente?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Macrófagos"
+   },
+   {
+    "id": "b",
+    "text": "Células T auxiliares"
+   },
+   {
+    "id": "c",
+    "text": "Células T citotóxicas"
+   },
+   {
+    "id": "d",
+    "text": "Células B"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A presença de reatividade normal ao teste cutâneo, que é mediada por células T, indica função normal dos macrófagos e de outras células apresentadoras de antígenos, células T auxiliares e células T citotóxicas. Essa informação e a redução da produção de anticorpos indicam que o defeito está localizado na linhagem de células B.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 25, p. 178 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Imunidade",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-026",
+  "statement": "Os pacientes com vírus da imunodeficiência humana (HIV) apresentam uma função anormal em qual dos seguintes mecanismos?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Apenas na produção de anticorpos"
+   },
+   {
+    "id": "b",
+    "text": "Apenas na citotoxicidade mediada por células"
+   },
+   {
+    "id": "c",
+    "text": "Desgranulação dos mastócitos adequadamente estimulados"
+   },
+   {
+    "id": "d",
+    "text": "Produção de anticorpos e citotoxicidade mediada por células T"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Os pacientes com HIV apresentam perda específica de células T auxiliares, resultando em perda de auxílio das células T para a produção de anticorpos e para a ativação e proliferação de células T citotóxicas. Partindo-se do pressuposto de que os mastócitos podem ser adequadamente estimulados (i. e., carregam IgE ligada à superfície residual o suficiente e são expostos ao antígeno relevante), seus processos para desgranulação permanecem intactos.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 26, p. 179 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Imunidade",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-027",
+  "statement": "Qual é o termo utilizado para se referir à ligação da imunoglobulina G (IgG) e do complemento a um micróbio invasor para facilitar o seu reconhecimento?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Quimiocinese"
+   },
+   {
+    "id": "b",
+    "text": "Opsonização"
+   },
+   {
+    "id": "c",
+    "text": "Fusão fagolisossômica"
+   },
+   {
+    "id": "d",
+    "text": "Transdução de sinal"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A fagocitose das bactérias é intensificada pela presença, em suas superfícies, de imunoglobulina e produtos da cascata do complemento, que, por sua vez, ligam-se a receptores de superfície nos fagócitos. Essa “marcação” das bactérias e de outras partículas para o aumento da fagocitose é denominada opsonização.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 27, p. 179 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Imunidade",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-028",
+  "statement": "A apresentação por uma célula de um antígeno estranho ligado ao complexo principal de histocompatibilidade de classe I (MHC I) resultará em:",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Produção de anticorpos"
+   },
+   {
+    "id": "b",
+    "text": "Ativação de células T citotóxicas"
+   },
+   {
+    "id": "c",
+    "text": "Aumento da fagocitose"
+   },
+   {
+    "id": "d",
+    "text": "Liberação de histamina pelos mastócitos"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A apresentação de um antígeno estranho ligado ao MHC I em uma célula infectada resulta em ativação das células T citotóxicas para matar a célula infectada. A apresentação de um antígeno pelo MHC II nos macrófagos ativa as células T auxiliares, que promovem a produção de anticorpos e sustentam a proliferação das células T tanto auxiliares quanto citotóxicas.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 28, p. 179 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Imunidade",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-029",
+  "statement": "As regiões variáveis e hipervariáveis das imunoglobulinas que são responsáveis pela ligação de antígeno e especificidade residem em qual(ais) parte(s) da molécula de imunoglobulina?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Cadeias pesadas"
+   },
+   {
+    "id": "b",
+    "text": "Cadeias leves"
+   },
+   {
+    "id": "c",
+    "text": "Região da dobradiça"
+   },
+   {
+    "id": "d",
+    "text": "Tanto nas cadeias pesadas quanto nas cadeias leves"
+   },
+   {
+    "id": "e",
+    "text": "Região FC"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "As regiões variáveis e hipervariáveis estão presentes nas extremidades das cadeias pesadas e leves das imunoglobulinas, o que possibilita a participação de ambas as cadeias na ligação do antígeno.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 29, p. 179 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Imunidade",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-030",
+  "statement": "A exsudação de líquido no tecido em uma reação inflamatória aguda ocorre em virtude de:",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Diminuição da pressão arterial"
+   },
+   {
+    "id": "b",
+    "text": "Diminuição das proteínas no interstício"
+   },
+   {
+    "id": "c",
+    "text": "Obstrução dos vasos linfáticos"
+   },
+   {
+    "id": "d",
+    "text": "Aumento dos fatores da coagulação"
+   },
+   {
+    "id": "e",
+    "text": "Aumento da permeabilidade vascular"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "O extravasamento de líquido no tecido ocorre devido ao aumento da permeabilidade capilar.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 30, p. 179 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Leucócitos e inflamação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-031",
+  "statement": "Quais moléculas imunes podem se ligar ao antígeno intacto?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Receptores de células T"
+   },
+   {
+    "id": "b",
+    "text": "MHC de classe I"
+   },
+   {
+    "id": "c",
+    "text": "MHC de classe II"
+   },
+   {
+    "id": "d",
+    "text": "Imunoglobulinas"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Apenas as imunoglobulinas ligam-se ao antígeno intacto. Os receptores de células T e as moléculas de MHC classes I e II ligam-se a peptídeos processados, mas não ao antígeno intacto.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 31, p. 179 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Imunidade",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-032",
+  "statement": "Quais dos seguintes mecanismos são principalmente responsáveis pela produção da úlcera nos lábios causada pelo herpes-vírus simples?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Ativação da bradicinina por anticorpos dirigidos contra antígenos do herpes"
+   },
+   {
+    "id": "b",
+    "text": "Rápido influxo de neutrófilos e células dendríticas em resposta a fatores quimiotáticos derivados do vírus"
+   },
+   {
+    "id": "c",
+    "text": "Apresentação de antígenos virais pelo MHC classe I e participação das células T citotóxicas"
+   },
+   {
+    "id": "d",
+    "text": "Apresentação de antígenos virais pelo MHC classe II e participação das células T citotóxicas"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "As células labiais infectadas processam os antígenos virais e os apresentam ligados a moléculas do MHC classe I. Os antígenos virais em associação a moléculas do MHC classe I são reconhecidos por células T citotóxicas específicas de antígenos que, em seguida, destroem as células infectadas pelos vírus, produzindo uma úlcera nos lábios.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 32, p. 179 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Imunidade",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-033",
+  "statement": "Qual é a função da IL-2 na resposta imune?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Ligar-se ao antígeno e o apresentar"
+   },
+   {
+    "id": "b",
+    "text": "Estimular a proliferação das células T"
+   },
+   {
+    "id": "c",
+    "text": "Matar as células infectadas por vírus"
+   },
+   {
+    "id": "d",
+    "text": "É necessária para a resposta anafilática"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A IL-2 é secretada pelas células T auxiliares quando as células T são ativadas por antígenos específicos. Ela desempenha uma importante função na proliferação das células T auxiliares, citotóxicas e supressoras.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 33, p. 180 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Imunidade",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-034",
+  "statement": "Qual das alternativas a seguir sobre as células T auxiliares está correta?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "São ativadas pela apresentação de antígeno por uma célula infectada"
+   },
+   {
+    "id": "b",
+    "text": "Necessitam da presença de um sistema de células B competentes"
+   },
+   {
+    "id": "c",
+    "text": "Destroem bactérias por fagocitose"
+   },
+   {
+    "id": "d",
+    "text": "São ativadas pela apresentação de antígeno por macrófagos ou células dendríticas"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "As células T auxiliares são ativadas pela apresentação de antígenos processados por moléculas do MHC classe II na superfície das células apresentadoras de antígenos (principalmente macrófagos e células dendríticas). As células T auxiliares ativam as células B, que formam anticorpos, porém as células B não são necessárias para a ativação das células T auxiliares. As células T auxiliares ajudam a intensificar a fagocitose pelos macrófagos, mas não têm a capacidade de fagocitar bactérias.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 34, p. 180 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Imunidade",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-035",
+  "statement": "Qual das alternativas a seguir se aplica às células T citotóxicas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Necessitam da presença de um sistema de linfócitos B competentes"
+   },
+   {
+    "id": "b",
+    "text": "Necessitam da presença de um sistema de linfócitos T supressores competentes"
+   },
+   {
+    "id": "c",
+    "text": "São ativadas pela apresentação de um antígeno estranho por uma célula infectada"
+   },
+   {
+    "id": "d",
+    "text": "Destroem as bactérias ao iniciar a fagocitose pelos macrófagos"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "As células citotóxicas atuam sobre as células infectadas quando estas têm o antígeno apropriado localizado em sua superfície. As células T citotóxicas são estimuladas por linfocinas produzidas pela ativação das células T auxiliares. As células T citotóxicas destroem a célula infectada pela expressão de proteínas que perfuram grandes orifícios na membrana das células infectadas. Não existe nenhuma interação das células T citotóxicas com as células B normais.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 35, p. 180 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Imunidade",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-036",
+  "statement": "Uma menina de 9 anos de idade apresenta corrimento nasal e prurido nos olhos todos os anos durante a primavera. Um alergologista realiza um teste cutâneo utilizando uma mistura de polens de gramíneas. Em poucos minutos, a menina apresenta vermelhidão focal e edema no local do teste. Essa resposta ocorre provavelmente devido à:",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Formação de complexos antígeno-anticorpo nos vasos sanguíneos da pele"
+   },
+   {
+    "id": "b",
+    "text": "Ativação dos neutrófilos em virtude dos antígenos injetados"
+   },
+   {
+    "id": "c",
+    "text": "Ativação das células auxiliares CD4 e produção resultante de anticorpos específicos"
+   },
+   {
+    "id": "d",
+    "text": "Ativação de linfócitos T citotóxicos para destruir os antígenos"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Como a pessoa demonstrou previamente a ocorrência de reações alérgicas, a resposta cutânea inicial reflete a ligação do antígeno por IgE específica na superfície dos basófilos e dos mastócitos, resultando na liberação de uma variedade de mediadores inflamatórios. Além disso, a ativação do sistema complemento resulta na produção de C3a e C4a, que também ativam os basófilos e os mastócitos. O influxo de neutrófilos, a ativação das células T auxiliares e o acúmulo de linfócitos T específicos de antígenos necessitariam de mais tempo.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 36, p. 180 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Imunidade",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-037",
+  "statement": "A ativação do sistema complemento resulta em qual das seguintes ações?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Ligação do micróbio invasor à imunoglobulina G (IgG)"
+   },
+   {
+    "id": "b",
+    "text": "Inativação dos eosinófilos"
+   },
+   {
+    "id": "c",
+    "text": "Diminuição dos níveis teciduais do complemento"
+   },
+   {
+    "id": "d",
+    "text": "Produção de substâncias quimiotáticas"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A ativação do sistema complemento resulta em uma série de ações, que incluem a opsonização e a fagocitose pelos neutrófilos, a lise das bactérias, a aglutinação dos microrganismos, a ativação de basófilos e mastócitos e a quimiotaxia. O fragmento C5a do sistema complemento provoca a quimiotaxia dos neutrófilos e macrófagos.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 37, p. 180 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Imunidade",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-038",
+  "statement": "Qual das alternativas a seguir sobre a eritroblastose fetal (doença hemolítica do recém-nascido [DHRN]) está correta?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A DHRN ocorre quando uma mãe Rh-positivo tem um filho Rh-negativo"
+   },
+   {
+    "id": "b",
+    "text": "A DHRN é evitada pela administração de transfusão sanguínea à mãe"
+   },
+   {
+    "id": "c",
+    "text": "A transfusão de sangue completa após o primeiro nascimento evitará a DHRN"
+   },
+   {
+    "id": "d",
+    "text": "O pai da criança precisa ser Rh-positivo"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A DHRN ocorre quando uma mãe Rh-negativa dá à luz um segundo ou subsequente filho Rh-positivo. Desse modo, o pai precisa ser Rh-positivo. A mãe torna-se sensibilizada aos antígenos Rh durante os eventos que ocorrem próximo ao nascimento de uma criança Rh-positiva. Em futuras gestações, é possível prevenir a DHRN mediante o tratamento da mãe com anticorpos dirigidos contra o antígeno Rh próximo ao nascimento de cada bebê Rh-positivo. Esse tratamento destrói as hemácias fetais na mãe e impede que ela se torne sensibilizada ao antígeno Rh. A transfusão da criança após o nascimento não impede a ocorrência de DHRN em futuras gestações, visto que a mãe já foi exposta ao antígeno Rh durante o parto.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 38, p. 180 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Grupos sanguíneos e transplante",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-039",
+  "statement": "Um casal solicita a tipagem sanguínea de um recém-nascido do sexo masculino (o pai é AB Rh-positivo; a mãe é A Rh-negativa). Os resultados dos ensaios de hemaglutinação revelam que a criança é do tipo O Rh-positiva. Qual das seguintes conclusões sobre os pais da criança é válida?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "O recém-nascido poderia ser filho biológico desse casal"
+   },
+   {
+    "id": "b",
+    "text": "A mãe poderia ser a mãe biológica, mas o pai não poderia ser o pai biológico"
+   },
+   {
+    "id": "c",
+    "text": "O pai poderia ser o pai biológico, mas a mãe não poderia ser a mãe biológica"
+   },
+   {
+    "id": "d",
+    "text": "Nem o pai nem a mãe poderiam ser os pais biológicos"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A mãe poderia ser heterozigota para os tipos sanguíneos A e O; portanto, poderia ter um filho tipo O. A Rh-positividade poderia ter sido determinada por um alelo do verdadeiro pai. Nesse casal, o homem é do tipo AB, de modo que não poderia ter contribuído com um alelo de tipo sanguíneo O (os indivíduos do tipo O precisam receber um alelo O de cada genitor).",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 39, p. 180 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Grupos sanguíneos e transplante",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-040",
+  "statement": "A mulher cujo tipo sanguíneo é A Rh-positivo e um homem cujo tipo sanguíneo é B Rh-positivo chegam à clínica com uma menina de 3 anos de idade cujo tipo sanguíneo é O Rh-negativo. O que pode ser deduzido sobre a relação desses dois adultos com essa criança?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A mulher poderia ser a mãe biológica da criança, porém o homem não poderia ser o pai biológico"
+   },
+   {
+    "id": "b",
+    "text": "O homem poderia ser o pai biológico da criança, mas a mulher não poderia ser a mãe biológica"
+   },
+   {
+    "id": "c",
+    "text": "Nem o homem nem a mulher poderiam ser os pais biológicos dessa criança"
+   },
+   {
+    "id": "d",
+    "text": "Esse casal poderia ser os pais biológicos dessa criança"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Cada genitor necessita apenas de um único alelo para o antígeno A ou B ou para o antígeno Rh(D) para expressar esses antígenos nas células sanguíneas e em outros tipos de células. Por conseguinte, se cada genitor também apresenta um alelo para o tipo sanguíneo O, bem como um alelo nulo para o antígeno Rh(D), a criança poderá ser homozigota para o alelo O recessivo e o alelo Rh(D)-negativo.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 40, p. 180 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Grupos sanguíneos e transplante",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-041",
+  "statement": "Qual é o tratamento adequado para um lactente nascido com DHRN (eritroblastose fetal) grave?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Imunização passiva com imunoglobulina anti-Rh(D)"
+   },
+   {
+    "id": "b",
+    "text": "Imunização com antígeno Rh(D)"
+   },
+   {
+    "id": "c",
+    "text": "Exsanguinotransfusão com sangue Rh(D)-positivo"
+   },
+   {
+    "id": "d",
+    "text": "Exsanguinotransfusão com sangue Rh(D)-negativo"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O tratamento adequado consiste na remoção repetida de sangue Rh-positivo e na sua substituição por sangue Rh-negativo (uma troca de cerca de 400 mℓ durante 90 minutos). Esse tratamento pode ser repetido várias vezes durante algumas semanas. Os anticorpos maternos desaparecem no decorrer de 1 a 2 meses, de modo que as células endógenas Rh-positivas do recém-nascido deixam de ser um alvo. Na verdade, a exsanguinotransfusão pode ser iniciada in utero quando houver evidências de uma reação imunológica ativa contra as células sanguíneas do feto.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 41, p. 181 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Grupos sanguíneos e transplante",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-042",
+  "statement": "A rejeição crônica de aloenxerto resulta principalmente das ações de quais células efetoras?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Macrófagos ativados"
+   },
+   {
+    "id": "b",
+    "text": "Linfócitos T auxiliares"
+   },
+   {
+    "id": "c",
+    "text": "Linfócitos T citotóxicos"
+   },
+   {
+    "id": "d",
+    "text": "Células dendríticas"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A rejeição de aloenxerto ocorre principalmente por meio das ações das células T citotóxicas. As células T auxiliares promovem essa reação, porém não são as células efetoras. Tanto os macrófagos quanto as células dendríticas podem apresentar o antígeno que promove a resposta imunológica, porém as células efetoras fundamentais são as células T citotóxicas.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 42, p. 181 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Imunidade",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-043",
+  "statement": "Qual das seguintes transfusões resultará em uma reação transfusional imediata?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Sangue total O Rh-negativo para um paciente O Rh-positivo"
+   },
+   {
+    "id": "b",
+    "text": "Sangue total A Rh-negativo para um paciente B Rh-negativo"
+   },
+   {
+    "id": "c",
+    "text": "Sangue total AB Rh-negativo para um paciente AB Rh-positivo"
+   },
+   {
+    "id": "d",
+    "text": "Sangue total B Rh-negativo para um paciente B Rh-negativo"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "O sangue tipo A tem o antígeno A na superfície das hemácias e anticorpos séricos contra o antígeno B. O sangue tipo B apresenta antígenos de superfície B e anticorpos anti-A. Por conseguinte, a transfusão de sangue tipo A em um indivíduo com sangue tipo B causará a reação dos anticorpos anti-A no receptor tipo B contra o sangue do doador. A transfusão de sangue Rh-negativo em um indivíduo Rh-positivo com o mesmo tipo ABO não resulta em nenhuma reação.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 43, p. 181 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Imunidade",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-044",
+  "statement": "Pressupondo uma técnica de transplante ótima, pode-se esperar o sucesso de qual dos seguintes tipos de enxertos, com aceitação do enxerto a longo prazo?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Aloenxertos e xenoenxertos"
+   },
+   {
+    "id": "b",
+    "text": "Autoenxertos e aloenxertos"
+   },
+   {
+    "id": "c",
+    "text": "Isoenxertos e autoenxertos"
+   },
+   {
+    "id": "d",
+    "text": "Aloenxertos e isoenxertos"
+   },
+   {
+    "id": "e",
+    "text": "Enxertos com pelo menos 3/6 de tipagem do antígeno leucocitário humano (HLA)"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Os isoenxertos e os autoenxertos são derivados de doadores geneticamente idênticos ou dos próprios tecidos do receptor, respectivamente. Desse modo, pode-se esperar que sejam prontamente aceitos, visto que não apresentam nenhum antígeno estranho para o receptor. Os aloenxertos e xenoenxertos resultam na apresentação de antígenos estranhos. Qualquer incompatibilidade HLA indica que o tecido ou órgão transplantado é um aloenxerto que apresenta antígenos estranhos conhecidos.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 44, p. 181 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Grupos sanguíneos e transplante",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-045",
+  "statement": "Após sofrer traumatismo, um indivíduo cujo tipo sanguíneo é AB, Rh-negativo, e que nunca recebeu transfusão recebe quatro unidades de sangue tipo A, Rh-positivo, adequadamente tipado. Qual é o provável resultado?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Febre, calafrios, dispneia, choque circulatório e falência renal"
+   },
+   {
+    "id": "b",
+    "text": "Hemólise rápida das células transfundidas"
+   },
+   {
+    "id": "c",
+    "text": "Hemólise intracelular moderada durante o período de algumas semanas"
+   },
+   {
+    "id": "d",
+    "text": "Choque anafilático"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Uma pessoa que nunca foi exposta anteriormente ao antígeno Rh não teria anticorpos anti-Rh; portanto, não apresentaria uma reação transfusional imediata. Na verdade, esses anticorpos desenvolvem-se em algumas semanas, resultando em opsonização gradual e fagocitose das células transfundidas, com hemólise intracelular moderada.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 45, p. 181 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Grupos sanguíneos e transplante",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-046",
+  "statement": "Qual das seguintes transfusões resultará em reação transfusional imediata? Pressuponha que o paciente nunca recebeu transfusão.",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Concentrado de hemácias tipo O Rh-negativo para um paciente AB Rh-positivo"
+   },
+   {
+    "id": "b",
+    "text": "Concentrado de hemácias tipo A Rh-positivo para um paciente A Rh-negativo"
+   },
+   {
+    "id": "c",
+    "text": "Concentrado de hemácias tipo AB Rh-positivo para um paciente AB Rh-positivo"
+   },
+   {
+    "id": "d",
+    "text": "Concentrado de hemácias tipo A Rh-positivo para um paciente O Rh-positivo"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "As células tipo A Rh-positivas expressam antígenos tanto A quanto Rh. Os indivíduos com sangue tipo O desenvolvem anticorpos contra o antígeno tipo A por meio das exposições dietética e ambiental. Por conseguinte, a transfusão de sangue tipo A em um receptor tipo O resulta em uma reação transfusional imediata. A reação a antígenos Rh exige exposição prévia por meio de transfusão de sangue Rh incompatível. As reações ocorrem entre os anticorpos do receptor e os antígenos do doador, de acordo com a tabela a seguir.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 46, p. 181 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Grupos sanguíneos e transplante",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-047",
+  "statement": "Quais antígenos precisam ser tipados de maneira ótima entre doadores e receptores de transplante de órgãos sólidos?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Apenas antígenos HLA classe I"
+   },
+   {
+    "id": "b",
+    "text": "Apenas antígenos HLA classe II"
+   },
+   {
+    "id": "c",
+    "text": "Apenas antígenos HLA classes I e II"
+   },
+   {
+    "id": "d",
+    "text": "Antígenos HLA classes I e II e antígenos ABO"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Os antígenos HLA de doador não tipado de ambas as classes são reconhecidos como estranhos pelas células T do receptor. Além disso, os antígenos de grupo sanguíneo (ABO) são expressos nas células de órgãos sólidos e podem levar à intensa rejeição imediata de órgãos.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 47, p. 181 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Imunidade",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-048",
+  "statement": "Uma mulher com tipo sanguíneo A positivo que sempre foi saudável acabou de ter o segundo filho. O pai é do tipo sanguíneo O negativo. Como a criança é de tipo O negativo (O, Rh negativo), o que você espera encontrar nela?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Eritroblastose fetal, devido à incompatibilidade rhesus"
+   },
+   {
+    "id": "b",
+    "text": "Eritroblastose fetal, devido à incompatibilidade do grupo sanguíneo ABO"
+   },
+   {
+    "id": "c",
+    "text": "Tanto A quanto B"
+   },
+   {
+    "id": "d",
+    "text": "Não se deve esperar que a criança tenha DHRN"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A DHRN ocorre quando a mãe é Rh-negativa e o pai é Rh-positivo, resultando em uma criança Rh-positiva. Como a criança é O Rh-negativa, não se deve esperar o desenvolvimento de DHRN.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 48, p. 182 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Grupos sanguíneos e transplante",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-049",
+  "statement": "Um homem de 55 anos de idade que tem sido submetido à anticoagulação estável e bem-sucedida com varfarina para trombose venosa profunda recorrente é tratado para pneumonia e, 8 dias depois, apresenta sangramento intestinal inferior. O tempo de protrombina está muito prolongado. Qual é a terapia adequada?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Tratamento com ativador do plasminogênio tecidual"
+   },
+   {
+    "id": "b",
+    "text": "Infusão de citrato de cálcio"
+   },
+   {
+    "id": "c",
+    "text": "Tratamento com plasma fresco congelado e vitamina K"
+   },
+   {
+    "id": "d",
+    "text": "Infusão rápida de protamina"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "O tratamento antibiótico da pneumonia pode matar a flora do trato gastrointestinal, que é fundamental para a produção de vitamina K. A produção de vários fatores da coagulação ativos (protrombina e fatores VII, IX e X) foi suprimida nesse paciente pela inibição de VKOR c1 pela varfarina, que normalmente reduz quimicamente a vitamina K, de modo que possa ativar os fatores da coagulação listados. A redução quantitativa adicional da vitamina K em decorrência da morte da flora intestinal importante produziu anticoagulação excessiva e resultou em sangramento nesse paciente. O tratamento consiste em plasma fresco congelado, para fornecer imediatamente fatores da coagulação ativos, bem como na administração de vitamina K, para promover a produção endógena de fatores da coagulação ativos. Ambos são necessários nessa situação de hemorragia aguda.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 49, p. 182 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Hemostasia e coagulação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-050",
+  "statement": "Um menino de 2 anos de idade apresenta sangramento excessivo devido a lesões mínimas e anteriormente teve sangramento das gengivas. O avô materno tem uma doença hemorrágica. O exame físico da criança revela uma leve hipersensibilidade do joelho, com acúmulo de líquido na articulação. Você suspeita que esse paciente tenha deficiência de qual dos seguintes fatores da coagulação?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Ativador da protrombina"
+   },
+   {
+    "id": "b",
+    "text": "Fator II"
+   },
+   {
+    "id": "c",
+    "text": "Fator VIII ou fator IX"
+   },
+   {
+    "id": "d",
+    "text": "Fator X"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A herança de uma doença hemorrágica do avô materno é clássica de um distúrbio ligado ao X – o avô transmite o alelo X afetado à filha que, por sua vez, o transmite ao filho. As hemofilias A e B, que resultam em deficiência dos fatores da coagulação VIII e IX, respectivamente, são doenças ligadas ao X que se manifestam da maneira descrita nesse menino de 2 anos de idade.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 50, p. 182 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Hemostasia e coagulação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-051",
+  "statement": "Um veterano da Guerra do Vietnã com hepatite C crônica grave desenvolveu uma epistaxe intratável. A contagem de plaquetas é de 180.000, e a relação normatizada internacional (RNI) está acentuadamente aumentada em 7,0. Além da compressão no local de sangramento, qual é a terapia adequada?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Cumarínico"
+   },
+   {
+    "id": "b",
+    "text": "Plasma fresco congelado"
+   },
+   {
+    "id": "c",
+    "text": "Transfusão de plaquetas"
+   },
+   {
+    "id": "d",
+    "text": "Infusão de fibrinogênio"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Nesse paciente com hepatite viral crônica grave, o dano ao fígado levou à insuficiência hepática, de modo que ele não é mais capaz de produzir quantidades suficientes de fatores de coagulação. Nessa situação de emergência, esses fatores precisam ser fornecidos por meio de tratamento com plasma fresco congelado. Em geral, a produção de fibrinogênio parece adequada em pacientes com insuficiência hepática.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 51, p. 182 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Hemostasia e coagulação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-052",
+  "statement": "Qual dos seguintes agentes não é efetivo como anticoagulante in vitro?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Heparina"
+   },
+   {
+    "id": "b",
+    "text": "Varfarina"
+   },
+   {
+    "id": "c",
+    "text": "Ácido etilenodiaminotetracético (EDTA)"
+   },
+   {
+    "id": "d",
+    "text": "Citrato de sódio"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A varfarina atua ao interferir na produção de fatores da coagulação ativos. Ela não é efetiva na inibição de fatores da coagulação in vitro.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 52, p. 182 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Hemostasia e coagulação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-053",
+  "statement": "A hemofilia A afeta qual das seguintes vias da coagulação sanguínea?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Apenas a via intrínseca"
+   },
+   {
+    "id": "b",
+    "text": "Apenas a via extrínseca"
+   },
+   {
+    "id": "c",
+    "text": "Apenas as vias intrínseca e extrínseca"
+   },
+   {
+    "id": "d",
+    "text": "Vias intrínseca, extrínseca e comum"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A hemofilia A é causada pela deficiência do fator de coagulação VIII, que atua apenas na via intrínseca da coagulação.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 53, p. 182 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Hemostasia e coagulação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-054",
+  "statement": "Um morador de rua é encontrado em um terreno baldio com sinais de sepse e sangramento persistente das gengivas, locais de flebotomia e cateteres intravenosos (IV). A contagem de leucócitos é de 15.000, com morfologia celular normal e alguns neutrófilos imaturos (bastões), ao passo que a contagem de plaquetas está ligeiramente reduzida em 95.000. Qual é o diagnóstico mais provável?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Redução da concentração de fibrinogênio devido à doença hepática"
+   },
+   {
+    "id": "b",
+    "text": "Inibição da função plaquetária pela ingestão de álcool metílico"
+   },
+   {
+    "id": "c",
+    "text": "Deficiência dietética de vitamina B12 é ácido fólico"
+   },
+   {
+    "id": "d",
+    "text": "Coagulação intravascular disseminada (CIVD)"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Na sepse e, em particular, no choque séptico, as bactérias e toxinas bacterianas, como a endotoxina, juntamente à liberação de grandes quantidades de fator tecidual do tecido traumatizado ou em degeneração, provocam a ativação generalizada do sistema da coagulação. Isso produz inúmeros coágulos pequenos, que causam a oclusão dos pequenos vasos e exacerbam o dano aos tecidos. Paradoxalmente, isso consome os fatores da coagulação, de modo que o resultado clínico consiste em sangramento de múltiplos locais. Mesmo se uma toxina capaz de inibir a função plaquetária tivesse sido ingerida, ela comumente se manifestaria na forma de petéquias cutâneas (pequenas hemorragias puntiformes) e hematomas, em vez de sangramento disseminado.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 54, p. 183 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Hemostasia e coagulação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-055",
+  "statement": "Qual das vias de coagulação começa com a tromboplastina tecidual?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Via extrínseca"
+   },
+   {
+    "id": "b",
+    "text": "Via intrínseca"
+   },
+   {
+    "id": "c",
+    "text": "Via comum"
+   },
+   {
+    "id": "d",
+    "text": "Estabilização da fibrina"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A via extrínseca começa com a liberação de tromboplastina tecidual em resposta à lesão vascular ou ao contato entre o tecido extravascular traumatizado e o sangue. A tromboplastina tecidual é composta por fosfolipídios das membranas dos tecidos danificados.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 55, p. 183 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Hemostasia e coagulação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-056",
+  "statement": "Um eletricista de 56 anos de idade apresenta sensibilidade ao glúten grave, porém não diagnosticada, com diarreia persistente e perda de peso. Ele teve sangramento excessivo pós-extração dentária, e foi constatado um prolongamento acentuado do tempo de protrombina de 37 segundos. Qual é a causa mais provável do sangramento excessivo desse paciente?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Doença hepatocelular"
+   },
+   {
+    "id": "b",
+    "text": "Deficiência de vitamina K"
+   },
+   {
+    "id": "c",
+    "text": "Desnutrição proteica com fibrinogênio inadequado"
+   },
+   {
+    "id": "d",
+    "text": "Perda de fatores da coagulação através da mucosa gastrointestinal"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A diarreia grave pode levar à má absorção de gordura. Como a vitamina K é lipossolúvel, isso pode resultar em deficiência de vitamina K. Essa vitamina é necessária para a produção de fatores de coagulação ativos. Por conseguinte, a deficiência de vitamina K pode causar coagulação sanguínea defeituosa e sangramento excessivo.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 56, p. 183 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Hemostasia e coagulação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-057",
+  "statement": "Qual das alternativas a seguir explicaria melhor um teste de tempo de sangramento prolongado?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Hemofilia A"
+   },
+   {
+    "id": "b",
+    "text": "Hemofilia B"
+   },
+   {
+    "id": "c",
+    "text": "Trombocitopenia"
+   },
+   {
+    "id": "d",
+    "text": "Uso de varfarina"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "O tempo de sangramento, medido pelo tempo levado para a interrupção do sangramento de um pequeno corte padronizado, reflete a agregação plaquetária e a ativação e formação de tampões plaquetários nos pequenos vasos que foram danificados. A coagulação sanguínea que envolve a ativação da trombina e o acúmulo de fibrilas de fibrina leva muito mais tempo.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 57, p. 183 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Hemostasia e coagulação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-058",
+  "statement": "Qual das alternativas a seguir constitui o tratamento adequado para embolia pulmonar maciça?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Plasma citratado"
+   },
+   {
+    "id": "b",
+    "text": "Varfarina"
+   },
+   {
+    "id": "c",
+    "text": "Ácido acetilsalicílico"
+   },
+   {
+    "id": "d",
+    "text": "Ativador do plasminogênio tecidual"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O tratamento da embolia pulmonar maciça é uma emergência que exige a lise de um coágulo existente. Isso pode ser obtido por meio da infusão do ativador do plasminogênio tecidual, que converte o plasminogênio em plasmina, que, em seguida, lisa ativamente o coágulo. Nesse contexto, as medidas que inibem a formação de coágulo são menos relevantes, visto que já existe um coágulo potencialmente fatal.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 58, p. 183 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Células sanguíneas, imunidade e coagulação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-059",
+  "statement": "Qual é o principal mecanismo pelo qual a heparina evita a coagulação sanguínea?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Ativação da antitrombina III"
+   },
+   {
+    "id": "b",
+    "text": "Ligação ao fator tecidual e sua inibição"
+   },
+   {
+    "id": "c",
+    "text": "Ligação ao cálcio disponível"
+   },
+   {
+    "id": "d",
+    "text": "Inibição do fator ativador de plaquetas"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A principal função da heparina consiste em ligar-se à antitrombina III e ativá-la.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 59, p. 183 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Hemostasia e coagulação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p06-060",
+  "statement": "Um adolescente de 14 anos de idade apresenta um longo histórico de sangramento excessivo, com frequência envolvendo hemorragia nas articulações (hemartrose). Obtém-se um histórico positivo de doença semelhante em vários parentes do sexo masculino. Você pode pressupor que esse paciente herdou a doença de qual dos seguintes genitores?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Do pai"
+   },
+   {
+    "id": "b",
+    "text": "Da mãe"
+   },
+   {
+    "id": "c",
+    "text": "De ambos os genitores"
+   },
+   {
+    "id": "d",
+    "text": "A penetrância dessa doença é variável e difícil de interpretar"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Um distúrbio familiar que ocorre em indivíduos do sexo masculino sugere apenas uma doença ligada ao X, visto que os homens apresentam um único cromossomo X, de modo que, se ele for defeituoso, o defeito será clinicamente expresso (em vez de ser mascarado por um cromossomo X de funcionamento normal, como ocorre em indivíduos do sexo feminino). Os indivíduos do sexo masculino recebem o cromossomo X da mãe e o cromossomo Y do pai. As doenças hemorrágicas ligadas ao X mais comuns são a hemofilia A e a hemofilia B, que apresentam alta penetrância.",
+  "reference": "Parte 6 (Células sanguíneas, imunidade e coagulação), questão 60, p. 183 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Hemostasia e coagulação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ }
+]

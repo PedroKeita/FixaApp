@@ -1,0 +1,2992 @@
+[
+ {
+  "id": "guyton-p03-001",
+  "statement": "Um paciente apresenta frequência cardíaca em repouso de 82 batimentos por minuto (bpm), pressão arterial (PA) normal e temperatura corporal normal. Utilize o diagrama (alça) de pressão-volume ventricular esquerdo (VE) para responder. Qual é o volume sistólico em mililitros? [Figura no livro, p. 49 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "150"
+   },
+   {
+    "id": "b",
+    "text": "100"
+   },
+   {
+    "id": "c",
+    "text": "85"
+   },
+   {
+    "id": "d",
+    "text": "50"
+   },
+   {
+    "id": "e",
+    "text": "70"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "O volume sistólico (VS) do coração é obtido ao se subtrair o volume sistólico final (VSF, ponto D) do volume diastólico final (VDF, ponto B) em determinado ventrículo VS = VDF – VSF.",
+  "reference": "Parte 3 (O coração), questão 1, p. 49 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Ciclo cardíaco e débito",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-002",
+  "statement": "Um paciente apresenta frequência cardíaca em repouso de 82 batimentos por minuto (bpm), pressão arterial (PA) normal e temperatura corporal normal. Utilize o diagrama (alça) de pressão-volume ventricular esquerdo (VE) para responder. Qual é o débito cardíaco desse paciente? [Figura no livro, p. 50 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "7.000 mℓ/min"
+   },
+   {
+    "id": "b",
+    "text": "50.000 mℓ/min"
+   },
+   {
+    "id": "c",
+    "text": "8.200 mℓ/min"
+   },
+   {
+    "id": "d",
+    "text": "8.500 mℓ/min"
+   },
+   {
+    "id": "e",
+    "text": "5.000 mℓ/min"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "O débito cardíaco pode ser calculado multiplicando-se o VS pela frequência cardíaca. Se o volume sistólico for de 100 mℓ e a frequência cardíaca for de 82 bpm, logo, 100 × 82 = 8.200 mℓ/min.",
+  "reference": "Parte 3 (O coração), questão 2, p. 50 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Ciclo cardíaco e débito",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-003",
+  "statement": "Um paciente apresenta frequência cardíaca em repouso de 82 batimentos por minuto (bpm), pressão arterial (PA) normal e temperatura corporal normal. Utilize o diagrama (alça) de pressão-volume ventricular esquerdo (VE) para responder. Qual é a extensão da diástole na alça de pressão-volume ventricular? [Figura no livro, p. 50 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "No ponto B"
+   },
+   {
+    "id": "b",
+    "text": "Entre o ponto D e o ponto A"
+   },
+   {
+    "id": "c",
+    "text": "Entre o ponto A e o ponto C"
+   },
+   {
+    "id": "d",
+    "text": "Entre o ponto D e o ponto B"
+   },
+   {
+    "id": "e",
+    "text": "Entre o ponto A e o ponto B"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A diástole inclui o período de relaxamento isovolumétrico (D a A) e o enchimento ventricular (A, abertura da valva AV; B, fechamento da valva AV). Portanto, a diástole estende-se entre o ponto D e o ponto B.",
+  "reference": "Parte 3 (O coração), questão 3, p. 50 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Ciclo cardíaco e débito",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-004",
+  "statement": "Um paciente apresenta frequência cardíaca em repouso de 82 batimentos por minuto (bpm), pressão arterial (PA) normal e temperatura corporal normal. Utilize o diagrama (alça) de pressão-volume ventricular esquerdo (VE) para responder. Qual das afirmativas a seguir sobre a contração isovolumétrica está correta? [Figura no livro, p. 50 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Estende-se entre B a C na curva de volume-pressão ventricular"
+   },
+   {
+    "id": "b",
+    "text": "Estende-se entre D e A na curva de volume-pressão ventricular"
+   },
+   {
+    "id": "c",
+    "text": "Representa a pós-carga na curva de pressão-volume ventricular"
+   },
+   {
+    "id": "d",
+    "text": "Representa uma diminuição da pressão com volume preservado"
+   },
+   {
+    "id": "e",
+    "text": "Depende da ejeção ventricular"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A fase de contração isovolumétrica se inicia imediatamente após o fechamento da valva AV e termina quando começa a fase de ejeção. Nessa fase, há o aumento da pressão intraventricular, sem mudança no volume (tanto as valvas AV quanto a valva aórtica estão fechadas). Portanto, esse período se estende do ponto B ao ponto C.",
+  "reference": "Parte 3 (O coração), questão 4, p. 50 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Valvas e bulhas",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-005",
+  "statement": "Qual das afirmativas a seguir sobre o potencial de ação do músculo cardíaco está correta?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "O cálcio dos túbulos T é menos importante do que para o músculo esquelético"
+   },
+   {
+    "id": "b",
+    "text": "A fase 0 depende predominantemente dos canais lentos de potássio"
+   },
+   {
+    "id": "c",
+    "text": "O fim do potencial de ação (fase 2) provoca a abertura dos canais lentos de potássio"
+   },
+   {
+    "id": "d",
+    "text": "O potencial de ação causa contração das miofibrilas"
+   },
+   {
+    "id": "e",
+    "text": "Os mucopolissacarídeos dentro dos túbulos T fornecem íons cloreto para desencadear a fase 0"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A consequência direta do potencial de ação sobre o músculo cardíaco é a contração das miofibrilas, conhecida como acoplamento excitação-contração.",
+  "reference": "Parte 3 (O coração), questão 5, p. 50 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Potencial de ação cardíaco",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-006",
+  "statement": "Um homem de 47 anos de idade apresenta fração de ejeção de 32% e volume diastólico final de 160 mℓ. Qual é o valor (aproximadamente) do volume sistólico final?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "48 mℓ"
+   },
+   {
+    "id": "b",
+    "text": "83 mℓ"
+   },
+   {
+    "id": "c",
+    "text": "109 mℓ"
+   },
+   {
+    "id": "d",
+    "text": "51 mℓ"
+   },
+   {
+    "id": "e",
+    "text": "170 mℓ"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A fração de ejeção (FE) é calculada da seguinte maneira: volume sistólico (VS)/volume diastólico final (VDF) multiplicado por 100, expressa em porcentagem. Se a FE desse paciente é 0,32, isso significa 32%. Se o volume diastólico final é de 160, conclui-se que 0,32 desse valor representará o VS, e a subtração do VS do VDF fornecerá o volume sistólico final, que é exatamente de 108,8 mℓ (aproximadamente 109 mℓ).",
+  "reference": "Parte 3 (O coração), questão 6, p. 50 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Ciclo cardíaco e débito",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-007",
+  "statement": "Em um adulto em repouso, qual é o valor da fração de ejeção ventricular normal?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "20%"
+   },
+   {
+    "id": "b",
+    "text": "30%"
+   },
+   {
+    "id": "c",
+    "text": "40%"
+   },
+   {
+    "id": "d",
+    "text": "60%"
+   },
+   {
+    "id": "e",
+    "text": "80%"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A fração de ejeção típica é de 60%, e os valores mais baixos indicam coração enfraquecido.",
+  "reference": "Parte 3 (O coração), questão 7, p. 50 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Ciclo cardíaco e débito",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-008",
+  "statement": "Em qual fase do potencial de ação do músculo ventricular a permeabilidade ao potássio é maior?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "0"
+   },
+   {
+    "id": "b",
+    "text": "1"
+   },
+   {
+    "id": "c",
+    "text": "2"
+   },
+   {
+    "id": "d",
+    "text": "3"
+   },
+   {
+    "id": "e",
+    "text": "4"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Durante a fase 3 do potencial de ação do músculo ventricular, a permeabilidade do músculo ventricular ao potássio aumenta acentuadamente, causando um potencial de membrana mais negativo.",
+  "reference": "Parte 3 (O coração), questão 8, p. 51 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Potencial de ação cardíaco",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-009",
+  "statement": "O eletrocardiograma (ECG) de um homem de 48 anos de idade mostra que ele apresenta um intervalo R-R de 1,8 segundo em repouso. Qual das afirmativas a seguir explica melhor a condição desse homem?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Ele apresenta febre"
+   },
+   {
+    "id": "b",
+    "text": "Ele pode apresentar bloqueio atrioventricular (BAV)"
+   },
+   {
+    "id": "c",
+    "text": "Ele tem uma diminuição da estimulação parassimpática do nó sinusal"
+   },
+   {
+    "id": "d",
+    "text": "Ele é um atleta treinado em repouso"
+   },
+   {
+    "id": "e",
+    "text": "Ele apresenta aumento da estimulação simpática do nó sinusal"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "O intervalo RR de 1,8 indica que o coração bate a cada 1,8 segundo. Como 1 minuto tem 60 segundos, em um minuto esse coração bate (60/1,8 = 33) vezes, ou seja, aproximadamente 33 bpm. Essa frequência cardíaca indica bradicardia e sugere uma condução anormal (bloqueada) do impulso.",
+  "reference": "Parte 3 (O coração), questão 9, p. 51 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-010",
+  "statement": "Qual das afirmativas a seguir tem maior probabilidade de causar contração espástica do coração?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Aumento da temperatura corporal"
+   },
+   {
+    "id": "b",
+    "text": "Aumento da atividade simpática"
+   },
+   {
+    "id": "c",
+    "text": "Diminuição dos íons potássio no líquido extracelular"
+   },
+   {
+    "id": "d",
+    "text": "Excesso de íons potássio no líquido extracelular"
+   },
+   {
+    "id": "e",
+    "text": "Excesso de íons cálcio no líquido extracelular"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "O coração sofre contração espástica após um grande aumento da concentração de íons cálcio ao redor das miofibrilas cardíacas, o que ocorre se a concentração de íons cálcio do cálcio extracelular aumentar excessivamente. Uma concentração excessiva de potássio no líquido extracelular faz o coração se tornar dilatado e hipocontrátil, devido à diminuição do potencial de membrana de repouso das fibras musculares cardíacas.",
+  "reference": "Parte 3 (O coração), questão 10, p. 51 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "O coração",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-011",
+  "statement": "O que ocorre no fim do relaxamento isovolumétrico ventricular?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Fechamento das valvas atrioventriculares (AV)"
+   },
+   {
+    "id": "b",
+    "text": "Abertura da valva aórtica"
+   },
+   {
+    "id": "c",
+    "text": "Fechamento da valva aórtica"
+   },
+   {
+    "id": "d",
+    "text": "Abertura da valva mitral"
+   },
+   {
+    "id": "e",
+    "text": "Fechamento da valva pulmonar"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "No fim do relaxamento isovolumétrico, ocorre a abertura das valvas mitral e tricúspide, seguida do período de enchimento diastólico.",
+  "reference": "Parte 3 (O coração), questão 11, p. 51 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Valvas e bulhas",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-012",
+  "statement": "Qual dos seguintes eventos está associado à primeira bulha cardíaca (B1)?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Fechamento da valva aórtica"
+   },
+   {
+    "id": "b",
+    "text": "Influxo de sangue para dentro dos ventrículos durante a diástole"
+   },
+   {
+    "id": "c",
+    "text": "Início da diástole"
+   },
+   {
+    "id": "d",
+    "text": "Abertura das valvas AV"
+   },
+   {
+    "id": "e",
+    "text": "Fechamento das valvas AV"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "A primeira bulha cardíaca ocorre, por definição, imediatamente após a pressão ventricular ultrapassar a pressão arterial, causando o fechamento mecânico das valvas AV. A segunda bulha cardíaca ocorre quando as valvas aórtica e pulmonar se fecham.",
+  "reference": "Parte 3 (O coração), questão 12, p. 51 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Valvas e bulhas",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-013",
+  "statement": "Qual das seguintes condições resultará em coração dilatado e hipotônico?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Excesso de íons cálcio no sangue"
+   },
+   {
+    "id": "b",
+    "text": "Excesso de íons potássio no sangue"
+   },
+   {
+    "id": "c",
+    "text": "Excesso de íons sódio no sangue"
+   },
+   {
+    "id": "d",
+    "text": "Aumento da estimulação simpática"
+   },
+   {
+    "id": "e",
+    "text": "Aumento da concentração de noradrenalina no sangue"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "O excesso de íons potássio no sangue e no líquido extracelular causa dilatação e hipotonia do coração e torna o ritmo cardíaco lento. Esse efeito é importante, devido à redução do potencial de membrana de repouso nas fibras musculares cardíacas. À medida que o potencial de membrana diminui, a intensidade do potencial de ação também diminui, tornando a contração do coração progressivamente mais fraca. O excesso de íons cálcio no sangue e a estimulação simpática, bem como o aumento da concentração de noradrenalina no sangue, provocam a contração vigorosa do coração.",
+  "reference": "Parte 3 (O coração), questão 13, p. 51 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "O coração",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-014",
+  "statement": "Um atleta bem-condicionado de 25 anos de idade pesa 80 kg. Durante a estimulação simpática máxima, qual é o nível de platô de sua curva de função do débito cardíaco?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "3 ℓ/min"
+   },
+   {
+    "id": "b",
+    "text": "5 ℓ/min"
+   },
+   {
+    "id": "c",
+    "text": "10 ℓ/min"
+   },
+   {
+    "id": "d",
+    "text": "13 ℓ/min"
+   },
+   {
+    "id": "e",
+    "text": "25 ℓ/min"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "O nível de platô normal da curva de função do débito cardíaco é de 13 ℓ/min. Esse nível diminui em qualquer tipo de insuficiência cardíaca e aumenta acentuadamente durante a estimulação simpática.",
+  "reference": "Parte 3 (O coração), questão 14, p. 52 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Ciclo cardíaco e débito",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-015",
+  "statement": "Qual fase do ciclo cardíaco ocorre imediatamente após o início da onda QRS?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Relaxamento isovolumétrico"
+   },
+   {
+    "id": "b",
+    "text": "Ejeção ventricular"
+   },
+   {
+    "id": "c",
+    "text": "Sístole atrial"
+   },
+   {
+    "id": "d",
+    "text": "Diástase"
+   },
+   {
+    "id": "e",
+    "text": "Contração isovolumétrica"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "Imediatamente após a onda QRS, os ventrículos começam a se contrair, e a primeira fase que ocorre é a contração isovolumétrica. A contração isovolumétrica ocorre antes da fase de ejeção e aumenta a pressão ventricular o suficiente para causar a abertura mecânica das valvas aórtica e pulmonar.",
+  "reference": "Parte 3 (O coração), questão 15, p. 52 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-016",
+  "statement": "Qual das seguintes estruturas apresentará a taxa mais lenta de condução do potencial de ação cardíaco?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Músculo atrial"
+   },
+   {
+    "id": "b",
+    "text": "Feixe internodal anterior"
+   },
+   {
+    "id": "c",
+    "text": "Fibras do feixe AV"
+   },
+   {
+    "id": "d",
+    "text": "Fibras de Purkinje"
+   },
+   {
+    "id": "e",
+    "text": "Músculo ventricular"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Os músculos atriais e ventriculares apresentam uma velocidade relativamente rápida de condução do potencial de ação cardíaco, e o feixe internodal anterior também apresenta uma condução bastante rápida do impulso. Entretanto, as miofibrilas do feixe AV têm uma velocidade lenta de condução, visto que o seu tamanho é consideravelmente menor do que o dos músculos atriais e ventriculares normais. Além disso, a sua condução lenta é causada, em parte, pelo número diminuído de junções comunicantes entre as células musculares sucessivas na via de condução, o que provoca uma grande resistência à condução dos íons excitatórios de uma célula para a outra.",
+  "reference": "Parte 3 (O coração), questão 16, p. 52 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Potencial de ação cardíaco",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-017",
+  "statement": "Qual é o atraso total normal do impulso cardíaco no conjunto nó AV + feixe de His?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "0,22 segundo"
+   },
+   {
+    "id": "b",
+    "text": "0,18 segundo"
+   },
+   {
+    "id": "c",
+    "text": "0,16 segundo"
+   },
+   {
+    "id": "d",
+    "text": "0,13 segundo"
+   },
+   {
+    "id": "e",
+    "text": "0,09 segundo"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O impulso do nó sinusal desloca-se rapidamente através dos feixes internodais e alcança o nó AV em 0,03 segundo, o feixe AV em 0,12 segundo e o septo ventricular em 0,16 segundo. O atraso total é, portanto, de 0,13 segundo.",
+  "reference": "Parte 3 (O coração), questão 17, p. 52 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Condução e ritmo cardíaco",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-018",
+  "statement": "A estimulação simpática do coração apresenta qual dos seguintes efeitos?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Libera acetilcolina nas terminações simpáticas"
+   },
+   {
+    "id": "b",
+    "text": "Diminui a taxa de descarga do nó sinusal"
+   },
+   {
+    "id": "c",
+    "text": "Diminui a excitabilidade do coração"
+   },
+   {
+    "id": "d",
+    "text": "Libera noradrenalina nas terminações simpáticas"
+   },
+   {
+    "id": "e",
+    "text": "Diminui a contratilidade cardíaca"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O aumento da estimulação simpática do coração eleva a frequência cardíaca, a contratilidade atrial e a contratilidade ventricular, bem como a liberação de noradrenalina nas terminações nervosas simpáticas ventriculares. Esse aumento não libera acetilcolina. Ele provoca aumento da permeabilidade do nó AV ao sódio, o que eleva a taxa de deslocamento ascendente do potencial de membrana até o nível limiar de autoexcitação, aumentando, assim, a frequência cardíaca.",
+  "reference": "Parte 3 (O coração), questão 18, p. 52 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "O coração",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-019",
+  "statement": "Se o nó sinusal dispara no tempo 0,00 segundo, quando o potencial de ação alcançará normalmente a superfície do epicárdio na base do ventrículo esquerdo?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "0,22 segundo"
+   },
+   {
+    "id": "b",
+    "text": "0,18 segundo"
+   },
+   {
+    "id": "c",
+    "text": "0,16 segundo"
+   },
+   {
+    "id": "d",
+    "text": "0,12 segundo"
+   },
+   {
+    "id": "e",
+    "text": "0,09 segundo"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Após a descarga do nó sinusal, o potencial de ação viaja através dos átrios, pelo sistema do feixe AV e, por fim, para o septo ventricular e através do ventrículo. O último local alcançado pelo impulso é a superfície do epicárdio na base do ventrículo esquerdo, o que exige um tempo de trânsito de 0,22 segundo.",
+  "reference": "Parte 3 (O coração), questão 19, p. 52 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Condução e ritmo cardíaco",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-020",
+  "statement": "Qual das seguintes condições no nó AV causará diminuição da frequência cardíaca?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Aumento da permeabilidade ao sódio"
+   },
+   {
+    "id": "b",
+    "text": "Diminuição dos níveis de acetilcolina"
+   },
+   {
+    "id": "c",
+    "text": "Aumento dos níveis de noradrenalina"
+   },
+   {
+    "id": "d",
+    "text": "Aumento da permeabilidade ao potássio"
+   },
+   {
+    "id": "e",
+    "text": "Aumento da permeabilidade ao cálcio"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O aumento da permeabilidade ao potássio provoca a hiperpolarização do nó AV, o que diminuirá a frequência cardíaca. O aumento da permeabilidade ao sódio na verdade despolariza parcialmente o nó AV, ao passo que o aumento dos níveis de noradrenalina aumenta a frequência cardíaca.",
+  "reference": "Parte 3 (O coração), questão 20, p. 52 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Condução e ritmo cardíaco",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-021",
+  "statement": "Qual das afirmativas a seguir explica melhor como a estimulação simpática afeta o coração?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A permeabilidade do nó sinusal ao sódio diminui"
+   },
+   {
+    "id": "b",
+    "text": "A permeabilidade do nó AV ao sódio diminui"
+   },
+   {
+    "id": "c",
+    "text": "A permeabilidade do nó sinusal ao potássio aumenta"
+   },
+   {
+    "id": "d",
+    "text": "Existe um aumento da taxa de deslocamento para cima do potencial de membrana de repouso do nó sinusal"
+   },
+   {
+    "id": "e",
+    "text": "A permeabilidade do músculo cardíaco ao cálcio diminui"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Durante a estimulação simpática, ocorre o aumento da permeabilidade do nó sinusal e do nó AV. Além disso, a permeabilidade do músculo cardíaco ao cálcio aumenta, resultando em aumento da força contrátil. Em seguida, ocorre o deslocamento ascendente do potencial de membrana de repouso do nó sinusal. Não ocorre aumento da permeabilidade do nó sinusal ao potássio durante a estimulação simpática.",
+  "reference": "Parte 3 (O coração), questão 21, p. 53 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Condução e ritmo cardíaco",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-022",
+  "statement": "Qual é o potencial de membrana (nível limiar) em que ocorre descarga do nó sinusal?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "–40 mV"
+   },
+   {
+    "id": "b",
+    "text": "–55 mV"
+   },
+   {
+    "id": "c",
+    "text": "–65 mV"
+   },
+   {
+    "id": "d",
+    "text": "–85 mV"
+   },
+   {
+    "id": "e",
+    "text": "–105 mV"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "O potencial de membrana em repouso normal do nó sinusal é de –55 mV. À medida que o sódio escoa na membrana, ocorre o deslocamento ascendente do potencial de membrana até alcançar –40 mV. Esse é o nível limiar que inicia o potencial de ação no nó sinusal.",
+  "reference": "Parte 3 (O coração), questão 22, p. 53 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Condução e ritmo cardíaco",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-023",
+  "statement": "Qual das seguintes condições no nó sinusal provocará uma diminuição da frequência cardíaca?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Aumento do nível de noradrenalina"
+   },
+   {
+    "id": "b",
+    "text": "Aumento da permeabilidade ao sódio"
+   },
+   {
+    "id": "c",
+    "text": "Aumento da permeabilidade ao cálcio"
+   },
+   {
+    "id": "d",
+    "text": "Aumento da permeabilidade ao potássio"
+   },
+   {
+    "id": "e",
+    "text": "Diminuição do nível de acetilcolina"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Os aumentos da permeabilidade do nó sinusal ao sódio e ao cálcio resultam em aumento da frequência cardíaca. O aumento da permeabilidade ao potássio provoca a hiperpolarização do nó sinusal, o que desencadeia a diminuição da frequência cardíaca.",
+  "reference": "Parte 3 (O coração), questão 23, p. 53 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Condução e ritmo cardíaco",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-024",
+  "statement": "Em qual fase do potencial de ação do músculo ventricular a permeabilidade ao sódio é mais alta?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "0"
+   },
+   {
+    "id": "b",
+    "text": "1"
+   },
+   {
+    "id": "c",
+    "text": "2"
+   },
+   {
+    "id": "d",
+    "text": "3"
+   },
+   {
+    "id": "e",
+    "text": "4"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A permeabilidade ao sódio é maior durante a fase 0. A permeabilidade ao cálcio é maior durante a fase 2, e o potássio é mais permeável na fase 3.",
+  "reference": "Parte 3 (O coração), questão 24, p. 53 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Potencial de ação cardíaco",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-025",
+  "statement": "Se o nó sinusal dispara no tempo 0,00 segundo, quando o potencial de ação normalmente alcançará o feixe AV (feixe de His)?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "0,22 segundo"
+   },
+   {
+    "id": "b",
+    "text": "0,18 segundo"
+   },
+   {
+    "id": "c",
+    "text": "0,16 segundo"
+   },
+   {
+    "id": "d",
+    "text": "0,12 segundo"
+   },
+   {
+    "id": "e",
+    "text": "0,09 segundo"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O potencial de ação alcança o feixe AV em 0,12 segundo. Ele chega ao nó AV em 0,03 segundo e tem um atraso de 0,09 segundo no nó AV, o que resulta em um tempo de chegada ao feixe de His de 0,12 segundo.",
+  "reference": "Parte 3 (O coração), questão 25, p. 53 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Condução e ritmo cardíaco",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-026",
+  "statement": "Se as fibras de Purkinje situadas distalmente à junção AV se tornarem o marca-passo do coração, qual será a frequência cardíaca esperada?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "30 bpm"
+   },
+   {
+    "id": "b",
+    "text": "50 bpm"
+   },
+   {
+    "id": "c",
+    "text": "60 bpm"
+   },
+   {
+    "id": "d",
+    "text": "70 bpm"
+   },
+   {
+    "id": "e",
+    "text": "80 bpm"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Se as fibras de Purkinje se tornarem o marca-passo do coração, a frequência cardíaca variará entre 15 e 40 bpm. Em contrapartida, a frequência de disparo das fibras do nó AV é de 40 a 60 vezes por minuto, ao passo que o nó sinusal dispara 70 a 80 vezes/min. Se o nó sinusal for bloqueado por alguma razão, o nó AV assume a função de marca-passo, e se o nó AV for bloqueado, as fibras de Purkinje tornam-se o marca-passo do coração.",
+  "reference": "Parte 3 (O coração), questão 26, p. 53 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Condução e ritmo cardíaco",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-027",
+  "statement": "Qual das afirmativas a seguir sobre o nó sinusal está correta?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Retarda a condução cardíaca se a atividade simpática aumentar"
+   },
+   {
+    "id": "b",
+    "text": "Atua como marca-passo, visto que a membrana vaza constantemente Na+ oriundo do líquido extracelular"
+   },
+   {
+    "id": "c",
+    "text": "O vazamento constante de K+ provoca a elevação gradual do potencial de repouso no nó sinusal"
+   },
+   {
+    "id": "d",
+    "text": "O feedback (retroalimentação) das fibras de Purkinje define a descarga do nó sinusal"
+   },
+   {
+    "id": "e",
+    "text": "O potencial de membrana em repouso do nó sinusal é de +55 a +60 mV"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "O escoamento inerente e constante de Na+ (e o movimento de Ca2+) é responsável pela descarga automática (autoexcitação) do nó sinusal, visto que faz o potencial de repouso aumentar gradualmente até o ponto (cerca de –40 mV) de deflagrar o potencial de ação.",
+  "reference": "Parte 3 (O coração), questão 27, p. 54 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Condução e ritmo cardíaco",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-028",
+  "statement": "Qual das afirmativas a seguir sobre o sistema de condução está correta?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "O maior retardo do impulso cardíaco ocorre no feixe AV"
+   },
+   {
+    "id": "b",
+    "text": "A ausência de junções comunicantes é responsável pela condução rápida das fibras de Purkinje"
+   },
+   {
+    "id": "c",
+    "text": "O nó AV inibe o nó sinusal durante o exercício (supressão por saturação)"
+   },
+   {
+    "id": "d",
+    "text": "Se o nó sinusal falhar, as porções inferiores do sistema de condução podem atuar como marca-passo"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Se não ocorrer descarga do nó sinusal, a próxima área mais rápida de descarga torna-se o marca-passo do batimento cardíaco, porém em uma taxa de descarga mais lenta, devido ao potencial de repouso gradualmente mais negativo. O novo marca-passo pode ser o nó AV ou a parte penetrante do feixe AV; no entanto, se essas regiões falharem, as fibras de Purkinje assumem a liderança como marca-passo do coração.",
+  "reference": "Parte 3 (O coração), questão 28, p. 54 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Condução e ritmo cardíaco",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-029",
+  "statement": "Um paciente realizou um ECG no serviço de emergência local. O médico assistente declara que o paciente apresenta um ritmo nodal (AV). Qual é a frequência cardíaca provável?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "30 bpm"
+   },
+   {
+    "id": "b",
+    "text": "50 bpm"
+   },
+   {
+    "id": "c",
+    "text": "65 bpm"
+   },
+   {
+    "id": "d",
+    "text": "75 bpm"
+   },
+   {
+    "id": "e",
+    "text": "85 bpm"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "O ritmo normal do nó AV é de 40 a 60 bpm. As fibras de Purkinje apresentam ritmo de 15 a 40 bpm.",
+  "reference": "Parte 3 (O coração), questão 29, p. 54 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-030",
+  "statement": "Qual das afirmativas a seguir sobre o ECG está correta?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "O vetor médio da despolarização move-se de negativo para positivo, de frente para trás, da esquerda para a direita"
+   },
+   {
+    "id": "b",
+    "text": "A onda P representa a despolarização e repolarização atriais"
+   },
+   {
+    "id": "c",
+    "text": "O intervalo QT aproxima-se do tempo de contração ventricular"
+   },
+   {
+    "id": "d",
+    "text": "O intervalo PR inclui a repolarização ventricular"
+   },
+   {
+    "id": "e",
+    "text": "A onda T sempre se opõe à polaridade QRS"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "O complexo QRS representa a despolarização ventricular, ao passo que a onda T representa a repolarização ventricular. O intervalo QT é o tempo que o ventrículo leva para a despolarização-repolarização e representa a contração ventricular, conforme observado no diagrama de Wiggers.",
+  "reference": "Parte 3 (O coração), questão 30, p. 54 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-031",
+  "statement": "Ao registrar a derivação aVL em um ECG, qual é o eletrodo positivo?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Braço esquerdo"
+   },
+   {
+    "id": "b",
+    "text": "Perna esquerda"
+   },
+   {
+    "id": "c",
+    "text": "Perna direita"
+   },
+   {
+    "id": "d",
+    "text": "Braço esquerdo + perna esquerda"
+   },
+   {
+    "id": "e",
+    "text": "Braço direito + perna esquerda"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Por convenção, o braço esquerdo é o eletrodo positivo para a derivação aVL de um ECG.",
+  "reference": "Parte 3 (O coração), questão 31, p. 54 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-032",
+  "statement": "Ao registrar a derivação II em um ECG, o eletrodo negativo é o braço direito, ao passo que o eletrodo positivo é o(a):",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Braço esquerdo"
+   },
+   {
+    "id": "b",
+    "text": "Perna esquerda"
+   },
+   {
+    "id": "c",
+    "text": "Perna direita"
+   },
+   {
+    "id": "d",
+    "text": "Braço esquerdo + perna esquerda"
+   },
+   {
+    "id": "e",
+    "text": "Braço direito + perna esquerda"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Por convenção, a perna esquerda é o eletrodo positivo para a derivação II de um ECG.",
+  "reference": "Parte 3 (O coração), questão 32, p. 54 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-033",
+  "statement": "A estimulação simpática do coração normalmente causa qual das seguintes condições?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Liberação de acetilcolina nas terminações simpáticas"
+   },
+   {
+    "id": "b",
+    "text": "Diminuição da frequência cardíaca"
+   },
+   {
+    "id": "c",
+    "text": "Diminuição da taxa de condução do impulso cardíaco"
+   },
+   {
+    "id": "d",
+    "text": "Diminuição da força de contração dos átrios"
+   },
+   {
+    "id": "e",
+    "text": "Aumento da força de contração dos ventrículos"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "A estimulação simpática do coração normalmente provoca aumento da frequência cardíaca, da velocidade de condução do impulso cardíaco e da força de contração nos átrios e nos ventrículos. Todavia, ela não provoca a liberação de acetilcolina nas terminações simpáticas, visto que elas contêm noradrenalina. A estimulação parassimpática causa a liberação de acetilcolina. O disparo do sistema nervoso simpático aumenta a permeabilidade das fibras musculares cardíacas, do nó sinusal e do nó AV ao sódio e ao cálcio.",
+  "reference": "Parte 3 (O coração), questão 33, p. 55 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "O coração",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-034",
+  "statement": "Uma mulher de 70 anos de idade realizou um ECG em seu exame anual de rotina. Qual é a frequência cardíaca em bpm dessa mulher?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "70"
+   },
+   {
+    "id": "b",
+    "text": "78"
+   },
+   {
+    "id": "c",
+    "text": "84"
+   },
+   {
+    "id": "d",
+    "text": "94"
+   },
+   {
+    "id": "e",
+    "text": "104"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A frequência cardíaca pode ser calculada da seguinte maneira: 60 divididos pelo intervalo RR normal, que é de 0,86 segundo. Isso resulta em uma frequência cardíaca de 70 bpm.",
+  "reference": "Parte 3 (O coração), questão 34, p. 55 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "O coração",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-035",
+  "statement": "Uma mulher de 70 anos de idade realizou um ECG em seu exame anual de rotina. De acordo com a lei de Einthoven, se a voltagem do QRS na derivação III for de 0,4 mV, qual é a voltagem do QRS na derivação I?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "0,05 mV"
+   },
+   {
+    "id": "b",
+    "text": "0,50 mV"
+   },
+   {
+    "id": "c",
+    "text": "1,05 mV"
+   },
+   {
+    "id": "d",
+    "text": "1,25 mV"
+   },
+   {
+    "id": "e",
+    "text": "2,05 mV"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A lei de Einthoven estabelece que a voltagem na derivação I mais a voltagem na derivação III são iguais à voltagem na derivação II. Nesse caso, a voltagem da derivação II é de 0,9 mV, ao passo que a voltagem na derivação III é de 0,4 mV. A voltagem na derivação I é, portanto, 0,5 (0,9 – 0,4 mV = 0,5 mV).",
+  "reference": "Parte 3 (O coração), questão 35, p. 55 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-036",
+  "statement": "Qual é o intervalo QT normal?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "0,03 segundo"
+   },
+   {
+    "id": "b",
+    "text": "0,13 segundo"
+   },
+   {
+    "id": "c",
+    "text": "0,16 segundo"
+   },
+   {
+    "id": "d",
+    "text": "0,20 segundo"
+   },
+   {
+    "id": "e",
+    "text": "0,35 segundo"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "A contração dos ventrículos dura quase do início da onda Q e continua até o fim da onda T. Esse intervalo é denominado intervalo QT e dura geralmente cerca de 0,35 segundo.",
+  "reference": "Parte 3 (O coração), questão 36, p. 55 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "O coração",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-037",
+  "statement": "Ao registrar a derivação II em um ECG, o eletrodo negativo é o(a):",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Braço direito"
+   },
+   {
+    "id": "b",
+    "text": "Perna esquerda"
+   },
+   {
+    "id": "c",
+    "text": "Perna direita"
+   },
+   {
+    "id": "d",
+    "text": "Braço esquerdo + perna esquerda"
+   },
+   {
+    "id": "e",
+    "text": "Braço direito + perna esquerda"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Por convenção, o braço direito é o eletrodo negativo para a derivação II do ECG.",
+  "reference": "Parte 3 (O coração), questão 37, p. 56 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-038",
+  "statement": "Ao registrar aVF em um ECG, em qual das seguintes áreas está(estão) o(s) eletrodo(s) negativo(s)?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Braço esquerdo, perna esquerda"
+   },
+   {
+    "id": "b",
+    "text": "Braço direito, braço esquerdo"
+   },
+   {
+    "id": "c",
+    "text": "Perna esquerda"
+   },
+   {
+    "id": "d",
+    "text": "Perna esquerda, perna direita"
+   },
+   {
+    "id": "e",
+    "text": "Tórax"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "As derivações unipolares aumentadas são obtidas pela conexão de dois terminais para o negativo e um para o positivo. No caso de aVF, o terminal positivo está conectado à perna esquerda, e os terminais negativos, aos braços direito e esquerdo.",
+  "reference": "Parte 3 (O coração), questão 38, p. 56 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-039",
+  "statement": "Um homem de 65 anos de idade realizou um ECG no serviço de emergência local após um acidente de bicicleta. O seu peso é de 80 kg, e a pressão arterial é de 160/90 mmHg. A voltagem QRS é de 0,5 mV na derivação I e de 1,5 mV na derivação III. Qual é a voltagem QRS na derivação II?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "0,5 mV"
+   },
+   {
+    "id": "b",
+    "text": "1,0 mV"
+   },
+   {
+    "id": "c",
+    "text": "1,5 mV"
+   },
+   {
+    "id": "d",
+    "text": "2,0 mV"
+   },
+   {
+    "id": "e",
+    "text": "2,5 mV"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "De acordo com a lei de Einthoven, a voltagem na derivação I mais a voltagem na derivação III são iguais à voltagem na derivação II, que, neste caso, é de 2,0 mV.",
+  "reference": "Parte 3 (O coração), questão 39, p. 56 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-040",
+  "statement": "Qual das afirmativas a seguir sobre as derivações do ECG está correta?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A origem anterior ou posterior da corrente de lesão é definida pelas derivações precordiais (torácicas)"
+   },
+   {
+    "id": "b",
+    "text": "A origem anterior ou posterior da corrente de lesão é definida pelas derivações bipolares"
+   },
+   {
+    "id": "c",
+    "text": "O deslocamento do ponto J em uma derivação aVF sugere isquemia lateral"
+   },
+   {
+    "id": "d",
+    "text": "A elevação de ST em aVR sugere isquemia no ápice do ventrículo esquerdo"
+   },
+   {
+    "id": "e",
+    "text": "A onda T é sempre positiva em todas as derivações"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "As derivações torácicas (derivações precordiais, V1 a V6) são muito sensíveis a mudanças do potencial elétrico abaixo do eletrodo e mostram a atividade elétrica do coração da base até o ápice. A elevação ou depressão ST (ou ponto J) nas derivações precordiais permite identificar a origem anterior ou posterior da corrente de lesão. A elevação ST (ou ponto J) nas derivações bipolares e/ou unipolares aumentadas ajuda a refinar a área de isquemia (p. ex., lateral, inferior).",
+  "reference": "Parte 3 (O coração), questão 40, p. 56 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-041",
+  "statement": "Uma mulher de 60 anos de idade realizou um ECG no serviço de emergência local após sofrer um acidente automobilístico. O seu peso é de 70 kg, e a pressão arterial é de 140/80 mmHg. Qual é o eixo elétrico médio calculado a partir das derivações padrão I, II e III mostradas no ECG dessa mulher?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "–90 graus"
+   },
+   {
+    "id": "b",
+    "text": "–50 graus"
+   },
+   {
+    "id": "c",
+    "text": "–12 graus"
+   },
+   {
+    "id": "d",
+    "text": "+100 graus"
+   },
+   {
+    "id": "e",
+    "text": "+170 graus"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "O eixo elétrico médio pode ser determinado pela plotagem da voltagem resultante do QRS para as derivações I, II e III. O resultado tem o valor de –50 graus.",
+  "reference": "Parte 3 (O coração), questão 41, p. 57 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-042",
+  "statement": "Uma mulher de 60 anos de idade realizou um ECG no serviço de emergência local após sofrer um acidente automobilístico. O seu peso é de 70 kg, e a pressão arterial é de 140/80 mmHg. Qual é a frequência cardíaca em bpm utilizando-se a derivação I para o cálculo?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "70"
+   },
+   {
+    "id": "b",
+    "text": "88"
+   },
+   {
+    "id": "c",
+    "text": "100"
+   },
+   {
+    "id": "d",
+    "text": "112"
+   },
+   {
+    "id": "e",
+    "text": "148"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A frequência cardíaca pode ser calculada por 60 divididos pelo intervalo RR, que é de 0,68 segundo. Esse cálculo resulta em uma frequência cardíaca de 88 bpm.",
+  "reference": "Parte 3 (O coração), questão 42, p. 57 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-043",
+  "statement": "Uma mulher de 60 anos de idade realizou um ECG no serviço de emergência local após sofrer um acidente automobilístico. O seu peso é de 70 kg, e a pressão arterial é de 140/80 mmHg. Qual é o provável diagnóstico dessa mulher?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Estenose tricúspide"
+   },
+   {
+    "id": "b",
+    "text": "Bloqueio do ramo esquerdo"
+   },
+   {
+    "id": "c",
+    "text": "Estenose da valva pulmonar"
+   },
+   {
+    "id": "d",
+    "text": "Insuficiência da valva pulmonar"
+   },
+   {
+    "id": "e",
+    "text": "Insuficiência aórtica"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Na figura, a largura do complexo QRS é maior do que 0,12 segundo, o que indica bloqueio de ramo. O bloqueio do ramo direito não é uma resposta listada. Por conseguinte, a resposta correta é bloqueio do ramo esquerdo.",
+  "reference": "Parte 3 (O coração), questão 43, p. 57 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-044",
+  "statement": "Qual das seguintes condições está mais frequentemente associada a desvio do eixo elétrico para a esquerda?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Estenose pulmonar"
+   },
+   {
+    "id": "b",
+    "text": "Bloqueio do ramo direito"
+   },
+   {
+    "id": "c",
+    "text": "Estenose aórtica"
+   },
+   {
+    "id": "d",
+    "text": "Tetralogia de Fallot"
+   },
+   {
+    "id": "e",
+    "text": "BAV de terceiro grau"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A estenose aórtica induz hipertrofia ventricular esquerda. Como consequência, os pacientes frequentemente apresentam desvio significativo do eixo esquerdo no ECG. Um BAV de terceiro grau mais provavelmente não levará a qualquer desvio do eixo. As outras opções estão associadas ao desvio do eixo para direita.",
+  "reference": "Parte 3 (O coração), questão 44, p. 57 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-045",
+  "statement": "Uma onda de despolarização ventricular, quando viaja 60 graus no plano frontal, causará uma grande deflexão positiva em qual seguintes derivações?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "aVR"
+   },
+   {
+    "id": "b",
+    "text": "aVL"
+   },
+   {
+    "id": "c",
+    "text": "DI"
+   },
+   {
+    "id": "d",
+    "text": "DII"
+   },
+   {
+    "id": "e",
+    "text": "aVF"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A derivação II tem um vetor positivo no ângulo de 60 graus. O terminal negativo da derivação II está em –120 graus.",
+  "reference": "Parte 3 (O coração), questão 45, p. 57 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-046",
+  "statement": "Uma mulher de 50 anos de idade foi internada no serviço de emergência local após sofrer acidente de moto. Foi obtido o ECG a seguir. Qual é a frequência cardíaca em bpm dessa mulher? Utilize a derivação I para o cálculo. [Figura no livro, p. 58 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "56"
+   },
+   {
+    "id": "b",
+    "text": "66"
+   },
+   {
+    "id": "c",
+    "text": "76"
+   },
+   {
+    "id": "d",
+    "text": "103"
+   },
+   {
+    "id": "e",
+    "text": "152"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A frequência cardíaca é calculada por 60/intervalo RR e é de 103 bpm.",
+  "reference": "Parte 3 (O coração), questão 46, p. 58 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-047",
+  "statement": "Qual condição ou qual indivíduo pode apresentar aumento da voltagem das derivações do ECG?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Paciente de 76 anos de idade com infartos agudos do miocárdio antigos"
+   },
+   {
+    "id": "b",
+    "text": "Paciente de 37 anos de idade com infartos agudos do miocárdio antigos"
+   },
+   {
+    "id": "c",
+    "text": "Atleta treinado"
+   },
+   {
+    "id": "d",
+    "text": "Derrame pericárdico (aumento da condutância)"
+   },
+   {
+    "id": "e",
+    "text": "Derrame pleural"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Um ECG de alta voltagem (soma das voltagens das derivações I e III maior do que 4 mV) é frequentemente observado em atletas treinados, em decorrência de hipertrofia cardíaca induzida pelo exercício. Os infartos e a efusão pericárdica ou pleural podem resultar em voltagem mais baixa.",
+  "reference": "Parte 3 (O coração), questão 47, p. 58 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-048",
+  "statement": "Um paciente realizou um ECG no hospital local, porém os registros foram perdidos. O técnico de ECG lembrou de que o desvio do QRS era grande e positivo na derivação II e 0 na aVL. Qual é o eixo elétrico médio desse paciente no plano frontal?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "90 graus"
+   },
+   {
+    "id": "b",
+    "text": "60 graus"
+   },
+   {
+    "id": "c",
+    "text": "0 grau"
+   },
+   {
+    "id": "d",
+    "text": "–60 graus"
+   },
+   {
+    "id": "e",
+    "text": "–90 graus"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "O paciente apresenta eixo elétrico médio de 60 graus, devido à grande deflexão na derivação II e ao zero na derivação aVL. O eixo de aVL é de –30 graus, que é perpendicular à derivação II, o que indica que o eixo precisa ter 60 graus.",
+  "reference": "Parte 3 (O coração), questão 48, p. 58 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-049",
+  "statement": "Uma mulher de 70 anos de idade chegou ao serviço de emergência do hospital devido à ocorrência de dor torácica. Com base no ECG mostrado anteriormente, qual é o diagnóstico provável?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Infarto anterior agudo no ventrículo esquerdo do coração"
+   },
+   {
+    "id": "b",
+    "text": "Infarto anterior agudo no ventrículo direito do coração"
+   },
+   {
+    "id": "c",
+    "text": "Infarto posterior agudo no ventrículo esquerdo do coração"
+   },
+   {
+    "id": "d",
+    "text": "Infarto posterior agudo no ventrículo direito do coração"
+   },
+   {
+    "id": "e",
+    "text": "Hipertrofia ventricular direita"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Essa paciente apresenta infarto anterior agudo no ventrículo esquerdo do coração. Esse diagnóstico pode ser determinado por meio de plotagem das correntes de lesão das diferentes derivações. As derivações dos membros são utilizadas para determinar se o infarto é proveniente do lado esquerdo ou do lado direito do ventrículo ou da base ou da parte inferior do ventrículo. As derivações torácicas são utilizadas para determinar se se trata de um infarto anterior ou posterior. Ao analisar as correntes de lesão, percebe-se que um potencial negativo, causado pela corrente de lesão, ocorre na derivação I, ao passo que um potencial positivo, causado pela corrente de lesão, ocorre na derivação III. Isso é determinado pela subtração do ponto J do segmento TP. A extremidade negativa do vetor resultante origina-se na área isquêmica, que, portanto, é o lado esquerdo do coração. Na derivação V2, a derivação torácica, o eletrodo está em um campo de potencial muito negativo, observado em pacientes com lesão anterior.",
+  "reference": "Parte 3 (O coração), questão 49, p. 59 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-050",
+  "statement": "Um homem de 55 anos de idade foi submetido a um ECG em um exame físico anual, e o seu desvio efetivo (onda R menos Q ou S) na derivação I padrão dos membros foi de –1,2 mV. A derivação II padrão dos membros apresenta um desvio efetivo de +1,2 mV. Qual é o eixo elétrico do QRS?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "–30 graus"
+   },
+   {
+    "id": "b",
+    "text": "+30 graus"
+   },
+   {
+    "id": "c",
+    "text": "+60 graus"
+   },
+   {
+    "id": "d",
+    "text": "+120 graus"
+   },
+   {
+    "id": "e",
+    "text": "–120 graus"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A onda QRS plotada na derivação I foi de –1,2 mV, ao passo que a derivação II foi de +1,2 mV, de modo que o valor absoluto das deflexões foi o mesmo. Por conseguinte, o eixo elétrico médio precisa estar exatamente a meio caminho entre essas duas derivações, ou seja, entre o eixo da derivação II de 60 graus e o eixo negativo da derivação I de 180 graus, o que fornece um valor de 120 graus.",
+  "reference": "Parte 3 (O coração), questão 50, p. 59 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-051",
+  "statement": "Durante o intervalo TP em um ECG de um paciente com dano ao músculo cardíaco, qual das afirmativas a seguir é verdadeira?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Todo o ventrículo está despolarizado"
+   },
+   {
+    "id": "b",
+    "text": "Todo o ventrículo está despolarizado, exceto o músculo cardíaco lesado"
+   },
+   {
+    "id": "c",
+    "text": "Cerca da metade do ventrículo está despolarizada"
+   },
+   {
+    "id": "d",
+    "text": "Todo o ventrículo está repolarizado"
+   },
+   {
+    "id": "e",
+    "text": "Todo o ventrículo está repolarizado, exceto o músculo cardíaco lesado"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "Durante o intervalo TP em um paciente com ventrículo danificado, a única área despolarizada é o músculo danificado. Desse modo, o restante do ventrículo está repolarizado. No ponto J, todo o ventrículo está despolarizado em um paciente com dano ao músculo cardíaco ou com músculo cardíaco normal. A área do coração que está danificada não apresentará repolarização, porém permanecerá despolarizada o tempo todo.",
+  "reference": "Parte 3 (O coração), questão 51, p. 59 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-052",
+  "statement": "Um homem de 50 anos de idade é funcionário novato de uma empresa. O ECG anterior foi registrado durante um exame físico de rotina. Qual é o diagnóstico provável?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Hipertensão sistêmica crônica"
+   },
+   {
+    "id": "b",
+    "text": "Hipertensão pulmonar crônica"
+   },
+   {
+    "id": "c",
+    "text": "Bloqueio cardíaco de segundo grau"
+   },
+   {
+    "id": "d",
+    "text": "Taquicardia paroxística"
+   },
+   {
+    "id": "e",
+    "text": "Estenose da valva tricúspide"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Observe que, na figura a seguir, o complexo QRS tem deflexão positiva na derivação I e deflexão negativa na derivação III, o que indica que existe um desvio do eixo para a esquerda, que ocorre durante a hipertensão sistêmica crônica. A hipertensão pulmonar aumenta a massa ventricular no lado direito do coração, produzindo um desvio do eixo para a direita.",
+  "reference": "Parte 3 (O coração), questão 52, p. 59 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-053",
+  "statement": "Um homem de 30 anos de idade realizou um ECG no consultório de seu médico, porém os registros foram perdidos. O técnico de ECG lembrou de que o desvio QRS era grande e positivo na derivação aVF e 0 na derivação I. Qual é o eixo elétrico médio desse paciente no plano frontal?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "90 graus"
+   },
+   {
+    "id": "b",
+    "text": "60 graus"
+   },
+   {
+    "id": "c",
+    "text": "0 grau"
+   },
+   {
+    "id": "d",
+    "text": "–60 graus"
+   },
+   {
+    "id": "e",
+    "text": "–90 graus"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Como a deflexão nesse ECG é de 0 na derivação I, o eixo precisa estar a 90 graus afastado dessa derivação. Por conseguinte, o eixo elétrico médio deve ser de +90 graus ou –90 graus. Como a derivação aVF apresenta deflexão positiva, o eixo elétrico médio deve estar a +90 graus.",
+  "reference": "Parte 3 (O coração), questão 53, p. 60 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-054",
+  "statement": "Uma mulher de 60 anos de idade se cansa com facilidade. O ECG revelou um complexo QRS que é positivo na derivação aVF e negativo na derivação padrão I dos membros. Qual é a causa provável dessa condição?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Hipertensão arterial sistêmica"
+   },
+   {
+    "id": "b",
+    "text": "Hipertensão pulmonar"
+   },
+   {
+    "id": "c",
+    "text": "Estenose aórtica"
+   },
+   {
+    "id": "d",
+    "text": "Insuficiência aórtica"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "O ECG dessa paciente apresenta deflexão positiva em aVF e deflexão negativa na derivação I padrão dos membros. Desse modo, o eixo elétrico médio está entre 90 e 180 graus, o que é um desvio para a direita no eixo elétrico médio do ECG. A hipertensão arterial sistêmica, a estenose aórtica e a insuficiência aórtica provocam hipertrofia do ventrículo esquerdo e, portanto, deslocamento para a esquerda no eixo elétrico médio. A hipertensão pulmonar causa um deslocamento para a direita no eixo, sendo caracterizada por esse ECG.",
+  "reference": "Parte 3 (O coração), questão 54, p. 60 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-055",
+  "statement": "Um paciente de 65 anos de idade com sopro cardíaco apresenta eixo QRS médio de 120 graus, e o complexo QRS dura 0,18 segundo. Qual é o diagnóstico provável?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Estenose aórtica"
+   },
+   {
+    "id": "b",
+    "text": "Insuficiência aórtica"
+   },
+   {
+    "id": "c",
+    "text": "Insuficiência mitral"
+   },
+   {
+    "id": "d",
+    "text": "Bloqueio do ramo direito (BRD)"
+   },
+   {
+    "id": "e",
+    "text": "Bloqueio do ramo esquerdo (BRE)"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Um eixo QRS de 120 graus indica desvio para a direita. Como o complexo QRS dura 0,18 segundo, isso indica um bloqueio de condução. Assim, o diagnóstico que preenche essas características é de bloqueio do ramo direito (BRD).",
+  "reference": "Parte 3 (O coração), questão 55, p. 60 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-056",
+  "statement": "Uma mulher de 60 anos de idade chegou ao serviço de emergência do hospital com queixa de dor torácica. Com base no traçado do ECG mostrado anteriormente, qual é o diagnóstico mais provável? [Figura no livro, p. 60 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Infarto agudo anterior na base do coração"
+   },
+   {
+    "id": "b",
+    "text": "Infarto agudo anterior no ápice do coração"
+   },
+   {
+    "id": "c",
+    "text": "Infarto agudo posterior na base do coração"
+   },
+   {
+    "id": "d",
+    "text": "Infarto agudo posterior no ápice do coração"
+   },
+   {
+    "id": "e",
+    "text": "Hipertrofia ventricular direita"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Na figura a seguir, a corrente de lesão é traçada na parte inferior do gráfico. Essa não é uma plotagem das voltagens QRS, mas sim das voltagens de correntes de lesão, que são plotadas para as derivações II e III, ambas negativas; o vetor resultante é quase vertical. A extremidade negativa do vetor aponta para o local de origem da corrente de lesão, que está no ápice do ventrículo. A elevação do segmento TP acima do ponto J indica lesão posterior. Por conseguinte, o ECG é compatível com infarto agudo posterior no ápice do ventrículo.",
+  "reference": "Parte 3 (O coração), questão 56, p. 60 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-057",
+  "statement": "Um homem de 50 anos de idade tem apresentado síncopes ao longo de 2 semanas. Durante esses episódios, o ECG revelou frequência ventricular de 25 bpm e 100 ondas P/min. Depois de cerca de 30 segundos de desmaio, o ritmo sinusal normal retorna. Qual é o diagnóstico provável desse paciente?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Flutter atrial"
+   },
+   {
+    "id": "b",
+    "text": "BAV de primeiro grau"
+   },
+   {
+    "id": "c",
+    "text": "BAV de segundo grau"
+   },
+   {
+    "id": "d",
+    "text": "BAV de terceiro grau"
+   },
+   {
+    "id": "e",
+    "text": "Síndrome de Stokes-Adams"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "Esse paciente apresenta diferença de 100 na frequência atrial e de 25 na frequência ventricular. A frequência de 25 nos ventrículos indica um ritmo que se inicia nas fibras de Purkinje. O BAV está ocorrendo, porém, ele vem e vai, sendo somente preenchido pela síndrome de Stokes-Adams.",
+  "reference": "Parte 3 (O coração), questão 57, p. 60 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-058",
+  "statement": "Um homem de 80 anos de idade realizou um ECG no consultório médico, e o diagnóstico foi de fibrilação atrial. Qual das seguintes condições tem maior probabilidade de ser encontrada em um indivíduo com fibrilação atrial?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Fibrilação ventricular, que normalmente acompanha a fibrilação atrial"
+   },
+   {
+    "id": "b",
+    "text": "Ondas P de alta amplitude no ECG"
+   },
+   {
+    "id": "c",
+    "text": "Taxa irregular e rápida de contração ventricular"
+   },
+   {
+    "id": "d",
+    "text": "Onda “a” atrial normal"
+   },
+   {
+    "id": "e",
+    "text": "Volume atrial menor do que o normal"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Um indivíduo com fibrilação atrial apresenta frequência cardíaca rápida e irregular. As ondas P estão ausentes ou estão muito fracas. Os átrios exibem movimentos circulares e, com frequência, ocorre aumento do volume atrial, causando fibrilação atrial.",
+  "reference": "Parte 3 (O coração), questão 58, p. 61 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-059",
+  "statement": "Os movimentos circulares no ventrículo podem levar à fibrilação ventricular. Qual das seguintes condições no músculo ventricular aumentará a tendência aos movimentos circulares?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Diminuição do período refratário"
+   },
+   {
+    "id": "b",
+    "text": "Baixa concentração de potássio extracelular"
+   },
+   {
+    "id": "c",
+    "text": "Aumento do período refratário"
+   },
+   {
+    "id": "d",
+    "text": "Encurtamento da via de condução (diminuição do volume ventricular)"
+   },
+   {
+    "id": "e",
+    "text": "Aumento dos impulsos parassimpáticos para o coração"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Os movimentos circulares ocorrem no músculo ventricular, particularmente em indivíduos com coração dilatado ou com redução da velocidade de condução. A concentração elevada de potássio extracelular e a estimulação simpática, mas não a parassimpática, aumentam a tendência aos movimentos circulares. Um período refratário mais longo tende a impedir os movimentos circulares do coração, visto que, quando os impulsos viajam em torno do coração e em contato com a área do músculo ventricular que apresenta um período refratário mais longo, o potencial de ação é interrompido nesse ponto.",
+  "reference": "Parte 3 (O coração), questão 59, p. 61 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-060",
+  "statement": "Um homem de 50 anos de idade apresenta pressão arterial de 140/85 mmHg e pesa 90,7 kg. Ele relata que não está se sentindo bem. O ECG não tem ondas P, ele apresenta frequência cardíaca de 46 bpm e os complexos QRS ocorrem regularmente. Qual é a provável condição desse paciente?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "BAV de primeiro grau"
+   },
+   {
+    "id": "b",
+    "text": "BAV de segundo grau"
+   },
+   {
+    "id": "c",
+    "text": "BAV de terceiro grau"
+   },
+   {
+    "id": "d",
+    "text": "Bloqueio cardíaco sinoatrial"
+   },
+   {
+    "id": "e",
+    "text": "Bradicardia sinusal"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Quando um paciente não tem ondas P e apresenta frequência cardíaca baixa, é provável que o impulso que deixa o nó sinusal esteja totalmente bloqueado antes de entrar no músculo atrial, o que é denominado bloqueio sinoatrial. Os ventrículos adquirem um novo ritmo, que geralmente é iniciado no nó AV nesse ponto, resultando em uma frequência cardíaca de 40 a 60/min. Em contrapartida, durante a bradicardia sinusal, as ondas P ainda estão associadas a cada complexo QRS. Nos bloqueios cardíacos de primeiro, segundo e terceiro graus, as ondas P estão presentes em cada um desses casos, embora algumas não estejam associadas ao complexo QRS.",
+  "reference": "Parte 3 (O coração), questão 60, p. 61 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-061",
+  "statement": "O traçado do ECG a seguir foi obtido em um homem de 60 anos de idade com peso de 99,8 kg. A derivação II padrão é mostrada anteriormente. Qual é o diagnóstico? [Figura no livro, p. 61 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Ritmo nodal AV"
+   },
+   {
+    "id": "b",
+    "text": "BAV de primeiro grau"
+   },
+   {
+    "id": "c",
+    "text": "BAV de segundo grau"
+   },
+   {
+    "id": "d",
+    "text": "BAV de terceiro grau"
+   },
+   {
+    "id": "e",
+    "text": "Flutter atrial"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Por definição, o BAV de primeiro grau ocorre quando o intervalo PR excede o valor de 0,20 segundo, porém sem qualquer onda QRS faltante. Esse ECG mostra um bloqueio de primeiro grau. Na figura da pergunta, o intervalo PR é de cerca de 0,30 segundo, o que é consideravelmente prolongado. Entretanto, não há ondas QRS faltantes. Durante o BAV de segundo grau, as ondas QRS estão faltantes.",
+  "reference": "Parte 3 (O coração), questão 61, p. 61 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-062",
+  "statement": "Uma mulher de 35 anos de idade apresenta sensações incomuns no tórax após fumar. O traçado de seu ECG é mostrado anteriormente. Qual é o diagnóstico provável? [Figura no livro, p. 62 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Contração prematura que se origina no átrio"
+   },
+   {
+    "id": "b",
+    "text": "Contração prematura que se origina alto no nó AV"
+   },
+   {
+    "id": "c",
+    "text": "Contração prematura que se origina baixo no nó AV"
+   },
+   {
+    "id": "d",
+    "text": "Contração prematura que se origina no ápice do ventrículo"
+   },
+   {
+    "id": "e",
+    "text": "Contração prematura que se origina na base do ventrículo"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "Na figura a seguir, observe que as contrações ventriculares prematuras (CVP) apresentam uma onda QRS larga e alta no ECG. O eixo elétrico médio da contração prematura pode ser determinado por meio da plotagem desses grandes complexos QRS nas derivações padrão dos membros. A CVP origina-se na extremidade negativa do eixo elétrico médio resultante, que está na base do ventrículo. Observe que o QRS da CVP é mais largo e muito mais alto do que as ondas QRS normais nesse ECG.",
+  "reference": "Parte 3 (O coração), questão 62, p. 62 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-063",
+  "statement": "Um homem de 55 anos de idade apresentou o traçado do ECG a seguir, registrado no consultório de seu médico em um exame físico de rotina. Qual é o diagnóstico desse paciente? [Figura no livro, p. 62 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "ECG normal"
+   },
+   {
+    "id": "b",
+    "text": "Flutter atrial"
+   },
+   {
+    "id": "c",
+    "text": "Marca-passo juncional AV alto"
+   },
+   {
+    "id": "d",
+    "text": "Marca-passo juncional AV médio"
+   },
+   {
+    "id": "e",
+    "text": "Marca-passo juncional AV baixo"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Esse paciente apresenta flutter atrial, que se caracteriza por várias ondas P para cada complexo QRS. Esse ECG apresenta duas ondas P para cada QRS. Observe a frequência cardíaca rápida, característica do flutter atrial.",
+  "reference": "Parte 3 (O coração), questão 63, p. 62 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-064",
+  "statement": "Um homem de 55 anos de idade apresentou o traçado do ECG a seguir, registrado no consultório de seu médico em um exame físico de rotina. Qual é a frequência cardíaca ventricular dele em bpm? [Figura no livro, p. 62 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "37,5"
+   },
+   {
+    "id": "b",
+    "text": "60"
+   },
+   {
+    "id": "c",
+    "text": "75"
+   },
+   {
+    "id": "d",
+    "text": "100"
+   },
+   {
+    "id": "e",
+    "text": "150"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "A frequência ventricular média é de 150 bpm nesse ECG, que é típico de flutter atrial. Mais uma vez, observe que a frequência cardíaca é irregular, devido à incapacidade dos impulsos de passar rapidamente através do nó AV, em virtude de seu período refratário.",
+  "reference": "Parte 3 (O coração), questão 64, p. 62 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-065",
+  "statement": "Qual das afirmativas a seguir sobre a fibrilação ventricular (FV) está correta?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Os movimentos circulares (um mecanismo potencial de FV) dos átrios são conduzidos para os ventrículos e dali retornam"
+   },
+   {
+    "id": "b",
+    "text": "Um impulso potencial para os movimentos circulares (mecanismo potencial da FV) é um período refratário mais longo"
+   },
+   {
+    "id": "c",
+    "text": "Um impulso potencial para os movimentos circulares (mecanismo potencial da FV) é a redução da velocidade de condução"
+   },
+   {
+    "id": "d",
+    "text": "A FV habitualmente se reverte de modo espontâneo"
+   },
+   {
+    "id": "e",
+    "text": "Se a frequência cardíaca não for superior a 120 bpm, a FV não precisa ser tratada"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A redução da velocidade de condução constitui um importante impulso para reentrada/movimentos circulares e geração de fibrilação ventricular. Os movimentos circulares são múltiplos e originam-se no ventrículo, e não nos átrios, viajando para os ventrículos. Os movimentos circulares são facilitados por um período refratário mais curto. A fibrilação ventricular é uma emergência médica que sempre exige intervenção e que não sofre reversão espontânea.",
+  "reference": "Parte 3 (O coração), questão 65, p. 62 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-066",
+  "statement": "Qual das alternativas a seguir geralmente resultará em uma onda P invertida que ocorre depois do complexo QRS?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Contração prematura que se origina no átrio"
+   },
+   {
+    "id": "b",
+    "text": "Contração prematura que se origina alto na junção AV"
+   },
+   {
+    "id": "c",
+    "text": "Contração prematura que se origina no terço médio da junção AV"
+   },
+   {
+    "id": "d",
+    "text": "Contração prematura que se origina baixo na junção AV"
+   },
+   {
+    "id": "e",
+    "text": "Fibrilação atrial"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Ocorre uma onda P invertida em pacientes com contração prematura que se origina na junção AV. Se a onda P ocorrer depois do complexo QRS, a contração juncional começa baixa na junção AV. As contrações juncionais que se originam alto na junção AV apresentarão uma onda P que ocorre antes do QRS; de modo semelhante, a contração que se origina no meio da junção ocorre durante o QRS.",
+  "reference": "Parte 3 (O coração), questão 66, p. 63 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-067",
+  "statement": "Uma mulher de 65 anos de idade que sofreu infarto agudo do miocárdio há 10 dias retornou ao consultório do médico da família e relatou que sentia a sua frequência de pulso rápida. Com base no traçado do ECG anterior, qual é o diagnóstico provável dessa paciente? [Figura no livro, p. 63 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Síndrome de Stokes-Adams"
+   },
+   {
+    "id": "b",
+    "text": "Fibrilação atrial"
+   },
+   {
+    "id": "c",
+    "text": "Taquicardia nodal AV"
+   },
+   {
+    "id": "d",
+    "text": "Taquicardia atrial paroxística"
+   },
+   {
+    "id": "e",
+    "text": "Taquicardia ventricular paroxística"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "O termo paroxístico significa que a frequência cardíaca se torna abruptamente rápida (i. e., em paroxismos); o paroxismo começa subitamente e pode ter uma duração de alguns segundos, alguns minutos, algumas horas ou muito mais tempo. Em seguida, o paroxismo geralmente termina de maneira tão súbita quanto começou, e o marca-passo desloca-se de volta ao nó sinusal. O mecanismo pelo qual se acredita que esse fenômeno ocorre é via feedback de movimentos circulares reentrantes, que estabelece uma área de autorreexcitação repetida local. O ECG mostrado é de taquicardia ventricular paroxística. A origem nos ventrículos pode ser determinada devido às alterações no complexo QRS, que apresentam altas voltagens e aparecem muito diferentes em comparação com os complexos QRS normais precedentes. Isso é muito característico de uma região ventricular irritável.",
+  "reference": "Parte 3 (O coração), questão 67, p. 63 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-068",
+  "statement": "Um homem de 65 anos de idade teve o traçado do ECG anterior registrado durante o seu exame físico anual. Qual é o diagnóstico provável? [Figura no livro, p. 63 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Taquicardia atrial paroxística"
+   },
+   {
+    "id": "b",
+    "text": "BAV de primeiro grau"
+   },
+   {
+    "id": "c",
+    "text": "BAV de segundo grau"
+   },
+   {
+    "id": "d",
+    "text": "BAV de terceiro grau"
+   },
+   {
+    "id": "e",
+    "text": "Flutter atrial"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Observe, nesse ECG, que uma onda P precede cada um dos primeiros quatro complexos QRS. Depois disso, vemos uma onda P, porém com uma onda QRS faltante, o que caracteriza o BAV de segundo grau.",
+  "reference": "Parte 3 (O coração), questão 68, p. 63 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-069",
+  "statement": "Uma mulher de 60 anos de idade foi diagnosticada com fibrilação atrial. Qual das afirmativas a seguir descreve melhor essa condição?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A frequência de contração ventricular é de 140 bpm"
+   },
+   {
+    "id": "b",
+    "text": "As ondas P do ECG são pronunciadas"
+   },
+   {
+    "id": "c",
+    "text": "Ocorrem contrações ventriculares a intervalos regulares"
+   },
+   {
+    "id": "d",
+    "text": "As ondas QRS são mais pronunciadas do que o normal"
+   },
+   {
+    "id": "e",
+    "text": "Os átrios são menores do que o normal"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Uma pessoa com fibrilação atrial apresenta frequência cardíaca rápida e irregular. As ondas P estão ausentes ou estão muito fracas. Os átrios exibem movimentos circulares e, com frequência, estão muito aumentados, causando fibrilação atrial.",
+  "reference": "Parte 3 (O coração), questão 69, p. 63 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-070",
+  "statement": "O que ocorre após o choque elétrico do coração com uma corrente alternada de 60 ciclos?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Pressão arterial normal"
+   },
+   {
+    "id": "b",
+    "text": "Diminuição do período refratário ventricular"
+   },
+   {
+    "id": "c",
+    "text": "Aumento da velocidade de condução elétrica"
+   },
+   {
+    "id": "d",
+    "text": "Encurtamento da via de condução em torno do coração"
+   },
+   {
+    "id": "e",
+    "text": "Débito cardíaco normal"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Com frequência, a fibrilação ventricular ocorre em um coração exposto a uma corrente alternada de 60 ciclos. O aumento da velocidade de condução através do músculo cardíaco ou uma via de condução encurtada em torno do coração diminui a probabilidade de vias de reentrada. O encurtamento do período refratário ventricular aumenta a possibilidade de fibrilação. Por conseguinte, quando o estímulo elétrico viaja em torno do coração e alcança o músculo ventricular que foi mais uma vez estimulado inicialmente, o risco de fibrilação ventricular aumenta, visto que o músculo estará fora do período refratário.",
+  "reference": "Parte 3 (O coração), questão 70, p. 64 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-071",
+  "statement": "Um homem de 55 anos de foi diagnosticado com síndrome de Stokes-Adams. Dois minutos após a síndrome começar a causar bloqueio ativo do impulso cardíaco, qual das seguintes opções constitui o marca-passo do coração?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Nó sinusal"
+   },
+   {
+    "id": "b",
+    "text": "Nó AV"
+   },
+   {
+    "id": "c",
+    "text": "Fibras de Purkinje"
+   },
+   {
+    "id": "d",
+    "text": "Septo interatrial"
+   },
+   {
+    "id": "e",
+    "text": "Átrio esquerdo"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Durante um ataque da síndrome de Stokes-Adams, o BAV total começa subitamente, e a sua duração pode ser de alguns segundos ou até mesmo várias semanas. O novo marca-passo do coração está distal ao ponto de bloqueio, geralmente em alguma parte das fibras de Purkinje ou do feixe AV.",
+  "reference": "Parte 3 (O coração), questão 71, p. 64 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-072",
+  "statement": "A onda T representa a repolarização ventricular. Qual das afirmativas a seguir sobre a onda T e a repolarização está correta?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "O septo e o endocárdio são os últimos a se despolarizar e os primeiros a se repolarizar, resultando em uma onda T invertida em V6"
+   },
+   {
+    "id": "b",
+    "text": "As áreas repolarizadas terão, inicialmente, carga negativa; por conseguinte, ocorre um vetor final positivo, e aparece uma onda T plana (pontos em direção ao ápice)"
+   },
+   {
+    "id": "c",
+    "text": "Nos indivíduos saudáveis, a última área a se repolarizar situa-se próxima ao ápice, resultando em ondas T negativas em todas as derivações torácicas"
+   },
+   {
+    "id": "d",
+    "text": "A isquemia pode alterar a repolarização e induzir anormalidades T (p. ex., ondas T planas, mais altas, invertidas)"
+   },
+   {
+    "id": "e",
+    "text": "Os níveis de potássio normalmente estão entre 3,5 e 5,0 mEq/ ℓ . Valores mais elevados podem resultar em ondas T e intervalo PR mais curto"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Um dos primeiros sinais de isquemia cardíaca no ECG é o desenvolvimento de anormalidades de repolarização, refletidas por alterações na onda T. Essas alterações podem ocorrer sem mudanças no ponto J, segmentos ST. O septo e o endocárdio se despolarizam primeiro e se repolarizarão por último. As áreas repolarizadas apresentarão carga + e descreverão um vetor + para o ápice. A primeira área irá se repolarizar em direção ao ápice. Uma concentração elevada de potássio pode resultar em ondas T apiculadas com prolongamento do espaço PR.",
+  "reference": "Parte 3 (O coração), questão 72, p. 64 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-073",
+  "statement": "Um homem sofreu infarto agudo do miocárdio aos 55 anos de idade. Ele agora tem 63 anos. Utilize o traçado da derivação I padrão dos membros em seu ECG mostrado anteriormente para responder a esta pergunta. Qual é o diagnóstico atual desse paciente? [Figura no livro, p. 64 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Taquicardia sinusal"
+   },
+   {
+    "id": "b",
+    "text": "BAV de primeiro grau"
+   },
+   {
+    "id": "c",
+    "text": "BAV de segundo grau"
+   },
+   {
+    "id": "d",
+    "text": "Depressão do segmento ST"
+   },
+   {
+    "id": "e",
+    "text": "BAV de terceiro grau"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A relação entre as ondas P e os complexos QRS parecem ser normais, e não há batimentos ausentes. Por conseguinte, esse paciente apresenta ritmo sinusal, e não há nenhum bloqueio cardíaco. Ele tampouco apresenta depressão do segmento ST. Como as ondas P, QRS e T estão normais, essa condição consiste em taquicardia sinusal.",
+  "reference": "Parte 3 (O coração), questão 73, p. 64 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-074",
+  "statement": "Qual das afirmativas a seguir descreve melhor um paciente com contração atrial prematura?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "O pulso aferido da artéria radial imediatamente após a contração prematura será fraco"
+   },
+   {
+    "id": "b",
+    "text": "O volume sistólico imediatamente após a contração prematura será aumentado"
+   },
+   {
+    "id": "c",
+    "text": "A onda P nunca é vista"
+   },
+   {
+    "id": "d",
+    "text": "A probabilidade de ocorrência dessas contrações prematuras é reduzida em indivíduos com grande consumo de cafeína"
+   },
+   {
+    "id": "e",
+    "text": "Essa condição alonga o intervalo QRS"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "O batimento cardíaco imediatamente após uma contração atrial prematura é enfraquecido, visto que o período diastólico é muito curto nessa condição. Por conseguinte, o tempo de enchimento ventricular é muito curto, de modo que o volume sistólico diminui. Em geral, a onda P é visível nessa arritmia, a não ser que coincida com o complexo QRS. A probabilidade dessas contrações prematuras aumenta em indivíduos com irritação tóxica do coração e áreas isquêmicas locais.",
+  "reference": "Parte 3 (O coração), questão 74, p. 65 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-075",
+  "statement": "Se a origem do estímulo que provoca a taquicardia atrial paroxística estiver próxima ao nó AV, qual das afirmativas a seguir sobre a onda P na derivação I padrão dos membros é mais acurada?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A onda P irá se originar no nó sinusal"
+   },
+   {
+    "id": "b",
+    "text": "A onda P estará na posição vertical"
+   },
+   {
+    "id": "c",
+    "text": "A onda P será invertida"
+   },
+   {
+    "id": "d",
+    "text": "A onda P estará ausente"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Durante a taquicardia atrial paroxística, o impulso é iniciado por um foco ectópico em algum lugar nos átrios. Se o ponto de iniciação estiver próximo ao nó AV, o vetor responsável pela onda P desloca-se para trás, em direção ao nó sinusal, e, em seguida, para a frente, em direção aos ventrículos, ao mesmo tempo. Portanto, a onda P estará invertida.",
+  "reference": "Parte 3 (O coração), questão 75, p. 65 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Condução e ritmo cardíaco",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-076",
+  "statement": "Um homem de 45 anos de idade apresentou o ECG acima em seu exame anual. Qual é o diagnóstico provável?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Taquicardia atrial paroxística"
+   },
+   {
+    "id": "b",
+    "text": "BAV de primeiro grau"
+   },
+   {
+    "id": "c",
+    "text": "BAV de segundo grau"
+   },
+   {
+    "id": "d",
+    "text": "Taquicardia ventricular paroxística"
+   },
+   {
+    "id": "e",
+    "text": "Flutter atrial"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Esse ECG apresenta características de taquicardia atrial paroxística, o que significa que a taquicardia pode vir e ir em momentos aleatórios. A forma básica do complexo QRS e a sua magnitude praticamente são inalteradas em relação aos complexos QRS normais, o que elimina a possibilidade de taquicardia ventricular paroxística. Esse ECG não é característico de flutter atrial, visto que há apenas uma onda P para cada complexo QRS.",
+  "reference": "Parte 3 (O coração), questão 76, p. 65 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-077",
+  "statement": "Qual das seguintes características descreve as contrações ventriculares prematuras (CVP)?1",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "O complexo QRS é de duração mais curta"
+   },
+   {
+    "id": "b",
+    "text": "P está sempre presente"
+   },
+   {
+    "id": "c",
+    "text": "T mostra polaridade oposta ao QRS"
+   },
+   {
+    "id": "d",
+    "text": "Aparecem apenas em indivíduos saudáveis"
+   },
+   {
+    "id": "e",
+    "text": "O impulso da CVP sempre viaja para trás nos átrios e para a frente nos ventrículos"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Nas CVP, o complexo QRS é prolongado, visto que o impulso é conduzido através do músculo, que tem condução lenta, e a voltagem do QRS é alta, visto que um lado despolariza antes do outro. Como consequência, a onda T é invertida, visto que a condução lenta faz a área cardíaca que primeiro se despolariza também ser a primeira e se repolarizar (corrompendo a ordem natural da onda despolarizante ao longo do miocárdio). As ondas P estão ausentes, as CVPs podem se desenvolver em indivíduos com coração saudável, mas também em condições patológicas, e o impulso não viaja para trás em direção aos átrios e, em seguida, para a frente.",
+  "reference": "Parte 3 (O coração), questão 77, p. 65 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-078",
+  "statement": "Qual das seguintes alternativas é uma característica do bloqueio sinoatrial?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Cessação da onda P normal"
+   },
+   {
+    "id": "b",
+    "text": "Intervalo PR prolongado, porém fixo"
+   },
+   {
+    "id": "c",
+    "text": "Aumento do intervalo PR e, em seguida, batimento faltante"
+   },
+   {
+    "id": "d",
+    "text": "Intervalo PR longo e fixo e, em seguida, batimento faltante"
+   },
+   {
+    "id": "e",
+    "text": "Pausa compensatória completa"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Em raros casos, ocorre bloqueio dos impulsos do nó sinusal. Isso causa a cessação das ondas P, e um novo marca-passo assume a geração e a condução do impulso. Em geral, a próxima região do coração com a frequência de descarga mais rápida é o nó AV. As alternativas B a C constituem características dos BAV. Uma pausa compensatória completa é uma característica das CVPs.",
+  "reference": "Parte 3 (O coração), questão 78, p. 65 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p03-079",
+  "statement": "Um homem de 67 anos de idade com histórico de hipertensão apresenta um ECG que mostra ausência de ondas P, frequência cardíaca irregular (86 a 112 bpm), eixo elétrico de +20 e QRS de 0,12 segundo. Quais são a interpretação mais provável do ECG e o diagnóstico?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "BAV de primeiro grau e bloqueio do ramo direito"
+   },
+   {
+    "id": "b",
+    "text": "Taquicardia atrial paroxística e isquemia ventricular esquerda"
+   },
+   {
+    "id": "c",
+    "text": "Flutter atrial e hipertrofia ventricular esquerda"
+   },
+   {
+    "id": "d",
+    "text": "Fibrilação atrial e bloqueio do ramo esquerdo"
+   },
+   {
+    "id": "e",
+    "text": "Fibrilação atrial e hipertrofia ventricular esquerda"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "A ausência de onda P e uma frequência cardíaca totalmente irregular sugerem fibrilação atrial, e não flutter (padrão em dente de serra, frequência cardíaca não totalmente irregular), taquicardia atrial (presença de ondas P, que podem apresentar forma alterada, frequência cardíaca irregular) ou BAV de primeiro grau (presença de ondas P e prolongamento do espaço PR). O desvio do eixo para a esquerda e o QRS dentro de limites normais (limite superior) sugerem hipertrofia ventricular esquerda, no contexto de um histórico de hipertensão arterial. Não há bloqueio do ramo esquerdo ou direito, visto que a duração do QRS é normal.",
+  "reference": "Parte 3 (O coração), questão 79, p. 65 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Eletrocardiograma",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ }
+]

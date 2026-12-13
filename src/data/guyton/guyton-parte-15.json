@@ -1,0 +1,382 @@
+[
+ {
+  "id": "guyton-p15-001",
+  "statement": "Um ciclista do Tour de France apresenta os seguintes valores em condições de repouso: Consumo de oxigênio = 250 mℓ O2/min Concentração de hemoglobina = 15 g Hg/dℓ Pressão arterial parcial de oxigênio (PO2) = 100 mmHg Saturação venosa mista = 75% Quando pratica exercício, ele apresenta os seguintes valores: Consumo de oxigênio = 3.000 mℓ O2/min Concentração de hemoglobina = 15 g/dℓ PO2 arterial = 100 mmHg Saturação venosa mista = 15% Qual é o aumento absoluto do débito cardíaco com o exercício?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "5 ℓ/min"
+   },
+   {
+    "id": "b",
+    "text": "15 ℓ/min"
+   },
+   {
+    "id": "c",
+    "text": "25 ℓ/min"
+   },
+   {
+    "id": "d",
+    "text": "30 ℓ/min"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Em repouso: Conteúdo arterial (Ca) = 15 × 1,34 = 20 mℓ O2/100 mℓ de sangue com 100% de saturação Conteúdo venoso (Cv) = 20 × 0,75 = 15 mℓ O2/100 mℓ de sangue Diferença arteriovenosa de O2 = 5 mℓ O2/100 mℓ de sangue Resposta: VO2 = Q (mℓ/min) (Ca – Cv) 250 mℓ O2/min = Q (5 mℓ O2/100 mℓ de sangue) Q = 250 mℓ O2/min ÷ 5 mℓ O2/100 mℓ de sangue Q = 5,0 ℓ/min Durante o exercício: Conteúdo arterial (Ca) = 15 × 1,34 = 20 mℓ O2/100 mℓ de sangue Conteúdo venoso (Cv) = 20 × 0,25 = 5 mℓ O2/100 mℓ de sangue Diferença arteriovenosa de O2 = 15 mℓ O2/100 mℓ de sangue Resposta: VO2 = Q (mℓ/min) (Ca – Cv) 3.000 mℓ O2/min = Q (15 mℓ O2/100 mℓ de sangue) Q = 3.000 mℓ O2/min ÷ 15 mℓ O2/100 mℓ de sangue Q = 20 ℓ/min O aumento em VO2 é de 20 ℓ/min − 5 ℓ/min = 15 ℓ/min.",
+  "reference": "Parte 15 (Fisiologia do exercício), questão 1, p. 411 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Fisiologia do exercício",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p15-002",
+  "statement": "Uma estudante universitária está participando confortavelmente de uma corrida de 10 km. Com 8 km de corrida qual dos seguintes conjuntos de valores descreve melhor a composição do sangue dessa estudante?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "PO2 arterial: ↑; PCO2 arterial: ↑; PO2 venosa mista: ↓"
+   },
+   {
+    "id": "b",
+    "text": "PO2 arterial: ↑; PCO2 arterial: ↑; PO2 venosa mista: ↔"
+   },
+   {
+    "id": "c",
+    "text": "PO2 arterial: ↑; PCO2 arterial: ↓; PO2 venosa mista: ↔"
+   },
+   {
+    "id": "d",
+    "text": "PO2 arterial: ↑; PCO2 arterial: ↔; PO2 venosa mista: ↓"
+   },
+   {
+    "id": "e",
+    "text": "PO2 arterial: ↑; PCO2 arterial: ↔; PO2 venosa mista: ↑"
+   },
+   {
+    "id": "f",
+    "text": "PO2 arterial: ↔; PCO2 arterial: ↔; PO2 venosa mista: ↔"
+   },
+   {
+    "id": "g",
+    "text": "PO2 arterial: ↓; PCO2 arterial: ↑; PO2 venosa mista: ↓"
+   },
+   {
+    "id": "h",
+    "text": "PO2 arterial: ↓; PCO2 arterial: ↓; PO2 venosa mista: ↓"
+   },
+   {
+    "id": "i",
+    "text": "PO2 arterial: ↓; PCO2 arterial: ↑; PO2 venosa mista: ↔"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Com o exercício, ocorre o aumento da PO2 arterial devido à melhor ventilação/perfusão. A PCO2 arterial pode estar normal ou levemente diminuída. Com o aumento da taxa metabólica, a PO2 venosa diminuirá.",
+  "reference": "Parte 15 (Fisiologia do exercício), questão 2, p. 411 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Fisiologia do exercício",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p15-003",
+  "statement": "Qual das afirmativas a seguir sobre a respiração durante o exercício é mais precisa?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "O consumo máximo de oxigênio de um corredor de maratona do sexo masculino é menor do que o de um homem médio sem treinamento"
+   },
+   {
+    "id": "b",
+    "text": "O consumo máximo de oxigênio pode ser aumentado em cerca de 100% pelo treinamento"
+   },
+   {
+    "id": "c",
+    "text": "A capacidade máxima de difusão do oxigênio de um corredor de maratona do sexo masculino é muito maior do que a de um homem médio sem treinamento"
+   },
+   {
+    "id": "d",
+    "text": "Os níveis sanguíneos de oxigênio e de dióxido de carbono são anormais durante o exercício"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Durante o exercício, o consumo máximo de oxigênio de um corredor de maratona do sexo masculino é muito maior que o de um homem médio não treinado. Entretanto, o treinamento atlético aumenta o consumo máximo de oxigênio em apenas cerca de 10%. Portanto, o consumo máximo de oxigênio em maratonistas provavelmente é, em parte, geneticamente determinado. Esses corredores também apresentam um grande aumento na capacidade máxima de difusão do oxigênio, e seus níveis sanguíneos de oxigênio e de dióxido de carbono permanecem relativamente normais durante o exercício.",
+  "reference": "Parte 15 (Fisiologia do exercício), questão 3, p. 411 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Fisiologia do exercício",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p15-004",
+  "statement": "Atletas olímpicos que correm maratonas ou que praticam esqui cross-country apresentam débitos cardíacos máximos muito mais elevados do que os não atletas. Qual das afirmativas a seguir sobre os corações desses atletas, quando comparados com os de não atletas, está correta?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "O volume sistólico dos atletas olímpicos é cerca de 5% maior em repouso"
+   },
+   {
+    "id": "b",
+    "text": "O aumento percentual da frequência cardíaca durante o exercício máximo é muito maior em atletas olímpicos"
+   },
+   {
+    "id": "c",
+    "text": "O débito cardíaco máximo é apenas 3 a 4% maior nos atletas olímpicos"
+   },
+   {
+    "id": "d",
+    "text": "A frequência cardíaca em repouso em atletas olímpicos é significativamente mais alta"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Ao comparar atletas olímpicos e indivíduos não atletas, existem várias diferenças nas respostas cardíacas. O volume sistólico é muito mais alto em repouso no atleta olímpico, ao passo que a frequência cardíaca é muito mais baixa. A frequência cardíaca pode aumentar cerca de 270% em um atleta olímpico durante o exercício máximo, o que constitui uma porcentagem muito maior do que a que ocorre no indivíduo não atleta. Além disso, o aumento máximo no débito cardíaco é aproximadamente 30% maior no atleta olímpico.",
+  "reference": "Parte 15 (Fisiologia do exercício), questão 4, p. 412 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Fisiologia do exercício",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p15-005",
+  "statement": "Nos atletas que utilizam androgênios para aumentar o seu desempenho, qual das alternativas a seguir tem maior probabilidade de ocorrer?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Diminuição das lipoproteínas de alta densidade no sangue"
+   },
+   {
+    "id": "b",
+    "text": "Diminuição das lipoproteínas de baixa densidade no sangue"
+   },
+   {
+    "id": "c",
+    "text": "Aumento da função testicular"
+   },
+   {
+    "id": "d",
+    "text": "Incidência diminuída de hipertensão"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "O uso de hormônios sexuais masculinos (androgênios) ou de esteroides anabolizantes sintéticos para aumentar a força muscular pode aumentar o desempenho atlético em algumas condições, porém pode ter efeitos adversos sobre o corpo. Os esteroides anabolizantes aumentam o risco de dano cardiovascular, visto que eles aumentam a prevalência da hipertensão, diminuem as lipoproteínas de alta densidade do sangue e aumentam as lipoproteínas de baixa densidade. Todos esses fatores promovem infarto agudo do miocárdio e acidente vascular encefálico. Essas substâncias androgênicas também diminuem a função testicular, o que reduz a formação de espermatozoides e a própria produção de testosterona natural pelo corpo.",
+  "reference": "Parte 15 (Fisiologia do exercício), questão 5, p. 412 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Fisiologia do exercício",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p15-006",
+  "statement": "Uma pessoa treina regularmente para corridas de 10 km, porém, com frequência, não consegue avançar além do meio do percurso. Qual é a limitação fisiológica que impede essa pessoa de melhorar?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Capacidade limitada de aumentar a ventilação pulmonar"
+   },
+   {
+    "id": "b",
+    "text": "Capacidade limitada de utilizar o oxigênio fornecido ao tecido"
+   },
+   {
+    "id": "c",
+    "text": "Capacidade limitada de aumentar o débito cardíaco"
+   },
+   {
+    "id": "d",
+    "text": "Capacidade limitada de dissipar o calor gerado com o exercício"
+   },
+   {
+    "id": "e",
+    "text": "Capacidade limitada de converter a glicose em trifosfato de adenosina (ATP)"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A ventilação pulmonar não representa uma limitação, visto que as pessoas normalmente hiperventilam durante o exercício, e ocorrem alterações mínimas na gasometria arterial. Os músculos utilizam o oxigênio fornecido. A limitação consiste no fornecimento de oxigênio e nutrientes ao músculo, causada pela limitação do aumento no débito cardíaco. O aumento do débito cardíaco aumenta o desempenho do exercício aeróbico. Em condições de calor, a dissipação de calor pode limitar o desempenho no exercício. Os músculos têm uma limitação mínima ou nenhuma limitação na conversão da glicose em ATP.",
+  "reference": "Parte 15 (Fisiologia do exercício), questão 6, p. 412 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Fisiologia do exercício",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p15-007",
+  "statement": "Se a força muscular é aumentada com treinamento de resistência, qual das seguintes condições tem maior probabilidade de ocorrer?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Diminuição do número de miofibrilas"
+   },
+   {
+    "id": "b",
+    "text": "Aumento das enzimas mitocondriais"
+   },
+   {
+    "id": "c",
+    "text": "Diminuição dos componentes do sistema dos fosfagênios"
+   },
+   {
+    "id": "d",
+    "text": "Diminuição dos triglicerídios armazenados"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Durante o treinamento de resistência, os músculos que se contraem com pelo menos 50% da força máxima, durante pelo menos 3 vezes/semana, apresentam um aumento ótimo da força muscular. Esse aumento provoca hipertrofia muscular, e ocorrem várias alterações, como aumento do número de miofibrilas e aumento de até 120% das enzimas mitocondriais. Pode ocorrer um aumento de até 60 a 80% nos componentes do sistema metabólico dos fosfagênios e de até 50% no glicogênio armazenado. Além disso, pode ocorrer um aumento de até 75 a 100% dos triglicerídios armazenados.",
+  "reference": "Parte 15 (Fisiologia do exercício), questão 7, p. 412 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Fisiologia do exercício",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p15-008",
+  "statement": "Qual das seguintes mudanças normalmente ocorre durante o exercício em níveis aeróbicos?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Aumento da PCO2 arterial"
+   },
+   {
+    "id": "b",
+    "text": "Aumento da PO2 alveolar"
+   },
+   {
+    "id": "c",
+    "text": "Aumento do gradiente alveoloarterial de PO2"
+   },
+   {
+    "id": "d",
+    "text": "Diminuição do gradiente alveoloarterial de PO2"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Durante o exercício em níveis aeróbicos, ocorre o aumento da respiração para manter a PO2 alveolar normal, talvez um discreto aumento. Não há aumento da PCO2 arterial. Com uma ventilação normal, não deve haver redução no gradiente alveoloarterial de PO2, o que realmente diminuiria a difusão de oxigênio dos alvéolos para o sangue. Na presença de PO2 venosa diminuída, haverá aumento do gradiente alveoloarterial de PO2.",
+  "reference": "Parte 15 (Fisiologia do exercício), questão 8, p. 412 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Fisiologia do exercício",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p15-009",
+  "statement": "Um homem de 40 anos de idade está realizando um teste de consumo máximo de oxigênio. Ele está há 45 s realizando esse teste de 15 min. Quais dos seguintes resultados descrevem melhor a composição sanguínea desse homem?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "PO2 arterial: ↓; PCO2 arterial: ↔; PO2 venosa mista: ↓"
+   },
+   {
+    "id": "b",
+    "text": "PO2 arterial: ↓; PCO2 arterial: ↑; PO2 venosa mista: ↓"
+   },
+   {
+    "id": "c",
+    "text": "PO2 arterial: ↑; PCO2 arterial: ↑; PO2 venosa mista: ↑"
+   },
+   {
+    "id": "d",
+    "text": "PO2 arterial: ↑; PCO2 arterial: ↓; PO2 venosa mista: ↑"
+   },
+   {
+    "id": "e",
+    "text": "PO2 arterial: ↑; PCO2 arterial: ↑; PO2 venosa mista: ↔"
+   },
+   {
+    "id": "f",
+    "text": "PO2 arterial: ↑; PCO2 arterial: ↓; PO2 venosa mista: ↓"
+   },
+   {
+    "id": "g",
+    "text": "PO2 arterial: ↑; PCO2 arterial: ↔; PO2 venosa mista: ↑"
+   },
+   {
+    "id": "h",
+    "text": "PO2 arterial: ↓; PCO2 arterial: ↓; PO2 venosa mista: ↓"
+   }
+  ],
+  "correctChoiceId": "f",
+  "explanation": "A PO2 arterial aumentará, devido ao melhor equilíbrio V/Q. A PCO2 arterial estará normal ou diminuída. A PO2 venosa mista diminuirá.",
+  "reference": "Parte 15 (Fisiologia do exercício), questão 9, p. 412 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Fisiologia do exercício",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p15-010",
+  "statement": "Qual das seguintes respostas fisiológicas ao exercício agudo não ocorre normalmente?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Diminuição do fluxo sanguíneo para o osso e o trato gastrointestinal"
+   },
+   {
+    "id": "b",
+    "text": "Aumento do débito cardíaco"
+   },
+   {
+    "id": "c",
+    "text": "Aumento da ventilação minuto"
+   },
+   {
+    "id": "d",
+    "text": "Diminuição da estimulação simpática"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Durante o exercício, há o aumento do fluxo sanguíneo para os músculos e a diminuição do fluxo san-guíneo para os tecidos não essenciais. Isso é obtido por meio do aumento da estimulação simpática. Também ocorre aumento do débito cardíaco, da ventilação e da contratilidade cardíaca. Resposta da Pergunta 5 Resposta da Pergunta 7 Resposta da Pergunta 20 Pergunta 8 Perguntas 32 e 33 Pergunta 56 Pergunta 58 Pergunta 73 Resposta da Pergunta 7 Pergunta 30 Pergunta 31 Perguntas 37 e 38 Pergunta 52 Pergunta 53 Pergunta 54 Pergunta 56 Resposta da Pergunta 35 Resposta da Pergunta 60 Resposta da Pergunta 71 Resposta da Pergunta 73 Resposta da Figura 6 Pergunta 14 Resposta da Pergunta 41 Perguntas 29 a 31 Resposta da Pergunta 13 Perguntas 7 a 9 Pergunta 44",
+  "reference": "Parte 15 (Fisiologia do exercício), questão 10, p. 413 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Fisiologia do exercício",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ }
+]

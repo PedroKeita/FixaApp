@@ -1,0 +1,2138 @@
+[
+ {
+  "id": "guyton-p09-001",
+  "statement": "Um conjunto de neurônios pré-sinápticos inerva os dendritos de um neurônio pós-sináptico. Então, os potenciais pós-sinápticos são transferidos dos dendritos para o corpo celular (soma) do neurônio pós-sináptico por meio de qual dos seguintes processos?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Potencial de ação"
+   },
+   {
+    "id": "b",
+    "text": "Transporte ativo"
+   },
+   {
+    "id": "c",
+    "text": "Descarga capacitiva"
+   },
+   {
+    "id": "d",
+    "text": "Difusão"
+   },
+   {
+    "id": "e",
+    "text": "Condução eletrotônica"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "A maioria dos dendritos não consegue transmitir potenciais de ação, visto que as suas membranas têm relativamente poucos canais de sódio dependentes de voltagem e seus limiares de excitação são muito altos para que ocorram potenciais de ação. Contudo, eles transmitem uma corrente eletrotônica1 ao longo dos dendritos até o corpo celular (soma). A transmissão dessa corrente indica a disseminação direta de corrente elétrica por meio de condução iônica nos líquidos dos dendritos, porém sem a geração de potenciais de ação.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 1, p. 235 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: princípios gerais e sensorial",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-002",
+  "statement": "Uma substância transmissora liberada de um neurônio pré-sináptico faz o potencial de membrana de um neurônio pós-sináptico passar de –60 milivolts para –62 milivolts. Qual das alternativas a seguir descreve melhor essa mudança no potencial de membrana (em milivolts)?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Potencial pós-sináptico excitatório = +2"
+   },
+   {
+    "id": "b",
+    "text": "Potencial pós-sináptico excitatório = –2"
+   },
+   {
+    "id": "c",
+    "text": "Potencial pós-sináptico inibitório = +2"
+   },
+   {
+    "id": "d",
+    "text": "Potencial pós-sináptico inibitório = –2"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A diminuição do potencial de membrana para um valor mais negativo é denominada potencial pós-sináptico inibitório (PPSI). Como o potencial de repouso da membrana é de –60 milivolts e o potencial final da membrana é de –62 milivolts, o PPSI é de –2 milivolts. Os PPSIs são sempre negativos. Os potenciais pós-sinápticos excitatórios (PPSEs) são sempre positivos, visto que ocorre aumento do potencial de membrana para um valor menos negativo.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 2, p. 235 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sinapses e neurotransmissores",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-003",
+  "statement": "Todos os seguintes neurotransmissores são liberados de vesículas sinápticas, EXCETO um. Qual é a EXCEÇÃO?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Acetilcolina"
+   },
+   {
+    "id": "b",
+    "text": "Glutamato"
+   },
+   {
+    "id": "c",
+    "text": "Glicina"
+   },
+   {
+    "id": "d",
+    "text": "Óxido nítrico"
+   },
+   {
+    "id": "e",
+    "text": "Noradrenalina"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Em virtude de se tratar de um gás, o óxido nítrico é diferente das outras pequenas moléculas transmissoras quanto ao seu mecanismo de formação no terminal pré-sináptico e às suas ações sobre o neurônio pós-sináptico. Ele não é pré-formado nem armazenado em vesículas no terminal pré-sináptico, como ocorre com outros transmissores. Em vez disso, ele é sintetizado quase instantaneamente quando necessário e, em seguida, difunde-se para fora dos terminais pré-sinápticos em questão de segundos, em vez de ser liberado em vesículas sinápticas.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 3, p. 235 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sinapses e neurotransmissores",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-004",
+  "statement": "Qual das alternativas a seguir constitui o principal neurotransmissor inibitório na medula espinhal?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Acetilcolina"
+   },
+   {
+    "id": "b",
+    "text": "Glutamato"
+   },
+   {
+    "id": "c",
+    "text": "Glicina"
+   },
+   {
+    "id": "d",
+    "text": "Histamina"
+   },
+   {
+    "id": "e",
+    "text": "Noradrenalina"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A glicina é um neurotransmissor inibitório secretado principalmente em sinapses na medula espinhal. Quando os receptores de glicina são ativados, os íons cloreto entram no neurônio por meio de receptores ionotrópicos, desencadeando um potencial pós-sináptico inibitório.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 4, p. 235 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sinapses e neurotransmissores",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-005",
+  "statement": "Qual das alternativas a seguir descreve melhor o tipo de circuito neural mostrado?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Circuito convergente"
+   },
+   {
+    "id": "b",
+    "text": "Circuito divergente"
+   },
+   {
+    "id": "c",
+    "text": "Circuito inibitório"
+   },
+   {
+    "id": "d",
+    "text": "Circuito reverberatório"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Um dos circuitos do sistema nervoso mais importantes é o circuito reverberatório, ou oscilatório. Os circuitos reverberatórios são causados por feedback positivo dentro do circuito neuronal, que excita novamente o sinal aferente do mesmo circuito. Em consequência, uma vez estimulado, o circuito pode disparar repetidamente por um longo período. O circuito reverberatório mais simples envolve um único neurônio mostrado. Nesse caso, o neurônio eferente envia uma fibra nervosa colateral aos seus próprios dendritos ou ao corpo celular para reestimular a si próprio.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 5, p. 235 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: princípios gerais e sensorial",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-006",
+  "statement": "Qual das alternativas a seguir descreve melhor o principal transmissor inibitório no cérebro?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Acetilcolina"
+   },
+   {
+    "id": "b",
+    "text": "Ácido gama-aminobutírico (GABA)"
+   },
+   {
+    "id": "c",
+    "text": "Noradrenalina"
+   },
+   {
+    "id": "d",
+    "text": "Glutamato"
+   },
+   {
+    "id": "e",
+    "text": "Serotonina"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "O ácido gama-aminobutírico (GABA) é secretado por terminais nervosos na medula espinhal, no cerebelo, nos núcleos da base e em muitas áreas do córtex. O GABA é um neurotransmissor inibitório, visto que bloqueia ou inibe certos sinais cerebrais e diminui a atividade do sistema nervoso.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 6, p. 236 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sinapses e neurotransmissores",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-007",
+  "statement": "Os potenciais pós-sinápticos inibitórios (PPSI) são mais provavelmente causados pela abertura de qual dos seguintes tipos de canais de membrana?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Canais de cálcio dependentes de ligante"
+   },
+   {
+    "id": "b",
+    "text": "Canais de potássio dependentes de ligante"
+   },
+   {
+    "id": "c",
+    "text": "Canais de sódio dependentes de ligante"
+   },
+   {
+    "id": "d",
+    "text": "Canais de cálcio dependentes de voltagem"
+   },
+   {
+    "id": "e",
+    "text": "Canais de potássio dependentes de voltagem"
+   },
+   {
+    "id": "f",
+    "text": "Canais de sódio dependentes de voltagem"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Os potenciais pós-sinápticos tanto excitatórios quanto inibitórios são causados por transmissores químicos (ligantes) liberados a partir de neurônios pré-sinápticos, que se ligam a receptores dependentes de ligantes; isso elimina as alternativas D a F. A abertura dos canais de cálcio ou de sódio faz o potencial de membrana se aproximar mais dos potenciais de equilíbrio dos íons, que são positivos para ambos os íons, de modo que a abertura dos canais de sódio ou de cálcio deve causar um PPSE. O aumento da condutância para os canais de potássio (i. e., abertura dos canais de potássio) faria o potencial de membrana se aproximar mais do potencial de equilíbrio do potássio, que geralmente é de cerca de –94 mV. Por conseguinte, a abertura dos canais de potássio causa um PPSI.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 7, p. 236 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sinapses e neurotransmissores",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-008",
+  "statement": "A fadiga da transmissão sináptica pode resultar de todas as alternativas, EXCETO uma. Qual é a EXCEÇÃO?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Concentrações anormais de íons"
+   },
+   {
+    "id": "b",
+    "text": "Potenciais eletrotônicos diminuídos"
+   },
+   {
+    "id": "c",
+    "text": "Inativação dos receptores"
+   },
+   {
+    "id": "d",
+    "text": "Depleção dos transmissores"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Quando as sinapses excitatórias são repetidamente estimuladas em uma taxa rápida, o número de disparos pelo neurônio pós-sináptico é, a princípio, muito grande, porém a taxa de disparo torna-se progressivamente menor nos sucessivos milissegundos ou segundos. Esse fenômeno é denominado fadiga da transmissão sináptica. O mecanismo da fadiga consiste principalmente em exaustão ou exaustão parcial dos estoques de substância transmissora dos terminais pré-sinápticos. Os terminais excitatórios de muitos neurônios podem armazenar transmissores excitatórios suficientes para causar apenas cerca de 10.000 potenciais de ação, de modo que os transmissores podem se esgotar em apenas alguns segundos a poucos minutos da estimulação rápida. Parte do processo de fadiga provavelmente também resulta de dois outros fatores: (1) inativação progressiva de muitos dos receptores de membrana pós-sinápticos; e (2) desenvolvimento lento de concentrações anormais de íons. Os potenciais eletrotônicos diminuídos (alternativa B) podem ser o resultado da fadiga, mas não a causa dela.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 8, p. 236 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sinapses e neurotransmissores",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-009",
+  "statement": "A dor referida resulta de uma mistura de fibras nociceptivas viscerais e cutâneas em qual das seguintes estruturas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Sistema anterolateral"
+   },
+   {
+    "id": "b",
+    "text": "Coluna dorsal da medula espinhal"
+   },
+   {
+    "id": "c",
+    "text": "Substância cinzenta periaquedutal do mesencéfalo"
+   },
+   {
+    "id": "d",
+    "text": "Córtex somatossensorial primário"
+   },
+   {
+    "id": "e",
+    "text": "Núcleos da rafe"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Com frequência, a dor sentida por uma pessoa em determinada parte do corpo está bastante distante do tecido causador da dor. Esse fenômeno é denominado dor referida. Por exemplo, a dor em um dos órgãos viscerais geralmente é referida para uma área da superfície do corpo. Ocorre dor referida quando as fibras nociceptivas viscerais são estimuladas e conduzidas através de pelo menos alguns dos mesmos neurônios que conduzem sinais de dor da pele; isso faz a pessoa ter a sensação de que a dor se origina da pele. A mistura de fibras nociceptivas viscerais e cutâneas ocorre na coluna dorsal da medula espinhal.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 9, p. 236 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Dor e temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-010",
+  "statement": "Qual das alternativas a seguir pode melhorar o limiar de discriminação de dois pontos nas pontas dos dedos das mãos de um ser humano típico?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Inibição lateral"
+   },
+   {
+    "id": "b",
+    "text": "Potencial de ação"
+   },
+   {
+    "id": "c",
+    "text": "Resolução espacial"
+   },
+   {
+    "id": "d",
+    "text": "Dor"
+   },
+   {
+    "id": "e",
+    "text": "Lesão"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Um método comumente utilizado para testar a discriminação tátil consiste em determinar a denominada capacidade discriminatória entre dois pontos de uma pessoa. Nesse teste, duas agulhas são levemente pressionadas contra a pele ao mesmo tempo, e a pessoa determina se sentiu um ou dois pontos de estímulo. Nas extremidades dos dedos das mãos, a pessoa normalmente consegue distinguir dois pontos separados, mesmo quando as agulhas estão próximas entre si, a uma distância de 1 a 2 mm. A capacidade de distinguir dois pontos de estimulação é fortemente influenciada pela inibição lateral. A excitação de praticamente todas as vias sensoriais dá origem a sinais inibitórios laterais; esses sinais propagam-se para os lados do sinal excitatório e inibem os neurônios adjacentes. A inibição lateral é importante porque ela bloqueia a disseminação lateral dos sinais excitatórios e, portanto, aumenta o grau de contraste no padrão sensorial percebido no córtex cerebral.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 10, p. 236 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: princípios gerais e sensorial",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-011",
+  "statement": "Qual das alternativas a seguir descreve melhor um distúrbio do nervo trigêmeo que leva à dor facial paroxística desencadeada por toque ou frio?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Síndrome de Brown-Séquard"
+   },
+   {
+    "id": "b",
+    "text": "Hiperalgesia"
+   },
+   {
+    "id": "c",
+    "text": "Tique doloroso"
+   },
+   {
+    "id": "d",
+    "text": "Heminegligência"
+   },
+   {
+    "id": "e",
+    "text": "Astereognosia"
+   },
+   {
+    "id": "f",
+    "text": "Agrafestesia"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Em certas ocasiões, ocorre um tipo de dor lancinante ou perfurante em algumas pessoas em um lado da face, na área de distribuição sensorial (ou parte da área) do quinto ou do nono nervo craniano; esse fenômeno é denominado tique doloroso (também chamado de neuralgia do trigêmeo ou neuralgia do glossofaríngeo). A dor lembra choques elétricos súbitos (i. e., paroxísticos) e pode aparecer por apenas alguns segundos por vez ou de maneira quase contínua. Com frequência, ela é provocada por áreas de gatilho extremamente sensíveis na superfície da face, na boca ou na garganta – quase sempre por um estímulo mecanoceptivo, como toque ou frio, em vez de por um estímulo doloroso.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 11, p. 236 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Dor e temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-012",
+  "statement": "Uma mulher de 32 anos de idade se envolveu em um acidente automobilístico e sofreu lesão da coluna em C5, com transecção da metade esquerda da medula espinhal. Em que lado da paciente você espera haver ausência de sensação de dor e temperatura?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Lado esquerdo"
+   },
+   {
+    "id": "b",
+    "text": "Lado direito"
+   },
+   {
+    "id": "c",
+    "text": "Nenhum dos lados"
+   },
+   {
+    "id": "d",
+    "text": "Ambos os lados"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "As fibras nervosas que transmitem as sensações de dor e temperatura entram na medula espinhal e terminam nos colunas dorsais; aqui, elas excitam os neurônios de segunda ordem, que dão origem a fibras longas que, imediatamente, cruzam para o lado oposto da medula através da comissura anterior, dirigindo-se, em seguida, para cima, passando para o cérebro nas colunas anterolaterais. Assim, o lado esquerdo da medula espinhal transmite informações de dor do lado direito do corpo.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 12, p. 237 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Dor e temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-013",
+  "statement": "A hiperventilação tem maior probabilidade de exercer qual dos seguintes efeitos sobre um neurônio típico no sistema nervoso central?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Diminuição da atividade neuronal"
+   },
+   {
+    "id": "b",
+    "text": "Aumento da atividade neuronal"
+   },
+   {
+    "id": "c",
+    "text": "Aumento do retardo sináptico"
+   },
+   {
+    "id": "d",
+    "text": "Diminuição do retardo sináptico"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Os neurônios são, em sua maioria, altamente responsivos a mudanças no pH dos líquidos intersticiais circundantes. Em geral, a alcalose (causada por hiperventilação) aumenta acentuadamente a excitabilidade neuronal. Por exemplo, a elevação do pH do sangue arterial do valor normal de 7,4 para 7,8 a 8,0 frequentemente provoca crises epilépticas cerebrais, devido à excitabilidade aumentada de alguns dos neurônios cerebrais ou de todos eles. Em contrapartida, a acidose deprime acentuadamente a atividade neuronal; uma queda do pH de 7,4 para um valor abaixo de 7,0 geralmente provoca um estado comatoso. Por exemplo, no diabetes melito descompensado (cetoacidose diabética) ou na acidose urêmica, ocorre quase sempre desenvolvimento de coma.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 13, p. 237 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: princípios gerais e sensorial",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-014",
+  "statement": "Todos os seguintes fatores contribuem para o retardo sináptico, EXCETO um. Qual é a EXCEÇÃO?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Ação do receptor para aumentar a condutância do sódio"
+   },
+   {
+    "id": "b",
+    "text": "Ação do transmissor sobre o receptor de membrana"
+   },
+   {
+    "id": "c",
+    "text": "Difusão do transmissor para a membrana pós-sináptica"
+   },
+   {
+    "id": "d",
+    "text": "Difusão de sódio para fora para causar um potencial pós-sináptico excitatório (PPSE)"
+   },
+   {
+    "id": "e",
+    "text": "Descarga do transmissor do terminal pré-sináptico"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O aumento da condutância da membrana para o sódio leva à difusão de sódio para dentro, causando um PPSE, e não à difusão para fora. A abertura dos canais de sódio na membrana permite o movimento de íons sódio ao longo do gradiente eletroquímico do sódio, que é direcionado do líquido extracelular para o líquido intracelular.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 14, p. 237 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: princípios gerais e sensorial",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-015",
+  "statement": "A amplificação de sinal pode ser obtida por meio de qual dos seguintes grupos neuronais?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Divergência no mesmo trato"
+   },
+   {
+    "id": "b",
+    "text": "Convergência de múltiplas fontes"
+   },
+   {
+    "id": "c",
+    "text": "Inibição lateral"
+   },
+   {
+    "id": "d",
+    "text": "Circuito reverberatório"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A amplificação da divergência indica simplesmente que um sinal aferente se propaga para um número crescente de neurônios à medida que passa por ordens sucessivas de neurônios em seu trajeto. Esse tipo de divergência é característico da via corticoespinhal, que controla os músculos esqueléticos, em que uma única grande célula piramidal no córtex motor é capaz de excitar até 10 mil fibras musculares em condições altamente facilitadas.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 15, p. 237 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: princípios gerais e sensorial",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-016",
+  "statement": "Qual dos íons a seguir apresenta maior força motriz eletroquímica em um neurônio típico com potencial de repouso da membrana de –65 milivolts?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Cloreto"
+   },
+   {
+    "id": "b",
+    "text": "Potássio"
+   },
+   {
+    "id": "c",
+    "text": "Sódio"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A força motriz eletroquímica (VFM) para determinado íon pode ser calculada da seguinte forma: VFM = Vm – Veq, em que Vm é o potencial de membrana e Veq é o potencial de equilíbrio do íon. Um valor positivo indica fluxo do íon para fora da célula, ao passo que um valor negativo indica fluxo do íon para dentro. O potencial de equilíbrio típico para o sódio (calculado utilizando-se a equação de Nernst) é de +62 milivolts, de modo que a força motriz eletroquímica para o sódio é de –65 – 62 = –127 milivolts. Ou seja, uma força de 127 milivolts procura impulsionar o sódio para dentro da célula. O potencial de equilíbrio para o potássio é de cerca de –86 milivolts, ao passo que o do cloreto é de –70 milivolts; por conseguinte, a força motriz eletroquímica para esses dois íons é de +21 e +5 milivolts, respectivamente (ambos os íons tendem a ser conduzidos para fora da célula).",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 16, p. 237 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: princípios gerais e sensorial",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-017",
+  "statement": "Uma menina de 10 anos de idade com febre está hiperventilando. Qual das alternativas a seguir tem maior probabilidade de ocorrer nessa menina?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Somente diminuição da oxigenação do cérebro"
+   },
+   {
+    "id": "b",
+    "text": "Diminuição da oxigenação do cérebro e aumento da atividade neuronal"
+   },
+   {
+    "id": "c",
+    "text": "Somente diminuição da atividade neuronal"
+   },
+   {
+    "id": "d",
+    "text": "Somente aumento da oxigenação do cérebro"
+   },
+   {
+    "id": "e",
+    "text": "Aumento da oxigenação do cérebro e diminuição da atividade neuronal"
+   },
+   {
+    "id": "f",
+    "text": "Somente aumento da atividade neuronal"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A hiperventilação diminui a pressão parcial de dióxido de carbono do sangue, o que leva ao aumento do pH dos tecidos corporais, incluindo o cérebro. A alcalinidade aumenta a atividade neuronal no cérebro. O dióxido de carbono também tem o poderoso efeito de aumentar o fluxo sanguíneo cerebral; assim, a hiperventilação pode levar à diminuição do fluxo sanguíneo cerebral, com diminuição subsequente da oxigenação do cérebro.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 17, p. 237 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: princípios gerais e sensorial",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-018",
+  "statement": "Os receptores de dor na pele são normalmente classificados como:",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Terminações nervosas encapsuladas"
+   },
+   {
+    "id": "b",
+    "text": "Uma única classe de receptores morfologicamente especializados"
+   },
+   {
+    "id": "c",
+    "text": "O mesmo tipo de receptor que detecta o sentido de posição"
+   },
+   {
+    "id": "d",
+    "text": "Terminações nervosas livres"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Os receptores de dor na pele são terminações nervosas livres.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 18, p. 237 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Dor e temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-019",
+  "statement": "Qual das seguintes estruturas descreve melhor um receptor tátil de extremidade expandida encontrado na derme da pele com pelos que é especializado na detecção de sensação de tato continuamente aplicada?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Terminações nervosas livres"
+   },
+   {
+    "id": "b",
+    "text": "Disco de Merkel"
+   },
+   {
+    "id": "c",
+    "text": "Corpúsculo de Pacini"
+   },
+   {
+    "id": "d",
+    "text": "Terminações de Ruffini"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Os discos de Merkel são encontrados na derme da pele com pelos e sinalizam um toque contínuo.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 19, p. 238 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sensação somática",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-020",
+  "statement": "A liberação de neurotransmissores em uma sinapse química no sistema nervoso central depende de qual dos seguintes mecanismos?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Síntese de acetilcolinesterase"
+   },
+   {
+    "id": "b",
+    "text": "Hiperpolarização do terminal sináptico"
+   },
+   {
+    "id": "c",
+    "text": "Abertura dos canais de cálcio dependentes de ligante"
+   },
+   {
+    "id": "d",
+    "text": "Influxo de cálcio para dentro do terminal pré-sináptico"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A liberação do neurotransmissor depende do influxo de cálcio através dos canais dependentes de voltagem. Quando esse influxo ocorre, as vesículas sinápticas se fundem com a membrana pré-sináptica e liberam o agente transmissor na fenda sináptica.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 20, p. 238 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sinapses e neurotransmissores",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-021",
+  "statement": "Uma substância transmissora liberada de um neurônio pré-sináptico ativa um sistema de proteína G de segundo mensageiro no neurônio pós-sináptico. Qual das seguintes respostas pós-sinápticas à substância transmissora NÃO é um resultado possível?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Ativação do monofosfato de adenosina cíclico (AMPc)"
+   },
+   {
+    "id": "b",
+    "text": "Ativação do monofosfato de guanosina cíclico (GMPc)"
+   },
+   {
+    "id": "c",
+    "text": "Ativação da transcrição gênica"
+   },
+   {
+    "id": "d",
+    "text": "Fechamento de um canal iônico"
+   },
+   {
+    "id": "e",
+    "text": "Abertura de um canal iônico"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O denominado sistema de segundo mensageiro pode ser ativado por uma substância transmissora liberada por um neurônio inicial, causando, a princípio, a liberação de uma proteína G no interior do citoplasma do segundo neurônio. Não se sabe se a ativação das proteínas G pelo neurotransmissor pode causar o fechamento de um canal iônico. As proteínas G podem ativar canais iônicos dependentes de proteína G para o sódio e o potássio, bem como a transcrição gênica, o AMPc e o GMPc. As proteínas G também podem ativar as enzimas intracelulares, que desempenham uma variedade de diferentes funções.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 21, p. 238 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sinapses e neurotransmissores",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-022",
+  "statement": "Um homem de 75 anos de idade sofreu uma lesão lombar que provocou dor crônica intensa. O médico prescreve medicamentos sedativos à base de benzodiazepínico para ajudá-lo a dormir. Qual das alternativas a seguir descreve melhor a razão pela qual esse homem tem dificuldade para dormir sem medicação?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Depressão da amígdala"
+   },
+   {
+    "id": "b",
+    "text": "Depressão da formação reticular"
+   },
+   {
+    "id": "c",
+    "text": "Excitação da amígdala"
+   },
+   {
+    "id": "d",
+    "text": "Excitação da formação reticular"
+   },
+   {
+    "id": "e",
+    "text": "Perda das sensações somáticas"
+   },
+   {
+    "id": "f",
+    "text": "Perda das sensações viscerais"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Os indivíduos que apresentam dor crônica intensa têm dificuldade para dormir, visto que a via ascendente da dor fornece um estímulo aferente excitatório para elementos da formação reticular que constituem o sistema reticular ativador ascendente; esse sistema mantém o estado alerta de vigília. Acredita-se que a função global da amígdala seja fazer a resposta comportamental do indivíduo ser apropriada para cada ocasião; ela não desempenha um importante papel no estabelecimento do estado de vigília. A perda das sensações viscerais ou das sensações somáticas provavelmente ajudaria o homem a dormir.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 22, p. 238 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Dor e temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-023",
+  "statement": "Uma menina de 13 anos de idade com epilepsia consulta um médico para realizar exames. O médico utiliza o eletroencefalograma (EEG) para examinar as ondas cerebrais dela durante várias atividades. Qual das alternativas a seguir tem maior probabilidade de estimular o aumento de atividade cerebral nessa menina?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Hiperventilação"
+   },
+   {
+    "id": "b",
+    "text": "Hipoventilação"
+   },
+   {
+    "id": "c",
+    "text": "Hiperventilação associada a luzes intermitentes"
+   },
+   {
+    "id": "d",
+    "text": "Hipoventilação associada a luzes intermitentes"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A hiperventilação associada a luzes intermitentes às vezes pode iniciar uma crise epiléptica no indivíduo suscetível que esteja mal medicado. A exposição a luzes intermitentes de modo isolado ativa neurônios no córtex occipital, o que algumas vezes pode levar ao aumento da atividade elétrica em todo o cérebro. A hiperventilação forçada (respirações longas e profundas) diminui os níveis de dióxido de carbono no sangue, causando alcalose no cérebro; esse método de ativação é comumente utilizado para aumentar a atividade cerebral durante a eletroencefalografia.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 23, p. 238 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: princípios gerais e sensorial",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-024",
+  "statement": "Qual das alternativas a seguir descreve melhor o conceito de especificidade das fibras nervosas sensitivas que transmitem apenas uma modalidade de sensação?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Princípio de codificação de frequência"
+   },
+   {
+    "id": "b",
+    "text": "Conceito de energia nervosa específica"
+   },
+   {
+    "id": "c",
+    "text": "Princípio de singularidade"
+   },
+   {
+    "id": "d",
+    "text": "Princípio da linha rotulada"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A associação de uma modalidade sensorial com um tipo de fibra nervosa constitui a base do princípio da via rotulada.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 24, p. 238 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sensação somática",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-025",
+  "statement": "Qual das seguintes estruturas é um receptor encapsulado situado profundamente na pele por todo o corpo, bem como nas camadas fasciais, onde detecta a deformação na pele (pressão) e o movimento através da superfície (vibração)?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Corpúsculo de Pacini"
+   },
+   {
+    "id": "b",
+    "text": "Corpúsculo de Meissner"
+   },
+   {
+    "id": "c",
+    "text": "Terminações nervosas livres"
+   },
+   {
+    "id": "d",
+    "text": "Terminações de Ruffini"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Os corpúsculos de Pacini detectam a pressão e o movimento através da superfície da pele e são receptores encapsulados de localização profunda na pele de todo o corpo.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 25, p. 239 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Receptores sensoriais",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-026",
+  "statement": "A ação excitatória ou inibitória de um neurotransmissor é determinada por qual das seguintes características?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Pela função de seu receptor pós-sináptico"
+   },
+   {
+    "id": "b",
+    "text": "Pela sua composição molecular"
+   },
+   {
+    "id": "c",
+    "text": "Pela forma da vesícula sináptica em que está contido"
+   },
+   {
+    "id": "d",
+    "text": "Pela distância entre as membranas pré e pós-sinápticas"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A função de um agente transmissor depende exclusivamente do receptor pós-sináptico ao qual ele se liga.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 26, p. 239 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sinapses e neurotransmissores",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-027",
+  "statement": "Um neurocirurgião de 54 anos de idade pega um bisturi, o que ativa numerosos receptores sensoriais na mão dele. A ocorrência de aumento em qual das alternativas a seguir descreve melhor a base para a transdução dos estímulos sensoriais em impulsos nervosos?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Ativação da proteína G"
+   },
+   {
+    "id": "b",
+    "text": "Diminuição da permeabilidade a íons"
+   },
+   {
+    "id": "c",
+    "text": "Diminuição da liberação do transmissor"
+   },
+   {
+    "id": "d",
+    "text": "Aumento da permeabilidade a íons"
+   },
+   {
+    "id": "e",
+    "text": "Aumento da liberação do transmissor"
+   },
+   {
+    "id": "f",
+    "text": "Inibição da proteína G"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Praticamente todos os estímulos mecânicos provocam o aumento da permeabilidade aos íons (geralmente ao sódio) nos mecanorreceptores. Se o potencial de membrana do mecanorreceptor alcançar um valor limiar crítico, um potencial de ação é iniciado. O sistema de segundo mensageiro associado à proteína G está normalmente envolvido na excitação ou na inibição neuronal pós-sináptica prolongada; a transdução nos mecanorreceptores é rápida e transitória. Não ocorre liberação de transmissor no nível do mecanorreceptor; entretanto, se um mecanorreceptor for ativado, os impulsos nervosos aferentes estimulam a liberação do transmissor no terminal do neurônio no sistema nervoso central.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 27, p. 239 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sensação somática",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-028",
+  "statement": "Em um experimento de fisiologia, um microeletrodo de vidro é inserido em um corpúsculo de Pacini para registrar os potenciais receptores durante diferentes níveis de estimulação (de 0 a 100%). O aumento da força do estímulo de 10% do máximo para 30% do máximo produz um aumento de 40% na amplitude do potencial receptor. Um aumento do potencial de estímulo de 70% do máximo para 90% do máximo tem maior probabilidade de causar qual dos seguintes aumentos na amplitude do potencial receptor?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "10%"
+   },
+   {
+    "id": "b",
+    "text": "40%"
+   },
+   {
+    "id": "c",
+    "text": "60%"
+   },
+   {
+    "id": "d",
+    "text": "80%"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A amplitude do potencial receptor do corpúsculo de Pacini aumenta acentuadamente com o aumento escalonado da intensidade do estímulo em níveis mais baixos da força do estímulo e em menor grau com o aumento semelhante em níveis mais elevados da força do estímulo, conforme mostrado na figura. Essa relação entre a força do estímulo e a amplitude do potencial do receptor permite que os corpúsculos de Pacini sejam capazes de distinguir pequenas mudanças na força do estímulo em baixos níveis de estimulação e, ainda assim, responder a mudanças na força do estímulo quando a intensidade de estimulação for alta.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 28, p. 239 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Receptores sensoriais",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-029",
+  "statement": "Os interneurônios que utilizam o neurotransmissor encefalina para inibir sinais de dor aferentes têm maior probabilidade de serem encontrados em qual das seguintes regiões do sistema nervoso central?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Coluna dorsal da medula espinhal"
+   },
+   {
+    "id": "b",
+    "text": "Giro pós-central"
+   },
+   {
+    "id": "c",
+    "text": "Giro pré-central"
+   },
+   {
+    "id": "d",
+    "text": "Fibra tipo A-d"
+   },
+   {
+    "id": "e",
+    "text": "Fibra tipo C"
+   },
+   {
+    "id": "f",
+    "text": "Coluna anterior da medula espinhal"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Os interneurônios na coluna dorsal da medula espinhal utilizam a encefalina como substância transmissora, a qual inibe efetivamente a transmissão da dor proveniente dos tecidos do corpo. O córtex somatossensorial está localizado no giro pós-central, ao passo que o córtex motor primário está localizado no giro pré-central; acredita-se que nenhum deles utilize a encefalina para inibir a transmissão da dor. As fibras mielínicas tipo A-d e as fibras amielínicas tipo C não são interneurônios. Fisicamente, os interneurônios são neurônios curtos que formam uma conexão entre outros neurônios, que geralmente estão próximos. Eles são diferenciados dos neurônios de projeção, que se projetam para regiões mais distantes do cérebro e da medula espinhal.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 29, p. 239 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Dor e temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-030",
+  "statement": "Qual dos seguintes sistemas transmite a informação somatossensorial com o grau mais elevado de fidelidade temporal e espacial?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Sistema anterolateral"
+   },
+   {
+    "id": "b",
+    "text": "Sistema coluna dorsal-lemnisco medial"
+   },
+   {
+    "id": "c",
+    "text": "Sistema corticoespinhal"
+   },
+   {
+    "id": "d",
+    "text": "Sistema espinocerebelar"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A fidelidade temporal e espacial é aumentada no sistema coluna dorsal-lemnisco medial, em comparação com o sistema anterolateral.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 30, p. 239 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sensação somática",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-031",
+  "statement": "Em qual dos seguintes sistemas a via cruza a comissura branca anterior da medula espinhal dentro de alguns segmentos de entrada e, em seguida, segue para o tálamo contralateral, em relação ao lado do corpo a partir do qual o sinal se originou?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Sistema anterolateral"
+   },
+   {
+    "id": "b",
+    "text": "Sistema coluna dorsal-lemnisco medial"
+   },
+   {
+    "id": "c",
+    "text": "Sistema corticoespinhal"
+   },
+   {
+    "id": "d",
+    "text": "Sistema espinocerebelar"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "As fibras do sistema anterolateral cruzam na comissura branca anterior em alguns segmentos de sua entrada, antes de ascender para o lado contralateral. Os sinais ascendentes no sistema coluna dorsal-lemnisco medial não cruzam até alcançar os núcleos da coluna dorsal no bulbo.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 31, p. 240 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sensação somática",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-032",
+  "statement": "Em qual das seguintes regiões os neurônios liberam serotonina como neurotransmissor?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Área cinzenta periaquedutal"
+   },
+   {
+    "id": "b",
+    "text": "Interneurônios da medula espinhal"
+   },
+   {
+    "id": "c",
+    "text": "Área periventricular"
+   },
+   {
+    "id": "d",
+    "text": "Núcleo magno da rafe"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Os neurônios do núcleo magno da rafe liberam serotonina em suas terminações nervosas. No sistema de supressão da dor endógena, a terminação desses neurônios está localizada na medula espinhal, em interneurônios, que, por sua vez, liberam encefalina e bloqueiam os sinais de entrada das fibras nociceptivas.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 32, p. 240 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sinapses e neurotransmissores",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-033",
+  "statement": "Qual dos seguintes sistemas transmite informações sobre a sensação de tato altamente localizada e a sensação de posição do corpo (proprioceptiva)?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Anterolateral"
+   },
+   {
+    "id": "b",
+    "text": "Coluna dorsal-lemnisco medial"
+   },
+   {
+    "id": "c",
+    "text": "Corticoespinhal"
+   },
+   {
+    "id": "d",
+    "text": "Espinocerebelar"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "As sensações de tato altamente localizadas e de posição do corpo são conduzidas no sistema coluna dorsal-lemnisco medial.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 33, p. 240 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sensação somática",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-034",
+  "statement": "Em qual das seguintes estruturas são encontrados os corpos celulares de primeira ordem (aferentes primários) do sistema coluna dorsal-lemnisco medial?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Coluna dorsal da medula espinhal"
+   },
+   {
+    "id": "b",
+    "text": "Coluna ventral da medula espinhal"
+   },
+   {
+    "id": "c",
+    "text": "Gânglios da raiz posterior"
+   },
+   {
+    "id": "d",
+    "text": "Núcleo cuneiforme"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Os corpos celulares dos neurônios aferentes primários são encontrados no gânglio da raiz posterior.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 34, p. 240 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sensação somática",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-035",
+  "statement": "Que tipo de estrutura conduz os axônios do núcleo grácil até o hipotálamo?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Fascículo grácil"
+   },
+   {
+    "id": "b",
+    "text": "Fascículo lemniscal"
+   },
+   {
+    "id": "c",
+    "text": "Trato espinotalâmico lateral"
+   },
+   {
+    "id": "d",
+    "text": "Lemnisco medial"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O lemnisco medial conduz os axônios dos núcleos grácil e cuneiforme para o tálamo.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 35, p. 240 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sensação somática",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-036",
+  "statement": "Um menino de 12 anos de idade corta o dedo com um canivete e imediatamente aplica pressão sobre a área lesionada com a outra mão para aliviar parcialmente a dor. A inibição dos sinais de dor pela estimulação tátil da pele é mediada por qual dos seguintes tipos de neurônios aferentes dos mecanorreceptores?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A tipo α"
+   },
+   {
+    "id": "b",
+    "text": "A tipo b"
+   },
+   {
+    "id": "c",
+    "text": "A tipo d"
+   },
+   {
+    "id": "d",
+    "text": "Tipo C"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A estimulação das fibras tipo A-b dos receptores táteis periféricos pode diminuir a transmissão dos sinais de dor por um tipo de inibição lateral; esse processo é mediado por interneurônios inibitórios na coluna dorsal da medula espinhal. Os neurônios tipo A-α projetam-se para os músculos esqueléticos, causando a sua contração. As fibras tipo A-d e as fibras tipo C conduzem sinais de dor para a coluna dorsal da medula espinhal.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 36, p. 240 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Dor e temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-037",
+  "statement": "Um grupo de neurônios pré-sinápticos inerva os dendritos de um neurônio pós-sináptico. Os sinais elétricos são transferidos dos dendritos para o corpo celular (soma) do neurônio pós-sináptico por qual dos seguintes processos?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Potencial de ação"
+   },
+   {
+    "id": "b",
+    "text": "Transporte ativo"
+   },
+   {
+    "id": "c",
+    "text": "Descarga capacitiva"
+   },
+   {
+    "id": "d",
+    "text": "Difusão"
+   },
+   {
+    "id": "e",
+    "text": "Condução eletrotônica"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "A transmissão de sinais elétricos nos dendritos ocorre por condução eletrotônica. Os dendritos têm poucos canais de sódio dependentes de voltagem, o que torna impossível a geração de potenciais de ação nessa porção de um neurônio típico. Um neurônio pode ser considerado um tipo de capacitor que descarrega durante um potencial de ação, porém esse processo ocorre no axônio, e não nos dendritos. A condução eletrotônica não ocorre por difusão nem por transporte ativo.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 37, p. 240 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: princípios gerais e sensorial",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-038",
+  "statement": "Qual das seguintes estruturas conduz os axônios dos neurônios no núcleo ventral posterolateral do tálamo para o córtex somatossensorial primário?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Lemnisco medial"
+   },
+   {
+    "id": "b",
+    "text": "Cápsula externa"
+   },
+   {
+    "id": "c",
+    "text": "Cápsula interna"
+   },
+   {
+    "id": "d",
+    "text": "Cápsula extrema"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A cápsula interna conduz os axônios do núcleo ventral posterolateral do tálamo para o córtex somatossensorial primário.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 38, p. 241 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sensação somática",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-039",
+  "statement": "Qual das alternativas a seguir é uma característica dos eventos que ocorrem em uma sinapse excitatória?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Ocorre efluxo maciço de cálcio a partir do terminal pré-sináptico"
+   },
+   {
+    "id": "b",
+    "text": "As vesículas sinápticas ligam-se à membrana pós-sináptica"
+   },
+   {
+    "id": "c",
+    "text": "Os canais de potássio dependentes de voltagem são fechados"
+   },
+   {
+    "id": "d",
+    "text": "Os canais dependentes de ligante são abertos para permitir a entrada de sódio no neurônio pós-sináptico"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Os canais dependentes de ligante abrem-se e permitem a entrada de sódio. Essa entrada é acompanhada por influxo de cálcio, ligação das vesículas sinápticas à membrana pré-sináptica e mudanças elétricas na membrana pós-sináptica.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 39, p. 241 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sinapses e neurotransmissores",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-040",
+  "statement": "Qual é a área do cérebro cuja estimulação pode modular a sensação de dor?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Complexo olivar superior"
+   },
+   {
+    "id": "b",
+    "text": "Locus ceruleus"
+   },
+   {
+    "id": "c",
+    "text": "Substância cinzenta periaquedutal"
+   },
+   {
+    "id": "d",
+    "text": "Amígdala"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A substância cinzenta periaquedutal (também chamada de grísea periaquedutal) do mesencéfalo contém neurônios que contribuem para o sistema descendente da supressão da dor.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 40, p. 241 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Dor e temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-041",
+  "statement": "Qual é a parte do corpo que está representada superior e medialmente no giro pós-central?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Membro superior"
+   },
+   {
+    "id": "b",
+    "text": "Membro inferior"
+   },
+   {
+    "id": "c",
+    "text": "Abdome"
+   },
+   {
+    "id": "d",
+    "text": "Genitália"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A representação dos membros inferiores é encontrada nas porções superior e medial do giro pós-central.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 41, p. 241 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: princípios gerais e sensorial",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-042",
+  "statement": "Qual das alternativas a seguir constitui um grupo de neurônios na via de supressão da dor que utiliza a encefalina como neurotransmissor?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Giro pós-central"
+   },
+   {
+    "id": "b",
+    "text": "Núcleo magno da rafe"
+   },
+   {
+    "id": "c",
+    "text": "Substância cinzenta periaquedutal"
+   },
+   {
+    "id": "d",
+    "text": "Fibras sensitivas tipo A-b"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Os neurônios na área da substância cinzenta periaquedutal utilizam a encefalina como agente neurotransmissor.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 42, p. 241 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sinapses e neurotransmissores",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-043",
+  "statement": "Um homem de 19 anos de idade sofreu um acidente automobilístico que destruiu todas as vias nervosas na metade direita da sua medula espinhal, no nível de C2. Qual das seguintes funções está mais provavelmente perdida na mão direita desse paciente?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Tato grosseiro (protopático) e sensação de dor"
+   },
+   {
+    "id": "b",
+    "text": "Tato grosseiro e sensação de temperatura"
+   },
+   {
+    "id": "c",
+    "text": "Função motora e sensação de temperatura"
+   },
+   {
+    "id": "d",
+    "text": "Função motora e sensação de vibração"
+   },
+   {
+    "id": "e",
+    "text": "Sensação de vibração e tato grosseiro"
+   },
+   {
+    "id": "f",
+    "text": "Sensação de vibração e sensação de dor"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A maior parte dos neurônios motores cruza para o lado contralateral na decussação das pirâmides do bulbo, que é proximal à área danificada. Os estímulos sensoriais finos (sentido de vibração, tato fino, propriocepção e discriminação de dois pontos) transmitidos no sistema coluna dorsal-lemnisco medial cruzam para o lado contralateral do bulbo. Por conseguinte, tanto a função motora quanto a sensação de vibração estão perdidas no mesmo lado (ipsilateral) da lesão da medula espinhal.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 43, p. 241 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sensação somática",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-044",
+  "statement": "Um homem de 19 anos de idade sofreu um acidente automobilístico que destruiu todas as vias nervosas na metade direita da sua medula espinhal, no nível de C2. Qual das seguintes funções tem maior probabilidade de estar perdida na mão esquerda desse paciente?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Tato protopático e sensação de dor"
+   },
+   {
+    "id": "b",
+    "text": "Tato protopático e sensação de vibração"
+   },
+   {
+    "id": "c",
+    "text": "Função motora e sensação de temperatura"
+   },
+   {
+    "id": "d",
+    "text": "Função motora e sensação de vibração"
+   },
+   {
+    "id": "e",
+    "text": "Sensação de vibração e sensação de dor"
+   },
+   {
+    "id": "f",
+    "text": "Sensação de vibração e tato protopático"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "O tato protopático (grosseiro), as sensações de dor e as sensações de temperatura seguem o seu trajeto pela via anterolateral da medula espinhal; os neurônios aferentes dos órgãos receptores decussam na medula espinhal, próximo ao ponto de entrada. Por conseguinte, ocorre perda dessas sensações no lado oposto da lesão.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 44, p. 242 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sensação somática",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-045",
+  "statement": "O grau mais elevado de localização da dor provém de qual das seguintes opções?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Estimulação simultânea de terminações nervosas livres e fibras táteis"
+   },
+   {
+    "id": "b",
+    "text": "Estimulação de terminações nervosas livres pela bradicinina"
+   },
+   {
+    "id": "c",
+    "text": "Fibras nervosas que seguem o seu trajeto até o tálamo através do trato paleoespinotalâmico"
+   },
+   {
+    "id": "d",
+    "text": "Estimulação das fibras do tipo A-d"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Em geral, a sensação de dor é mal localizada. Todavia, quando um receptor tátil e um receptor de dor são estimulados simultaneamente, a sensação de dor é localizada com maior acurácia.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 45, p. 242 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Dor e temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-046",
+  "statement": "Acredita-se que a facilitação pós-tetânica seja o resultado de qual dos seguintes mecanismos?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Abertura dos canais de sódio dependentes de voltagem"
+   },
+   {
+    "id": "b",
+    "text": "Abertura dos canais de potássio dependentes de ligante"
+   },
+   {
+    "id": "c",
+    "text": "Acúmulo de cálcio no terminal pré-sináptico"
+   },
+   {
+    "id": "d",
+    "text": "Condução eletrotônica"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A facilitação pós-tetânica é o fenômeno neuronal em que um neurônio é excitado com mais facilidade depois de um breve período de atividade. Acredita-se que esse fenômeno ocorra devido ao acúmulo de cálcio na membrana pré-sináptica, causado pela atividade neuronal prévia. Os impulsos neuronais subsequentes liberam mais prontamente o neurotransmissor, como resultado do cálcio armazenado no estímulo prévio.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 46, p. 242 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: princípios gerais e sensorial",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-047",
+  "statement": "No interior do córtex somatossensorial primário, as várias partes da superfície contralateral do corpo estão representadas em áreas de tamanho variável que refletem qual das seguintes características?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "O tamanho relativo das partes do corpo"
+   },
+   {
+    "id": "b",
+    "text": "A densidade dos receptores periféricos especializados"
+   },
+   {
+    "id": "c",
+    "text": "O tamanho dos músculos na parte do corpo em questão"
+   },
+   {
+    "id": "d",
+    "text": "A velocidade de condução das fibras aferentes primárias"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "O tamanho da representação de várias partes do corpo no córtex somatossensorial primário está correlacionado com a densidade de receptores cutâneos naquela parte do corpo.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 47, p. 242 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sensação somática",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-048",
+  "statement": "A substância cinzenta do córtex somatossensorial primário contém seis camadas de células. Qual(ais) camada(s) recebe(m) a maior parte dos sinais provenientes dos núcleos somatossensoriais do tálamo?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "I"
+   },
+   {
+    "id": "b",
+    "text": "II e III"
+   },
+   {
+    "id": "c",
+    "text": "III apenas"
+   },
+   {
+    "id": "d",
+    "text": "IV"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A camada IV do córtex somatossensorial recebe a maior parte do estímulo aferente dos núcleos somatossensoriais do tálamo.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 48, p. 242 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sensação somática",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-049",
+  "statement": "Qual dos seguintes distúrbios se caracteriza pela ocorrência de dor excessiva em uma distribuição do dermátomo da pele como resultado de uma infecção viral de um gânglio da raiz posterior?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Tique doloroso"
+   },
+   {
+    "id": "b",
+    "text": "Síndrome da dor talâmica"
+   },
+   {
+    "id": "c",
+    "text": "Síndrome de Brown-Séquard"
+   },
+   {
+    "id": "d",
+    "text": "Herpes-zóster"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O herpes-zóster é um distúrbio caracterizado por dor excessiva em uma distribuição do dermátomo, que resulta de uma infecção viral de um gânglio da raiz dorsal.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 49, p. 242 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Dor e temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-050",
+  "statement": "Qual dos seguintes distúrbios envolve a perda da sensação de dor em um lado do corpo, juntamente à perda da propriocepção, da localização tátil precisa (tato epicrítico) e da sensibilidade vibratória no lado contralateral?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Herpes-zóster"
+   },
+   {
+    "id": "b",
+    "text": "Síndrome da dor talâmica"
+   },
+   {
+    "id": "c",
+    "text": "Síndrome bulbar lateral"
+   },
+   {
+    "id": "d",
+    "text": "Síndrome de Brown-Séquard"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A síndrome de Brown-Séquard caracteriza-se pela perda da sensação de dor em um dos lados do corpo, juntamente à perda de sensações discriminativas, como propriocepção e sensibilidade vibratória, no lado oposto do corpo.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 50, p. 243 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sensação somática",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-051",
+  "statement": "Qual dos seguintes distúrbios é caracterizado pela parda da sensação de dor ao longo de um dos lados do corpo e no lado oposto da face?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Síndrome de Brown-Séquard"
+   },
+   {
+    "id": "b",
+    "text": "Síndrome da dor talâmica"
+   },
+   {
+    "id": "c",
+    "text": "Herpes-zóster"
+   },
+   {
+    "id": "d",
+    "text": "Síndrome bulbar lateral"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A síndrome bulbar lateral exibe um dos padrões mais característicos de perda sensorial na clínica neurológica; ocorre perda da sensação de dor em um dos lados do corpo, dos pés até o pescoço, e no lado oposto da face. Além disso, o lado da perda da sensação de dor facial indica o lado da lesão.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 51, p. 243 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Dor e temperatura",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-052",
+  "statement": "A estimulação de qual das seguintes estruturas pelo toque ou por tração tem menor probabilidade de causar uma sensação dolorosa?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Giro pós-central"
+   },
+   {
+    "id": "b",
+    "text": "Dura-máter que recobre o giro pós-central"
+   },
+   {
+    "id": "c",
+    "text": "Ramos da artéria meníngea média que estão localizados superficialmente à dura-máter sobre o giro pós-central"
+   },
+   {
+    "id": "d",
+    "text": "Ramos da artéria cerebral média que suprem o giro pós-central"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "O toque ou tração no giro pós-central tem menor probabilidade de produzir uma sensação dolorosa, visto que o tecido cerebral carece de receptores de dor.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 52, p. 243 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sensação somática",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-053",
+  "statement": "A sensibilidade vibratória depende da detecção de mudanças rápidas de sensações repetitivas. A extremidade de alta frequência da escala de estimulação repetitiva é detectada por qual das seguintes estruturas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Discos de Merkel"
+   },
+   {
+    "id": "b",
+    "text": "Corpúsculos de Meissner"
+   },
+   {
+    "id": "c",
+    "text": "Corpúsculos de Pacini"
+   },
+   {
+    "id": "d",
+    "text": "Terminações nervosas livres"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A estimulação repetitiva de alta frequência (deformação/pressão) da pele é detectada pelos corpúsculos de Pacini.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 53, p. 243 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sensação somática",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-054",
+  "statement": "Uma ginasta de 23 anos de idade na posição ereta levanta a perna direita acima do nível da cabeça. A ativação de uma única célula piramidal no córtex motor leva à estimulação de 2 mil fibras musculares em seu músculo quadríceps direito. Qual dos seguintes circuitos descreve melhor o tipo de circuito neuronal ativado nessa mulher quando ela levanta a perna?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Convergente"
+   },
+   {
+    "id": "b",
+    "text": "Divergente"
+   },
+   {
+    "id": "c",
+    "text": "Inibitório"
+   },
+   {
+    "id": "d",
+    "text": "Reverberatório"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Uma via neuronal divergente amplifica os sinais neurais; a ativação de uma única célula piramidal no córtex motor pode estimular até 10 mil fibras nervosas. Em um circuito convergente, múltiplas fibras aferentes convergem para um único neurônio pós-sináptico, que permite a somação de informações de diversas fontes. Com frequência, um circuito inibitório tem interneurônios inibitórios, que interrompem a propagação de um sinal nervoso. Os circuitos reverberatórios têm elementos de feedback positivo, que permitem que um impulso nervoso continue por tempo prolongado.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 54, p. 243 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: princípios gerais e sensorial",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-055",
+  "statement": "Um neurônio aferente para um circuito divergente faz o potencial de membrana de um neurônio-alvo passar de –65 milivolts para –55 milivolts. Qual das alternativas a seguir descreve melhor essa mudança no potencial de membrana (em milivolts)?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Potencial pós-sináptico excitatório = +10"
+   },
+   {
+    "id": "b",
+    "text": "Potencial pós-sináptico excitatório = –10"
+   },
+   {
+    "id": "c",
+    "text": "Potencial pós-sináptico inibitório = +10"
+   },
+   {
+    "id": "d",
+    "text": "Potencial pós-sináptico inibitório = –10"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "O aumento positivo do potencial de membrana para um valor menos negativo é denominado potencial pós-sináptico excitatório (PPSE). Como o potencial de repouso da membrana é de –65 milivolts e o potencial final de membrana é de –55 milivolts, o PPSE é de +10 milivolts. Os PPSE são sempre positivos. Os PPSI são sempre negativos, visto que o potencial de membrana é reduzido para um valor mais negativo.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 55, p. 243 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: princípios gerais e sensorial",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-056",
+  "statement": "As alterações prolongadas na atividade neuronal são geralmente obtidas por meio da ativação de qual dos seguintes canais?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Canais de cloreto dependentes de voltagem"
+   },
+   {
+    "id": "b",
+    "text": "Canais de sódio dependentes de transmissor"
+   },
+   {
+    "id": "c",
+    "text": "Canais acoplados à proteína G"
+   },
+   {
+    "id": "d",
+    "text": "Canais de potássio dependentes de voltagem"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Em geral, a ativação das proteínas G altera as características das respostas a longo prazo do neurônio.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 56, p. 243 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: princípios gerais e sensorial",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-057",
+  "statement": "O sentido de posição, mais conhecido como sensação proprioceptiva, envolve os fusos musculares e qual das seguintes estruturas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Receptores táteis da pele"
+   },
+   {
+    "id": "b",
+    "text": "Receptores profundos nas cápsulas articulares"
+   },
+   {
+    "id": "c",
+    "text": "Receptores táteis e receptores da cápsula articular"
+   },
+   {
+    "id": "d",
+    "text": "Corpúsculos de Pacini"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A sensação proprioceptiva depende dos receptores táteis e da cápsula articular.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 57, p. 244 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sensação somática",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-058",
+  "statement": "As crises de enxaqueca frequentemente começam com um sintoma prodrômico, como náuseas, perda da visão, aura visual ou outras alucinações sensoriais. Qual das alternativas a seguir se acredita que seja a causa desses pródromos?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Aumento do fluxo sanguíneo para o tecido cerebral no córtex visual ou outro córtex sensorial"
+   },
+   {
+    "id": "b",
+    "text": "Perda seletiva de neurônios que liberam ácido gama-aminobutírico em várias áreas sensoriais do córtex"
+   },
+   {
+    "id": "c",
+    "text": "Constipação intestinal"
+   },
+   {
+    "id": "d",
+    "text": "Vasospasmo, que leva à isquemia e à ruptura da atividade neuronal em áreas sensoriais relevantes do córtex"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Acredita-se que o vasospasmo e, eventualmente, a isquemia em uma área sensitiva do córtex cerebral constituam a base dos sintomas prodrômicos apresentados por pacientes com enxaqueca.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 58, p. 244 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: princípios gerais e sensorial",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-059",
+  "statement": "Para uma fibra nervosa sensitiva que está ligada a um corpúsculo de Pacini localizado na face palmar da mão direita, a conexão sináptica com o neurônio subsequente na via sensorial correspondente está localizada em qual das seguintes estruturas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Núcleo da coluna dorsal direita"
+   },
+   {
+    "id": "b",
+    "text": "Núcleo da coluna dorsal esquerda"
+   },
+   {
+    "id": "c",
+    "text": "Coluna dorsal do lado direito da medula espinhal"
+   },
+   {
+    "id": "d",
+    "text": "Coluna dorsal do lado esquerdo da medula espinhal"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "O corpúsculo de Pacini transmite uma modalidade de sensação (vibração) que é transmitida no sistema coluna dorsal-lemnisco medial. A primeira conexão sináptica nessa via sensitiva encontra-se nos núcleos da coluna dorsal, no lado ipsilateral do corpo.",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 59, p. 244 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sensação somática",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p09-060",
+  "statement": "A sensação de temperatura é percebida principalmente por receptores de calor e de frio, cujas fibras sensoriais seguem o seu trajeto em associação às fibras sensoriais que conduzem os sinais de dor. Qual das alternativas a seguir caracteriza melhor a transmissão de sinais a partir dos receptores de calor?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Os receptores de calor são bem caracterizados histologicamente"
+   },
+   {
+    "id": "b",
+    "text": "Os sinais dos receptores de calor são transmitidos principalmente ao longo de fibras sensoriais tipo C de condução lenta"
+   },
+   {
+    "id": "c",
+    "text": "Os receptores de calor estão localizados bem abaixo da superfície da pele, no tecido conjuntivo subcutâneo"
+   },
+   {
+    "id": "d",
+    "text": "Existem três a dez vezes mais receptores de calor do que receptores de frio na maioria das áreas do corpo"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Os receptores de calor transmitem principalmente sinais ao longo de fibras tipo C de condução relativamente lenta. __________________",
+  "reference": "Parte 9 (Sistema nervoso: princípios gerais e sensorial), questão 60, p. 244 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Receptores sensoriais",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ }
+]

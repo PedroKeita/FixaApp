@@ -17,6 +17,7 @@ import { Navigation, type Screen } from './Navigation';
 import { ScreenView } from './ScreenView';
 import { useAppData, type AppDataStore } from './useAppData';
 import { useStudySession } from './useStudySession';
+import { defaultQuestions } from './defaultQuestions';
 import './styles/index.css';
 
 const SAMPLE_SESSION_SIZE = 3;
@@ -29,13 +30,16 @@ interface AppProps {
   openStore?: () => Promise<OpenedStore>;
   /** Tela inicial; os testes usam 'home'. */
   startScreen?: Screen;
+  /** Questões de quem abre o app pela primeira vez. */
+  defaultQuestions?: readonly Question[];
 }
 
 export function App({
   openStore = openAppStore,
   startScreen = START_SCREEN,
+  defaultQuestions: defaults = defaultQuestions,
 }: AppProps) {
-  const store = useAppData(openStore);
+  const store = useAppData(openStore, defaults);
   if (!store) {
     return (
       <main className="loading" aria-busy="true">

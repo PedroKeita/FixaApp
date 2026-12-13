@@ -13,6 +13,7 @@ import { Button } from '../../shared/ui/Button';
 import { Card } from '../../shared/ui/Card';
 import { downloadText } from '../../shared/download';
 import { decodeText } from '../../domain/package/decodeText';
+import type { Question } from '../../domain/question/Question';
 
 interface DataCardsProps {
   data: AppData;
@@ -26,6 +27,19 @@ async function readFile(
   const file = event.target.files?.[0] ?? null;
   event.target.value = '';
   return file;
+}
+
+/** Lê um CSV ou JSON; o erro diz qual arquivo falhou. */
+async function parseImportFile(file: File): Promise<Question[]> {
+  try {
+    const content = decodeText(await file.arrayBuffer());
+    return file.name.toLowerCase().endsWith('.csv')
+      ? parseSpreadsheet(content)
+      : parsePackage(content);
+  } catch (error) {
+    const reason = error instanceof Error ? error.message : 'inválido';
+    throw new Error(`${file.name}: ${reason}`, { cause: error });
+  }
 }
 
 /** Importação de pacotes e backup (baixar, juntar ou substituir). */
@@ -48,17 +62,27 @@ export function DataCards({ data, onReplace, onBackupDone }: DataCardsProps) {
     }
   }
 
-  async function importPackage(file: File): Promise<string> {
-    const content = decodeText(await file.arrayBuffer());
-    const imported = file.name.toLowerCase().endsWith('.csv')
-      ? parseSpreadsheet(content)
-      : parsePackage(content);
-    const duplicates = duplicateIds(data.questions, imported);
-    if (duplicates.length) {
-      return t.duplicates(duplicates.slice(0, 5).join(', '));
+  async function importPackages(
+    event: ChangeEvent<HTMLInputElement>,
+  ): Promise<void> {
+    const files = [...(event.target.files ?? [])];
+    event.target.value = '';
+    if (files.length === 0) {
+      return;
     }
-    onReplace({ ...data, questions: [...data.questions, ...imported] });
-    return t.imported(imported.length);
+    try {
+      const batches = await Promise.all(files.map(parseImportFile));
+      const imported = batches.flat();
+      const duplicates = duplicateIds(data.questions, imported);
+      if (duplicates.length) {
+        setStatus(t.duplicates(duplicates.slice(0, 5).join(', ')));
+        return;
+      }
+      onReplace({ ...data, questions: [...data.questions, ...imported] });
+      setStatus(t.imported(imported.length, files.length));
+    } catch (error) {
+      setStatus(error instanceof Error ? error.message : 'Arquivo inválido.');
+    }
   }
 
   async function merge(file: File): Promise<string> {
@@ -99,7 +123,8 @@ export function DataCards({ data, onReplace, onBackupDone }: DataCardsProps) {
           <input
             type="file"
             accept=".csv,.json,application/json,text/csv"
-            onChange={(e) => run(e, importPackage)}
+            multiple
+            onChange={(e) => void importPackages(e)}
           />
         </label>
       </Card>

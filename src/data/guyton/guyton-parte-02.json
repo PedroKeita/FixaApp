@@ -1,0 +1,2384 @@
+[
+ {
+  "id": "guyton-p02-001",
+  "statement": "O método experimental de patch clamp (fixação de voltagem) mostra um único canal de íons sódio que se abre e fecha repetidamente, produzindo uma mudança da corrente elétrica através do canal de um valor para outro. Nesse experimento, o tempo de abertura do canal de sódio é, em média, de 0,4 milissegundo. Qual das opções a seguir descreve melhor a corrente elétrica desse canal de sódio durante os estados de abertura e fechamento (em picoamperes)?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Aberto: 3,2; fechado: 3,3"
+   },
+   {
+    "id": "b",
+    "text": "Aberto: 0,4; fechado: 0,4"
+   },
+   {
+    "id": "c",
+    "text": "Aberto: 0,4; fechado: 3,2"
+   },
+   {
+    "id": "d",
+    "text": "Aberto: 3,1; fechado: 0,4"
+   },
+   {
+    "id": "e",
+    "text": "Aberto: 0,4; fechado: 2,0"
+   },
+   {
+    "id": "f",
+    "text": "Aberto: 0,4; fechado: 0,6"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A corrente elétrica através de um canal de sódio, produzida pelo movimento de íons sódio, aproxima-se de zero picoampere quando o canal está fechado; a corrente aumenta acentuadamente quando o canal está aberto. Apenas a alternativa D mostra uma corrente baixa (0,4 picoampere) durante a fase fechada e uma corrente maior (3,1 picoampere) durante a fase aberta. Não é necessário conhecer o tempo de abertura do canal para responder corretamente a essa questão; entretanto, é típico um tempo de abertura de 0,4 milissegundo.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 1, p. 21 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Transporte através da membrana",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-002",
+  "statement": "Qual das alternativas a seguir descreve melhor a osmolaridade de uma solução que contém 150 milimolares de NaCl, pressupondo uma temperatura de 37°C e uma constante de dissociação de 0,93 (em miliosmóis)?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "150"
+   },
+   {
+    "id": "b",
+    "text": "279"
+   },
+   {
+    "id": "c",
+    "text": "300"
+   },
+   {
+    "id": "d",
+    "text": "322"
+   },
+   {
+    "id": "e",
+    "text": "393"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Uma solução de um soluto de 150 milimolares tem osmolaridade de 150 miliosmóis quando a molécula de soluto não se dissocia. Entretanto, o NaCl dissocia-se em duas moléculas. No corpo humano com temperatura típica de 37°C, cerca de 93% das moléculas de NaCl estão dissociadas em qualquer momento (i. e., a constante de dissociação é de 0,93). Por conseguinte, 150 milimolares de NaCl × 2 = 300 miliosmóis (sem dissociação) e 300 miliosmóis × 0,93 = 279 miliosmóis (com uma constante de dissociação de 0,93).",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 2, p. 21 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Transporte através da membrana",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-003",
+  "statement": "Um homem de 64 anos de idades apresenta um nível de potássio sérico de 2,8 mEq/ℓ (faixa de referência: 3,5 a 5,0 mEq/ℓ). Qual dos seguintes conjuntos de alterações descreve melhor o potencial de repouso da membrana (Vm)e o potencial de equilíbrio do K+ (EK) em um neurônio típico nesse homem, em comparação com o normal? (Suponha uma concentração intracelular normal de K+.)",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "EK, menos negativo; Vm, menos negativo"
+   },
+   {
+    "id": "b",
+    "text": "EK, menos negativo; Vm, sem alteração"
+   },
+   {
+    "id": "c",
+    "text": "EK, menos negativo; Vm, mais negativo"
+   },
+   {
+    "id": "d",
+    "text": "EK, mais negativo; Vm, menos negativo"
+   },
+   {
+    "id": "e",
+    "text": "EK, mais negativo; Vm, mais negativo"
+   },
+   {
+    "id": "f",
+    "text": "EK, mais negativo; Vm, sem alteração"
+   },
+   {
+    "id": "g",
+    "text": "EK, sem alteração; Vm, menos negativo"
+   },
+   {
+    "id": "h",
+    "text": "EK, sem alteração; Vm, mais negativo"
+   },
+   {
+    "id": "i",
+    "text": "EK, sem alteração; Vm, sem alteração"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "O potencial de equilíbrio de um íon pode ser calculado utilizando a equação de Nernst da seguinte maneira: Eíon (em milivolts) = ± 61 × log (concentração intracelular/concentração extracelular). A concentração intracelular de potássio é relativamente alta, em comparação com a concentração extracelular na maioria das células do corpo; isso faz o potássio ter um potencial de equilíbrio negativo, que, em média, é de cerca de –90 milivolts em um neurônio típico. Uma diminuição na concentração extracelular de potássio (sem nenhuma alteração na concentração intracelular) tornaria o potencial de equilíbrio do potássio ainda mais negativo, de acordo com a equação de Nernst. Por conseguinte, o potencial de repouso da membrana também se tornaria mais negativo, visto que isso é determinado pelo potencial de equilíbrio do potássio nas células normais do corpo.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 3, p. 21 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Potencial de membrana",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-004",
+  "statement": "Na figura a seguir, dois compartimentos (Y e Z) são separados por uma bicamada lipídica artificial sem transportadores de proteína. São mostradas as concentrações relativas das substâncias do teste nos compartimentos Y e Z no tempo zero. Os diferentes volumes de água nos compartimentos Y e Z são mostrados como os diagramas A até E. Utilize essa informação para responder às duas perguntas a seguir. Qual dos diagramas representa melhor os volumes dos compartimentos Y e Z em equilíbrio quando a substância do teste é NaCl? [Figura no livro, p. 22 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A"
+   },
+   {
+    "id": "b",
+    "text": "B"
+   },
+   {
+    "id": "c",
+    "text": "C"
+   },
+   {
+    "id": "d",
+    "text": "D"
+   },
+   {
+    "id": "e",
+    "text": "E"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "O sódio e o cloreto são íons não permeantes, ou seja, não podem se mover livremente através de uma bicamada lipídica. Essa é uma característica típica de todos os íons com carga elétrica, incluindo íons potássio, cálcio, bicarbonato e hidrogênio, entre outros íons. Como o lado Z na figura apresenta maior concentração inicial de moléculas de NaCl em comparação com o lado Y, a água se moverá respeitando o seu gradiente de concentração por osmose do lado Y para o lado Z, o que causará a diminuição do volume do lado Y e o aumento do volume do lado Z. O volume total dos lados Y e Z não mudará, o que exclui as alternativas D e E.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 4, p. 22 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Potencial de membrana",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-005",
+  "statement": "Na figura a seguir, dois compartimentos (Y e Z) são separados por uma bicamada lipídica artificial sem transportadores de proteína. São mostradas as concentrações relativas das substâncias do teste nos compartimentos Y e Z no tempo zero. Os diferentes volumes de água nos compartimentos Y e Z são mostrados como os diagramas A até E. Utilize essa informação para responder às duas perguntas a seguir. Qual dos diagramas representa melhor os volumes dos compartimentos Y e Z em equilíbrio quando a substância do teste é ureia? [Figura no livro, p. 22 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A"
+   },
+   {
+    "id": "b",
+    "text": "B"
+   },
+   {
+    "id": "c",
+    "text": "C"
+   },
+   {
+    "id": "d",
+    "text": "D"
+   },
+   {
+    "id": "e",
+    "text": "E"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A ureia é uma molécula permeante (que pode se mover através de uma bicamada lipídica em ambas as direções). Por conseguinte, a concentração de ureia torna-se igual nos compartimentos Y e Z em uma fração de segundo. As moléculas de água podem se mover mais rapidamente através da membrana em comparação com a ureia; portanto, o volume no compartimento Z aumentará de modo transitório. Entretanto, mais uma vez, a concentração de ureia se tornará igual em ambos os lados da membrana em uma fração de segundo, de modo que o volume de água será o mesmo nos compartimentos Y e Z em equilíbrio.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 5, p. 22 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Potencial de membrana",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-006",
+  "statement": "A figura a seguir mostra uma célula-modelo com três transportadores diferentes (X, Y e Z) e um potencial de repouso da membrana de –90 milivolts. Considere as concentrações intracelulares e extracelulares de todo os três íons como típicas de uma célula normal. Quais das seguintes alterações nas concentrações intracelulares de íons sódio e cálcio têm mais probabilidade de serem causadas pela inibição do transportador Y com ouabaína [Figura no livro, p. 22 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Diminuição do sódio; diminuição do cálcio"
+   },
+   {
+    "id": "b",
+    "text": "Diminuição do sódio; aumento do cálcio"
+   },
+   {
+    "id": "c",
+    "text": "Aumento do sódio; diminuição do cálcio"
+   },
+   {
+    "id": "d",
+    "text": "Aumento do sódio; aumento do cálcio"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Em condições basais, as concentrações intracelulares de sódio, cálcio e cloreto são menores do que as concentrações extracelulares, ao passo que o potássio apresenta maior concentração intracelular em comparação com a sua concentração extracelular. O transportador Y na figura move tanto os íons potássio quanto os íons sódio contra os seus gradientes de concentração, o que constitui um transporte ativo primário, impulsionado pelo ATP na bomba. Portanto, quando o transportador Y é inibido pela ouabaína, a concentração intracelular de sódio aumenta (e a concentração intracelular de potássio diminui). O aumento da concentração intracelular de sódio diminui o gradiente de concentração de sódio através da membrana celular. Nesse momento, como a energia necessária para mover os íons cálcio para fora da célula é fornecida pelo gradiente de concentração de sódio (por meio de transporte ativo secundário), a diminuição do gradiente de sódio transmembrana leva ao aumento da concentração de cálcio intracelular. Assim, a inibição do transportador Y leva ao aumento das concentrações intracelulares de íons sódio e cálcio. Os glicosídios cardíacos aumentam a concentração intracelular de cálcio nas células musculares cardíacas por meio desse mecanismo.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 6, p. 22 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Transporte através da membrana",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-007",
+  "statement": "No diagrama mostrado a seguir, Em representa o potencial de membrana inicial medido para uma célula hipotética in vivo. Em relação a esse potencial, são representados os potenciais de equilíbrio de três íons (X– X+). Escolha a via mais provavelmente seguida pelo potencial de membrana quando a condutância da membrana para o íon Y está aumentada. [Figura no livro, p. 23 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Via A da figura"
+   },
+   {
+    "id": "b",
+    "text": "Via B da figura"
+   },
+   {
+    "id": "c",
+    "text": "Via C da figura"
+   },
+   {
+    "id": "d",
+    "text": "Via D da figura"
+   },
+   {
+    "id": "e",
+    "text": "Via E da figura"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "O potencial de repouso da membrana de uma célula típica no corpo é mais próximo do potencial de equilíbrio do íon com maior condutância (i. e., permeabilidade). Na maioria das células do corpo, a condutância para o potássio é relativamente alta, de modo que o potencial de membrana se aproxima do potencial de equilíbrio do potássio. No diagrama mostrado, o potencial de membrana (Em) inicial é representado pelo nível da linha C. Quando a condutância da membrana para o íon Y aumenta, o potencial de membrana aproxima-se do potencial de equilíbrio do íon Y, o que elimina as alternativas C, D e E. A resposta A também pode ser eliminada, visto que o potencial de membrana não pode se tornar maior do que o potencial de equilíbrio do íon.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 7, p. 23 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Potencial de membrana",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-008",
+  "statement": "A figura a seguir mostra a relação entre a velocidade da contração e a força de cinco músculos esqueléticos diferentes. Qual dos músculos (A a E) a seguir tem maior probabilidade de corresponder ao músculo número 1 na figura? (Suponha que todos os músculos mostrados estejam com os seus comprimentos de repouso normais.) [Figura no livro, p. 23 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Músculo A da figura"
+   },
+   {
+    "id": "b",
+    "text": "Músculo B da figura"
+   },
+   {
+    "id": "c",
+    "text": "Músculo C da figura"
+   },
+   {
+    "id": "d",
+    "text": "Músculo D da figura"
+   },
+   {
+    "id": "e",
+    "text": "Músculo E da figura"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A velocidade máxima de encurtamento de um músculo depende do tipo predominante de fibras musculares no músculo, bem como do comprimento total do músculo. Em geral, os músculos glicolíticos tipo II apresentam maior velocidade máxima de encurtamento em comparação com os músculos oxidativos tipo I. Entretanto, o estudante deve supor que todos os músculos apresentados têm proporções semelhantes às de fibras tipo I e tipo II, visto que isso não foi especificado no problema. Como o músculo 1 no diagrama apresenta a segunda maior velocidade máxima de encurtamento, ele corresponde ao segundo músculo mais comprido (músculo D) apresentado nas alternativas. Além disso, o músculo D tem o maior diâmetro; portanto, corresponde ao músculo 1, que exerce a maior força na velocidade de condução zero. O diâmetro do músculo não afeta a velocidade máxima de encurtamento, visto que isso é extrapolado para uma força igual a 0.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 8, p. 23 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Contração do músculo esquelético",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-009",
+  "statement": "O diagrama a seguir mostra a relação entre a tensão muscular e o comprimento do sarcômero para o músculo esquelético. Qual ponto na curva representa o desenvolvimento de tensão em um comprimento em repouso normal? [Figura no livro, p. 24 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A"
+   },
+   {
+    "id": "b",
+    "text": "B"
+   },
+   {
+    "id": "c",
+    "text": "C"
+   },
+   {
+    "id": "d",
+    "text": "D"
+   },
+   {
+    "id": "e",
+    "text": "E"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "O comprimento de um sarcômero em repouso típico de 2 micrômetros no músculo esquelético fornece uma sobreposição ótima dos filamentos de actina e miosina, de modo que o desenvolvimento de tensão muscular é máximo no comprimento em repouso.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 9, p. 24 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Contração do músculo esquelético",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-010",
+  "statement": "Os seguintes eventos ocorrem em um músculo esquelético durante a contração normal: (1) aumento da concentração de cálcio no sarcoplasma, (2) ativação do receptor de rianodina, (3) liberação de cálcio das cisternas terminais e (4) ativação do sensor de voltagem di-hidropiridina. Qual das opções a seguir descreve melhor a ordem temporal correta dos eventos para a contração normal de uma fibra muscular esquelética?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "1, 2, 3, 4"
+   },
+   {
+    "id": "b",
+    "text": "1, 4, 2, 3"
+   },
+   {
+    "id": "c",
+    "text": "1, 3, 2, 4"
+   },
+   {
+    "id": "d",
+    "text": "3, 2, 1, 4"
+   },
+   {
+    "id": "e",
+    "text": "3, 1, 2, 4"
+   },
+   {
+    "id": "f",
+    "text": "4, 2, 1, 3"
+   },
+   {
+    "id": "g",
+    "text": "2, 1, 4, 3"
+   },
+   {
+    "id": "h",
+    "text": "2, 3, 4, 1"
+   },
+   {
+    "id": "i",
+    "text": "4, 2, 3, 1"
+   }
+  ],
+  "correctChoiceId": "i",
+  "explanation": "A contração normal de uma fibra muscular esquelética se inicia com a despolarização da membrana da fibra muscular, que ativa os sensores de voltagem de di-hidropiridina (evento 4) dos túbulos transversais. A ativação do sensor de voltagem de di-hidropiridina leva à ativação do receptor de rianodina (evento 2), com liberação subsequente de cálcio das cisternas terminais (evento 3); essa liberação de cálcio aumenta a concentração de cálcio no sarcoplasma (evento 1). Segue-se a contração da fibra muscular.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 10, p. 25 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Contração do músculo esquelético",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-011",
+  "statement": "Um homem de 64 anos de idade é submetido à anestesia geral para a retirada de um tumor do cólon. Poucos minutos após a administração de um anestésico halogenado, o paciente desenvolve rigidez muscular e temperatura retal de 42°C. A frequência cardíaca é de 105 bpm, ao passo que a frequência respiratória é de 29 irpm. Qual das opções a seguir tem maior probabilidade de estar diminuída nesse paciente, em comparação com condições em repouso normais?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Metabolismo anaeróbico"
+   },
+   {
+    "id": "b",
+    "text": "Ligação do cálcio à calsequestrina"
+   },
+   {
+    "id": "c",
+    "text": "Produção de CO2 pelos músculos"
+   },
+   {
+    "id": "d",
+    "text": "Temperatura muscular"
+   },
+   {
+    "id": "e",
+    "text": "Utilização de O2 pelos músculos"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A hipertermia maligna é um distúrbio farmacogenético do músculo esquelético em que os receptores de rianodina respondem a determinados anestésicos halogenados (bem como ao relaxante muscular succinilcolina) por meio da abertura de seus canais de cálcio associados à fibra muscular, causando, assim, o aumento da concentração de cálcio mioplasmático. Esse aumento provoca a contração contínua dos músculos esqueléticos em todo o corpo. Os resultados consistem em aumento da temperatura corporal, aumento do metabolismo anaeróbico, aumento da produção de CO2 e aumento da utilização de O2 por todos os músculos esqueléticos. A calsequestrina é uma proteína que se liga ao cálcio dentro do retículo sarcoplasmático da fibra muscular. Devido ao extravasamento contínuo de cálcio do retículo sarcoplasmático, a ligação do cálcio à calsequestrina está diminuída durante o episódio de hipertermia maligna.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 11, p. 25 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Contração do músculo esquelético",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-012",
+  "statement": "Qual das opções a seguir descreve melhor o filtro de seletividade de um canal de íons potássio nas bactérias?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Glutamato"
+   },
+   {
+    "id": "b",
+    "text": "Oxigênios carbonílicos"
+   },
+   {
+    "id": "c",
+    "text": "Radicais de oxigênio"
+   },
+   {
+    "id": "d",
+    "text": "Glúten"
+   },
+   {
+    "id": "e",
+    "text": "Glicina"
+   },
+   {
+    "id": "f",
+    "text": "Dióxido de carbono"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Constatou-se que os canais de potássio nas bactérias têm uma estrutura tetramérica, que consiste em quatro subunidades proteicas idênticas que envolvem um poro central. Na parte superior do poro do canal, encontram-se as alças do poro, que formam um filtro de seletividade estreito, revestido por oxigênios carbonílicos. Quando os íons potássio hidratados entram no filtro de seletividade, eles interagem com os oxigênios carbonílicos e perdem a maior parte de suas moléculas de água ligadas, o que permite que os íons potássio desidratados passem através do canal. No entanto, os oxigênios carbonílicos estão muito afastados para permitir uma estreita interação com os íons sódio menores, que são, portanto, excluídos efetivamente pelo filtro de seletividade, de modo que eles não atravessam o poro.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 12, p. 26 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Transporte através da membrana",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-013",
+  "statement": "Durante o curso de um potencial de ação do nervo (ver figura a seguir), um estímulo elétrico de 10 ms é fornecido no momento indicado pela seta. Em resposta ao estímulo elétrico, um segundo potencial de ação: [Figura no livro, p. 26 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "será idêntico ao primeiro"
+   },
+   {
+    "id": "b",
+    "text": "terá maior amplitude"
+   },
+   {
+    "id": "c",
+    "text": "terá menor amplitude"
+   },
+   {
+    "id": "d",
+    "text": "não ocorrerá"
+   },
+   {
+    "id": "e",
+    "text": "terá menor velocidade"
+   },
+   {
+    "id": "f",
+    "text": "terá maior velocidade"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Um novo potencial de ação não pode ocorrer em uma fibra excitável quando a membrana ainda está despolarizada do potencial de ação precedente. A razão dessa restrição é que, pouco após o potencial de ação ser iniciado, os canais de sódio (ou os canais de cálcio, ou ambos) tornam-se inativados, e nenhum sinal excitatório aplicado a esses canais nesse momento conseguirá abrir as comportas de inativação. A única condição que permitirá a sua reabertura é o retorno do potencial de membrana para o nível original do potencial de repouso da membrana ou próximo a ele. Em seguida, dentro de outra pequena fração de segundo, as comportas de inativação dos canais abrem-se, e um novo potencial pode ser iniciado.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 13, p. 26 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Potencial de ação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-014",
+  "statement": "Qual das opções a seguir descreve melhor a miastenia gravis (MG) e a síndrome miastênica de Lambert- Eaton (SMLE)?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "MG, doença pós-sináptica; SMLE, doença pré-sináptica"
+   },
+   {
+    "id": "b",
+    "text": "MG, doença pré-sináptica; SMLE, doença pré-sináptica"
+   },
+   {
+    "id": "c",
+    "text": "MG, doença pós-sináptica; SMLE, doença pós-sináptica"
+   },
+   {
+    "id": "d",
+    "text": "MG, doença pré-sináptica; SMLE, doença pós-sináptica"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Tanto a miastenia gravis (MG) quanto a síndrome miastênica de Lambert-Eaton (SMLE) podem causar fraqueza muscular. Na MG, os anticorpos atacam os receptores de acetilcolina na membrana da fibra muscular pós-sináptica. O dano aos canais de acetilcolina resulta em pequenos potenciais da placa motora, que não alcançam o valor limiar necessário para a geração de um potencial de ação na fibra muscular. Já na SMLE, os anticorpos atacam os canais de cálcio dependentes de voltagem na membrana pré-sináptica; na ausência de uma função adequada desses canais, quantidades insuficientes de acetilcolina são liberadas na junção neuromuscular, resultando, mais uma vez, em pequenos potenciais da placa motora.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 14, p. 26 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Junção neuromuscular",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-015",
+  "statement": "O acoplamento elétrico entre células adjacentes no músculo liso visceral pode ser atribuído a qual das seguintes estruturas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Corpos densos"
+   },
+   {
+    "id": "b",
+    "text": "Junções comunicantes"
+   },
+   {
+    "id": "c",
+    "text": "Fibras intermediárias"
+   },
+   {
+    "id": "d",
+    "text": "Junções mecânicas"
+   },
+   {
+    "id": "e",
+    "text": "Canais de potássio"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "No músculo liso visceral, as membranas celulares são unidas por junções comunicantes, através das quais os íons podem fluir livremente de uma célula muscular para outra, de modo que os potenciais de ação ou o simples fluxo de íons sem potenciais de ação possam seguir o seu percurso de uma fibra para outra e, ao mesmo tempo, causar a contração simultânea das fibras musculares. Esse tipo de músculo liso também é conhecido como músculo liso sincicial, devido às suas interconexões sinciciais entre as fibras. Além disso, é denominado músculo liso visceral, visto que é encontrado nas paredes da maioria das vísceras do corpo, incluindo o trato gastrointestinal, os ductos biliares, os ureteres, o útero e muitos vasos sanguíneos.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 15, p. 26 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Músculo liso",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-016",
+  "statement": "Um homem de 45 anos de idade frequenta uma academia local para praticar musculação. Ele começa com 6[valor cortado no PDF] no supino como forma de aquecimento e, em seguida, aumenta gradualmente o peso. Qual dos seguintes conjuntos de alterações ocorre à medida que ele aumenta o peso?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Ativação das unidades motoras: Diminuição; Frequência dos potenciais de ação dos nervos motores: Diminuição"
+   },
+   {
+    "id": "b",
+    "text": "Ativação das unidades motoras: Diminuição; Frequência dos potenciais de ação dos nervos motores: Aumento"
+   },
+   {
+    "id": "c",
+    "text": "Ativação das unidades motoras: Diminuição; Frequência dos potenciais de ação dos nervos motores: Sem alteração"
+   },
+   {
+    "id": "d",
+    "text": "Ativação das unidades motoras: Aumento; Frequência dos potenciais de ação dos nervos motores: Diminuição"
+   },
+   {
+    "id": "e",
+    "text": "Ativação das unidades motoras: Aumento; Frequência dos potenciais de ação dos nervos motores: Aumento"
+   },
+   {
+    "id": "f",
+    "text": "Ativação das unidades motoras: Aumento; Frequência dos potenciais de ação dos nervos motores: Sem alteração"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "A somação das contrações musculares ocorre quando uma pessoa tenta levantar pesos pesados. A somação ocorre de duas maneiras: (1) ao aumentar o número de unidades motoras que se contraem simultaneamente, denominado somação espacial; e (2) ao aumentar a frequência da contração das fibras musculares individuais, denominada somação temporal. Assim, quando uma pessoa tenta levantar muito peso, ocorre a ativação de um número aumentado de unidades motoras, e a frequência dos potenciais de ação dos nervos motores para as unidades motoras do músculo também está aumentada.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 16, p. 26 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Contração do músculo esquelético",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-017",
+  "statement": "Quais das substâncias a seguir apresentam maior concentração extracelular em comparação com a concentração intracelular?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Cálcio e cloreto"
+   },
+   {
+    "id": "b",
+    "text": "Potássio e sódio"
+   },
+   {
+    "id": "c",
+    "text": "Cálcio e potássio"
+   },
+   {
+    "id": "d",
+    "text": "Potássio e proteínas"
+   },
+   {
+    "id": "e",
+    "text": "Cloreto e proteínas"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "O líquido extracelular contém uma grande quantidade de sódio, cálcio e cloreto, porém apenas uma pequena quantidade de potássio. O oposto é verdadeiro para o líquido intracelular. Entretanto, as concentrações de fosfato e proteína no líquido intracelular são consideravelmente mais altas do que as do líquido extracelular. Essas diferenças são extremamente importantes para a vida da célula, conforme discutido no Capítulo 4.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 17, p. 27 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Fisiologia da membrana, do nervo e do músculo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-018",
+  "statement": "Qual das opções a seguir permite ao músculo liso manter uma contração sustentada com uso mínimo de energia, em comparação com um nível semelhante de contração sustentada do músculo esquelético?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Corpos densos"
+   },
+   {
+    "id": "b",
+    "text": "Junções comunicantes"
+   },
+   {
+    "id": "c",
+    "text": "Filamentos intermediários"
+   },
+   {
+    "id": "d",
+    "text": "Mecanismo de tranca"
+   },
+   {
+    "id": "e",
+    "text": "Natureza sincicial"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Uma vez que o músculo liso desenvolveu uma contração total, a quantidade de excitação contínua geralmente pode ser reduzida para muito menos do que o nível inicial, mesmo que o músculo mantenha a sua força total de contração. Esse mecanismo é denominado mecanismo de tranca ou mecanismo de trava.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 18, p. 27 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Contração do músculo esquelético",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-019",
+  "statement": "Concentrações através da membrana plasmática de uma célula hipotética (intracelular / extracelular, mM): K+ 140 / 5; Na+ 12 / 145; Cl– 5 / 125; Ca2+ 0,0001 / 5. Qual das alternativas a seguir descreve melhor o potencial de equilíbrio do Cl– (em milivolts)?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "0"
+   },
+   {
+    "id": "b",
+    "text": "170"
+   },
+   {
+    "id": "c",
+    "text": "–170"
+   },
+   {
+    "id": "d",
+    "text": "85"
+   },
+   {
+    "id": "e",
+    "text": "–85"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "O potencial de equilíbrio do cloreto (ECl–) pode ser calculado utilizando a equação de Nernst da seguinte maneira: ECl– (em milivolts) = +61 × log (Ci/Co), em que Ci é a concentração intracelular e Co é a concentração extracelular. Portanto, ECl– = +61 × log (5/125) = –85 milivolts.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 19, p. 27 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Potencial de membrana",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-020",
+  "statement": "Concentrações através da membrana plasmática de uma célula hipotética (intracelular / extracelular, mM): K+ 140 / 5; Na+ 12 / 145; Cl– 5 / 125; Ca2+ 0,0001 / 5. Qual das alternativas a seguir descreve melhor o potencial de equilíbrio do K+ (em milivolts)?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "0"
+   },
+   {
+    "id": "b",
+    "text": "176"
+   },
+   {
+    "id": "c",
+    "text": "–176"
+   },
+   {
+    "id": "d",
+    "text": "88"
+   },
+   {
+    "id": "e",
+    "text": "–88"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "O potencial de equilíbrio do potássio (E +) pode ser calculado utilizando a equação de Nernst da seguinte maneira: E + (em milivolts) = – 61 × log (C /C ). Neste problema, E + = –61 × log (140/5) = – 88 milivolts.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 20, p. 27 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Potencial de membrana",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-021",
+  "statement": "Concentrações através da membrana plasmática de uma célula hipotética (intracelular / extracelular, mM): K+ 140 / 5; Na+ 12 / 145; Cl– 5 / 125; Ca2+ 0,0001 / 5. A força motriz efetiva é máxima para qual dos seguintes íons quando o potencial de membrana dessa célula é de –85 milivolts?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Ca2+"
+   },
+   {
+    "id": "b",
+    "text": "Cl–"
+   },
+   {
+    "id": "c",
+    "text": "K+"
+   },
+   {
+    "id": "d",
+    "text": "Na+"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A força motriz efetiva para qualquer íon é a diferença em milivolts entre o potencial de membrana (V ) e o potencial de equilíbrio do íon (Eíon). Nessa célula, E + = –88 milivolts, E – = –85 milivolts, E + = +66 milivolts e E 2+ = +145 milivolts. Portanto, o Ca2+ é o íon com o potencial de equilíbrio mais distante de V . Ou seja, o Ca2+ tem maior tendência a atravessar a membrana e a entrar na célula através de um canal aberto nessa célula hipotética.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 21, p. 28 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Potencial de membrana",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-022",
+  "statement": "Qual das ações a seguir tem maior probabilidade de interromper uma contração individual do músculo esquelético?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Fechamento do receptor nicotínico de acetilcolina"
+   },
+   {
+    "id": "b",
+    "text": "Remoção da acetilcolina da junção neuromuscular"
+   },
+   {
+    "id": "c",
+    "text": "Remoção do Ca2+ do terminal do neurônio motor"
+   },
+   {
+    "id": "d",
+    "text": "Remoção do Ca2+ sarcoplasmático"
+   },
+   {
+    "id": "e",
+    "text": "Retorno do receptor de di-hidropiridina à sua conformação de repouso"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A contração do músculo esquelético é rigorosamente regulada pela concentração de Ca2+ no sarcoplasma. Enquanto a concentração sarcoplasmática de Ca2+ for alta o suficiente, nenhum dos eventos restantes – remoção da acetilcolina da junção neuromuscular, remoção de Ca2+ do terminal pré-sináptico, fechamento do canal receptor de acetilcolina e retorno do receptor de di-hidropiridina à sua conformação de repouso – terá qualquer efeito sobre o estado de contração do músculo.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 22, p. 28 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Contração do músculo esquelético",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-023",
+  "statement": "O potencial de repouso de uma fibra nervosa mielínica depende principalmente do gradiente de concentração de qual dos seguintes íons?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Ca2+"
+   },
+   {
+    "id": "b",
+    "text": "Cl–"
+   },
+   {
+    "id": "c",
+    "text": "HCO3–"
+   },
+   {
+    "id": "d",
+    "text": "K+"
+   },
+   {
+    "id": "e",
+    "text": "Na+"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O potencial de repouso de qualquer célula depende dos gradientes de concentração dos íons permeantes e suas permeabilidades relativas (equação de Goldman). Na fibra nervosa mielínica, assim como na maioria das células, a membrana em repouso é predominantemente permeável ao K+. O potencial de membrana negativo observado na maioria das células (incluindo as células nervosas) deve-se principalmente à concentração intracelular relativamente alta e à elevada permeabilidade do K+.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 23, p. 28 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Potencial de membrana",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-024",
+  "statement": "Um neurotransmissor ativa o seu receptor em um canal iônico na membrana de um neurônio, causando sua abertura. Uma vez aberto, os íons se movem através do canal em função de seus respectivos gradientes eletroquímicos. Em seguida, ocorre uma alteração no potencial de membrana. Qual das seguintes opções descreve melhor o tipo de canal e o mecanismo de transporte iônico?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Tipo de canal: Dependente de ligante; Mecanismo de transporte: Transporte ativo primário"
+   },
+   {
+    "id": "b",
+    "text": "Tipo de canal: Dependente de ligante; Mecanismo de transporte: Difusão"
+   },
+   {
+    "id": "c",
+    "text": "Tipo de canal: Dependente de ligante; Mecanismo de transporte: Transporte ativo secundário"
+   },
+   {
+    "id": "d",
+    "text": "Tipo de canal: Dependente de voltagem; Mecanismo de transporte: Transporte ativo primário"
+   },
+   {
+    "id": "e",
+    "text": "Tipo de canal: Dependente de voltagem; Mecanismo de transporte: Difusão"
+   },
+   {
+    "id": "f",
+    "text": "Tipo de canal: Dependente de voltagem; Mecanismo de transporte: Transporte ativo secundário"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Todo neurotransmissor (NT) é considerado um tipo de ligante; portanto, quando esse NT se liga a seu receptor em um canal iônico, desencadeando a sua abertura, esse canal é considerado como dependente de ligante. Os canais dependentes de voltagem abrem-se e fecham-se em resposta a mudanças no potencial elétrico através da membrana celular. O mecanismo de transporte através de todos os canais iônicos é a difusão. O transporte ativo secundário e o transporte ativo primário exigem proteínas transportadoras especiais, em vez de canais na membrana.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 24, p. 28 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Transporte através da membrana",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-025",
+  "statement": "Qual das estruturas a seguir tem o seu tamanho diminuído durante a contração de uma fibra muscular esquelética?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Banda A do sarcômero"
+   },
+   {
+    "id": "b",
+    "text": "Banda I do sarcômero"
+   },
+   {
+    "id": "c",
+    "text": "Filamentos espessos"
+   },
+   {
+    "id": "d",
+    "text": "Filamentos finos"
+   },
+   {
+    "id": "e",
+    "text": "Discos Z do sarcômero"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Os comprimentos físicos dos filamentos de actina e de miosina não se modificam durante a contração. Portanto, a banda A, que é composta por filamentos de miosina, não se modifica. A distância entre os discos Z diminui, porém não há alteração dos próprios discos Z. Apenas a banda I diminui de comprimento quando o músculo se contrai.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 25, p. 28 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Contração do músculo esquelético",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-026",
+  "statement": "Os potenciais de equilíbrio para três íons desconhecidos são mostrados no quadro que antecede esta pergunta. Observe que os íons S e R apresentam cargas positivas, ao passo que o íon Q tem carga negativa. Suponha que a membrana celular seja permeável a todos os três íons e que a célula tenha um potencial de repouso de membrana de –90 milivolts. Qual das opções a seguir descreve melhor o movimento efetivo dos vários íons através da membrana celular por difusão passiva?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Q –: Para dentro da célula; R +: Para dentro da célula; S +: Para dentro da célula"
+   },
+   {
+    "id": "b",
+    "text": "Q –: Para dentro da célula; R +: Para dentro da célula; S +: Para fora da célula"
+   },
+   {
+    "id": "c",
+    "text": "Q –: Para dentro da célula; R +: Para fora da célula; S +: Para dentro da célula"
+   },
+   {
+    "id": "d",
+    "text": "Q –: Para dentro da célula; R +: Para fora da célula; S +: Para fora da célula"
+   },
+   {
+    "id": "e",
+    "text": "Q –: Para fora da célula; R +: Para dentro da célula; S +: Para dentro da célula"
+   },
+   {
+    "id": "f",
+    "text": "Q –: Para fora da célula; R +: Para dentro da célula; S +: Para fora da célula"
+   },
+   {
+    "id": "g",
+    "text": "Q –: Para fora da célula; R +: Para dentro da célula; S +: Para fora da célula"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "O potencial de equilíbrio de um íon (também denominado potencial de Nernst) é o potencial de membrana em que não há movimento efetivo desse íon através da membrana celular. Os vários íons (Q, R e S) movem-se através da membrana celular na direção necessária para alcançar os seus potenciais de equilíbrio individuais, tendo-se em vista o potencial de repouso da membrana de –90 milivolts. Os íons Q com carga negativa devem se mover para fora da célula, de modo a alcançar um potencial de equilíbrio de –75 milivolts (i. e., os íons com carga negativa precisam ser removidos da célula para que ocorra uma mudança do potencial de membrana de um valor de repouso de –90 milivolts para um valor de – 75 milivolts). Como o íon R de carga positiva apresenta um potencial de equilíbrio de +75 milivolts, esse íon precisa entrar na célula para que o potencial de membrana passe de –90 milivolts para +75 milivolts. O íon S é um íon de carga positiva, com um potencial de equilíbrio de –85 mV; esse íon precisa se mover para dentro da célula, de modo que o potencial de membrana seja modificado de –90 milivolts para – 85 milivolts.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 26, p. 29 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Potencial de membrana",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-027",
+  "statement": "O levantamento de peso pode resultar em um acentuado aumento da massa muscular esquelética. Esse aumento de massa muscular é principalmente atribuído a qual dos seguintes processos?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Fusão dos sarcômeros entre miofibrilas adjacentes"
+   },
+   {
+    "id": "b",
+    "text": "Hipertrofia de fibras musculares individuais"
+   },
+   {
+    "id": "c",
+    "text": "Aumento do suprimento sanguíneo do músculo esquelético"
+   },
+   {
+    "id": "d",
+    "text": "Aumento do número de neurônios motores"
+   },
+   {
+    "id": "e",
+    "text": "Aumento do número de junções neuromusculares"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A contração máxima prolongada ou repetida resulta em aumento concomitante da síntese de proteínas contráteis e aumento da massa muscular. Esse aumento da massa ou hipertrofia é observado no nível das fibras musculares individuais.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 27, p. 29 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Contração do músculo esquelético",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-028",
+  "statement": "Na figura anterior, foram mostrados cinco axônios hipotéticos. Os axônios A e B são mielínicos, ao passo que os axônios C, D e E são amielínicos. Qual desses axônios tem probabilidade de apresentar a maior velocidade de condução de um potencial de ação? [Figura no livro, p. 29 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A"
+   },
+   {
+    "id": "b",
+    "text": "B"
+   },
+   {
+    "id": "c",
+    "text": "C"
+   },
+   {
+    "id": "d",
+    "text": "D"
+   },
+   {
+    "id": "e",
+    "text": "E"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A velocidade de um potencial de ação aumenta proporcionalmente ao diâmetro do axônio para axônios tanto mielínicos quanto amielínicos. A mielinização aumenta a velocidade de um potencial de ação em várias ordens de grandeza, em comparação com o efeito de aumento no diâmetro do axônio, o que significa que um grande axônio mielínico apresenta a maior velocidade de condução. Por conseguinte, embora o axônio amielínico E tenha o maior diâmetro, o axônio mielínico B pode conduzir um potencial de ação em uma velocidade muito maior.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 28, p. 29 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Potencial de ação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-029",
+  "statement": "A figura a seguir mostra a mudança no potencial de membrana durante um potencial de ação em um axônio de lula gigante. Qual das opções a seguir é principalmente responsável pela mudança no potencial de membrana entre os pontos B e D? [Figura no livro, p. 30 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Inibição da Na+/K+-ATPase"
+   },
+   {
+    "id": "b",
+    "text": "Movimento de K+ para dentro da célula"
+   },
+   {
+    "id": "c",
+    "text": "Movimento de K+ para fora da célula"
+   },
+   {
+    "id": "d",
+    "text": "Movimento de Na+ para dentro da célula"
+   },
+   {
+    "id": "e",
+    "text": "Movimento de Na+ para fora da célula"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "No ponto B desse potencial de ação, o Vm alcançou o potencial limiar e deflagrou a abertura dos canais de Na+ dependentes de voltagem. O consequente influxo de Na+ é responsável pela rápida fase de despolarização autoperpetuadora do potencial de ação.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 29, p. 30 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Potencial de ação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-030",
+  "statement": "A figura a seguir mostra a mudança no potencial de membrana durante um potencial de ação em um axônio de lula gigante. Qual das opções a seguir é principalmente responsável pela mudança no potencial de membrana entre os pontos D e E? [Figura no livro, p. 30 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Inibição da Na+/K+-ATPase"
+   },
+   {
+    "id": "b",
+    "text": "Movimento de K+ para dentro da célula"
+   },
+   {
+    "id": "c",
+    "text": "Movimento de K+ para fora da célula"
+   },
+   {
+    "id": "d",
+    "text": "Movimento de Na+ para dentro da célula"
+   },
+   {
+    "id": "e",
+    "text": "Movimento de Na+ para fora da célula"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A fase de despolarização rápida termina no ponto D pela inativação dos canais de Na+ dependentes de voltagem e pela abertura dos canais de K+ dependentes de voltagem. A abertura destes últimos resulta no efluxo de K+ do citosol para o líquido extracelular e na repolarização da membrana celular.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 30, p. 30 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Potencial de ação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-031",
+  "statement": "O axônio de um neurônio é estimulado experimentalmente com um pulso de 25 milivolts, que inicia um potencial de ação com uma velocidade de 50 m por segundo. Em seguida, o axônio é estimulado com um pulso de 100 milivolts. Qual é a velocidade do potencial de ação após o pulso de estimulação de 100 milivolts (em metros por segundo)?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "25"
+   },
+   {
+    "id": "b",
+    "text": "50"
+   },
+   {
+    "id": "c",
+    "text": "100"
+   },
+   {
+    "id": "d",
+    "text": "150"
+   },
+   {
+    "id": "e",
+    "text": "200"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A velocidade de um potencial de ação é uma função das características físicas do axônio (p. ex., mielinização, diâmetro do axônio). Determinado axônio sempre conduzirá qualquer potencial de ação com a mesma velocidade em condições normais. Desse modo, a estimulação do axônio com um pulso de 25 milivolts ou de 100 milivolts produzirá um potencial de ação com a mesma velocidade, razão pela qual os potenciais de ação são considerados como tudo ou nada. Entretanto, o nível de estimulação precisa ser suficiente para alcançar um nível de potencial limiar crítico antes que possa ser iniciado um potencial de ação em um axônio.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 31, p. 30 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Potencial de ação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-032",
+  "statement": "A figura a seguir ilustra as características da contração isométrica individual de dois músculos esqueléticos, A e B, em resposta a um estímulo de despolarização. Qual das opções a seguir descreve melhor o músculo B em comparação com o músculo A? [Figura no livro, p. 31 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Adaptado para contrações rápidas"
+   },
+   {
+    "id": "b",
+    "text": "Composto por fibras musculares maiores"
+   },
+   {
+    "id": "c",
+    "text": "Menor número de mitocôndrias"
+   },
+   {
+    "id": "d",
+    "text": "Inervado por fibras nervosas menores"
+   },
+   {
+    "id": "e",
+    "text": "Suprimento sanguíneo menos extenso"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O músculo B é característico de um músculo de contração lenta (tipo 1), composto predominantemente por fibras musculares de contração lenta. Essas fibras têm tamanho menor e são inervadas por fibras nervosas menores. Normalmente, elas apresentam suprimento sanguíneo mais extenso, maior número de mitocôndrias e grandes quantidades de mioglobina, que sustentam níveis elevados de fosforilação oxidativa.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 32, p. 31 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Contração do músculo esquelético",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-033",
+  "statement": "A figura a seguir ilustra as características da contração isométrica individual de dois músculos esqueléticos, A e B, em resposta a um estímulo de despolarização. O retardo entre o término da despolarização transitória da membrana muscular e o início da contração muscular observado em ambos os músculos, A e B, reflete o tempo necessário para a ocorrência de qual dos seguintes eventos? [Figura no livro, p. 31 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Liberação de ADP da cabeça da miosina"
+   },
+   {
+    "id": "b",
+    "text": "Síntese de ATP"
+   },
+   {
+    "id": "c",
+    "text": "Acúmulo de Ca2+ no sarcoplasma"
+   },
+   {
+    "id": "d",
+    "text": "Polimerização da actina G em actina F"
+   },
+   {
+    "id": "e",
+    "text": "Término de um ciclo de ponte cruzada da cabeça da miosina"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A contração muscular é desencadeada pelo aumento da concentração sarcoplasmática de Ca2+. O retardo entre o término do pulso de despolarização e o início da contração muscular, também denominado atraso, reflete o tempo necessário para a tradução do pulso despolarizante em aumento da concentração sarcoplasmática de Ca2+. Esse processo envolve mudança conformacional no receptor controlado por voltagem (ou receptor de di-hidropiridina), localizado na membrana do túbulo T, juntamente à mudança conformacional subsequente do receptor rianodina no retículo sarcoplasmático e à liberação de Ca2+ do retículo sarcoplasmático.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 33, p. 31 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Contração do músculo esquelético",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-034",
+  "statement": "Uma mulher de 32 anos de idade consulta um médico devido à ocorrência de visão dupla, queda da pálpebra, dificuldade de mastigação e deglutição e fraqueza generalizada dos membros. Todos esses sintomas agravam-se com o exercício e ocorrem com mais frequência no fim do dia. O médico suspeita de miastenia gravis e solicita um teste de edrofônio (Tensilon®). O resultado do teste é positivo. O aumento da força muscular observado durante o teste de Tensilon® deve-se ao aumento de qual das seguintes opções?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Quantidade de acetilcolina (ACh) liberada dos nervos motores"
+   },
+   {
+    "id": "b",
+    "text": "Níveis de ACh nas placas motoras"
+   },
+   {
+    "id": "c",
+    "text": "Número de receptores de ACh nas placas motoras"
+   },
+   {
+    "id": "d",
+    "text": "Síntese de noradrenalina"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A miastenia gravis é uma doença autoimune na qual os anticorpos provocam dano aos receptores nicotínicos de acetilcolina pós-sinápticos. Esse dano impede o disparo de um potencial de ação na membrana pós-sináptica. O Tensilon® (edrofônio) é um inibidor prontamente reversível da acetilcolinesterase que eleva os níveis de acetilcolina na junção neuromuscular, aumentando, assim a força da contração muscular.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 34, p. 31 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Junção neuromuscular",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-035",
+  "statement": "Uma mulher de 32 anos de idade consulta um médico devido à ocorrência de visão dupla, queda da pálpebra, dificuldade de mastigação e deglutição e fraqueza generalizada dos membros. Todos esses sintomas agravam-se com o exercício e ocorrem com mais frequência no fim do dia. O médico suspeita de miastenia gravis e solicita um teste de edrofônio (Tensilon®). O resultado do teste é positivo. Qual dos fármacos a seguir tem maior probabilidade de aliviar os sintomas dessa paciente?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Atropina"
+   },
+   {
+    "id": "b",
+    "text": "Soro contra toxina botulínica"
+   },
+   {
+    "id": "c",
+    "text": "Curare"
+   },
+   {
+    "id": "d",
+    "text": "Halotano"
+   },
+   {
+    "id": "e",
+    "text": "Neostigmina"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "A neostigmina é um inibidor da acetilcolinesterase (ACh). A administração desse fármaco aumenta a quantidade de ACh presente na sinapse e a sua capacidade de despolarizar o suficiente a membrana pós-sináptica e deflagrar um potencial de ação. O soro contra a toxina botulínica é efetivo apenas contra essa toxina. O curare bloqueia o receptor nicotínico de ACh e causa fraqueza muscular. A atropina é um antagonista do receptor muscarínico de ACh, ao passo que o halotano é um gás anestésico. Nem a atropina nem o halotano têm qualquer efeito sobre a junção neuromuscular.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 35, p. 32 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Junção neuromuscular",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-036",
+  "statement": "A figura a seguir ilustra a relação de comprimento-tensão isométrica em um músculo esquelético intacto representativo. A denominada tensão ativa ou dependente de contração [Figura no livro, p. 32 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Ponto A da figura"
+   },
+   {
+    "id": "b",
+    "text": "Ponto B da figura"
+   },
+   {
+    "id": "c",
+    "text": "Ponto C da figura"
+   },
+   {
+    "id": "d",
+    "text": "Ponto D da figura"
+   },
+   {
+    "id": "e",
+    "text": "Ponto E da figura"
+   },
+   {
+    "id": "f",
+    "text": "Ponto F da figura"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Nesta figura, a tensão ativa ou dependente de contração corresponde à diferença entre a tensão total (traçado A) e a tensão passiva gerada pelos elementos não contráteis (traçado C). A relação comprimento-tensão no músculo intacto assemelha-se à relação bifásica observada em sarcômeros individuais e reflete as mesmas interações físicas dos filamentos de actina e de miosina.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 36, p. 32 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Contração do músculo esquelético",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-037",
+  "statement": "A figura a seguir ilustra a relação de comprimento-tensão isométrica em um músculo esquelético intacto representativo. Comprimento do músculo em que a tensão ativa é máxima [Figura no livro, p. 32 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Ponto A da figura"
+   },
+   {
+    "id": "b",
+    "text": "Ponto B da figura"
+   },
+   {
+    "id": "c",
+    "text": "Ponto C da figura"
+   },
+   {
+    "id": "d",
+    "text": "Ponto D da figura"
+   },
+   {
+    "id": "e",
+    "text": "Ponto E da figura"
+   },
+   {
+    "id": "f",
+    "text": "Ponto F da figura"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "A tensão ativa é máxima nos comprimentos fisiológicos normais do músculo. Nesse ponto, há uma sobreposição ótima entre os filamentos de actina e de miosina para sustentar a formação máxima de pontes cruzadas e o desenvolvimento de tensão.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 37, p. 32 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Contração do músculo esquelético",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-038",
+  "statement": "A figura a seguir ilustra a relação de comprimento-tensão isométrica em um músculo esquelético intacto representativo. Contribuição dos elementos musculares não contráteis para a tensão total [Figura no livro, p. 32 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Ponto A da figura"
+   },
+   {
+    "id": "b",
+    "text": "Ponto B da figura"
+   },
+   {
+    "id": "c",
+    "text": "Ponto C da figura"
+   },
+   {
+    "id": "d",
+    "text": "Ponto D da figura"
+   },
+   {
+    "id": "e",
+    "text": "Ponto E da figura"
+   },
+   {
+    "id": "f",
+    "text": "Ponto F da figura"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "O traçado C representa a contribuição dos elementos não contráteis para a tensão passiva, incluindo fáscia, tendões e ligamentos. A tensão passiva é responsável por uma proporção cada vez maior da tensão total registrada no músculo intacto, à medida que ele se alonga além de seu comprimento normal.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 38, p. 32 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Contração do músculo esquelético",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-039",
+  "statement": "A contração do músculo liso é interrompida por qual dos seguintes processos?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Desfosforilação da miosinoquinase"
+   },
+   {
+    "id": "b",
+    "text": "Desfosforilação da cadeia leve de miosina"
+   },
+   {
+    "id": "c",
+    "text": "Efluxo de íons Ca2+ através da membrana plasmática"
+   },
+   {
+    "id": "d",
+    "text": "Inibição da miosinofosfatase"
+   },
+   {
+    "id": "e",
+    "text": "Captação de íons Ca2+ no retículo sarcoplasmático"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A contração do músculo liso é regulada pelo Ca2+ e pela fosforilação da cadeia leve de miosina. Quando a concentração citosólica de Ca2+ diminui após o início da contração, a miosinoquinase torna-se inativa. Entretanto, a formação de pontes cruzadas continua, mesmo na ausência de Ca2+, até que as cadeias leves de miosina sejam desfosforiladas por meio da ação da fosfatase da cadeia leve de miosina.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 39, p. 32 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Contração do músculo esquelético",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-040",
+  "statement": "Um homem de 73 anos de idade procurou um neurologista devido à fraqueza das pernas, que melhora durante o dia ou com a realização de exercícios. Os registros elétricos extracelulares de uma única fibra muscular esquelética revelam potenciais de placa motora em miniatura normais. Entretanto, a estimulação elétrica de baixa frequência do neurônio motor deflagra uma despolarização anormalmente pequena das fibras musculares. A amplitude da despolarização aumenta após o exercício. Com base nesses achados, qual das situações a seguir constitui a causa mais provável da fraqueza nas pernas desse paciente?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Deficiência de acetilcolinesterase"
+   },
+   {
+    "id": "b",
+    "text": "Bloqueio dos receptores de acetilcolina pós-sináptica"
+   },
+   {
+    "id": "c",
+    "text": "Comprometimento do influxo de Ca2+ dependente de voltagem pré-sináptico"
+   },
+   {
+    "id": "d",
+    "text": "Inibição da recaptação de Ca2+ no retículo sarcoplasmático"
+   },
+   {
+    "id": "e",
+    "text": "Redução da síntese de acetilcolina"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Os potenciais da placa motora em miniatura normais indicam síntese suficiente e empacotamento da ACh e presença e função normais dos canais receptores de ACh. A explicação mais provável para os sintomas desse paciente consiste em uma deficiência pré-sináptica – nesse caso, um comprometimento dos canais de Ca2+ dependentes de voltagem, responsáveis pelo aumento do Ca2+ citosólico, que desencadeia a liberação de ACh na sinapse. O aumento na despolarização pós-sináptica observado depois do exercício indica o acúmulo de Ca2+ no terminal pré-sináptico após múltiplos potenciais de ação terem alcançado o terminal nervoso.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 40, p. 33 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Junção neuromuscular",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-041",
+  "statement": "Um homem de 73 anos de idade procurou um neurologista devido à fraqueza das pernas, que melhora durante o dia ou com a realização de exercícios. Os registros elétricos extracelulares de uma única fibra muscular esquelética revelam potenciais de placa motora em miniatura normais. Entretanto, a estimulação elétrica de baixa frequência do neurônio motor deflagra uma despolarização anormalmente pequena das fibras musculares. A amplitude da despolarização aumenta após o exercício. Um diagnóstico preliminar é confirmado pela presença de qual das seguintes alternativas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Anticorpos contra o receptor de acetilcolina"
+   },
+   {
+    "id": "b",
+    "text": "Anticorpos contra o canal de Ca2+ dependente de voltagem"
+   },
+   {
+    "id": "c",
+    "text": "Mutação no gene que codifica o receptor de rianodina"
+   },
+   {
+    "id": "d",
+    "text": "Escassez de vesículas no terminal pré-sináptico"
+   },
+   {
+    "id": "e",
+    "text": "Acetilcolina residual na junção neuromuscular"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A inibição dos canais de Ca2+ dependentes de voltagem pré-sinápticos é mais consistente com a presença de anticorpos dirigidos contra esse canal. Os anticorpos contra o receptor de ACh, uma mutação no receptor de rianodina e a presença de ACh residual na junção são todos indicadores de defeitos pós-sinápticos. Embora seja um defeito pré-sináptico, é improvável que haja a presença de um déficit de vesículas de ACh nesse cenário, tendo-se em vista os potenciais de placa motora em miniatura normais registrados na membrana pós-sináptica.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 41, p. 33 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Transporte através da membrana",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-042",
+  "statement": "Um homem de 73 anos de idade procurou um neurologista devido à fraqueza das pernas, que melhora durante o dia ou com a realização de exercícios. Os registros elétricos extracelulares de uma única fibra muscular esquelética revelam potenciais de placa motora em miniatura normais. Entretanto, a estimulação elétrica de baixa frequência do neurônio motor deflagra uma despolarização anormalmente pequena das fibras musculares. A amplitude da despolarização aumenta após o exercício. O mecanismo molecular subjacente a esses sintomas assemelha-se mais a qual das seguintes substâncias?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Acetilcolina"
+   },
+   {
+    "id": "b",
+    "text": "Toxina botulínica"
+   },
+   {
+    "id": "c",
+    "text": "Curare"
+   },
+   {
+    "id": "d",
+    "text": "Neostigmina"
+   },
+   {
+    "id": "e",
+    "text": "Tetrodotoxina"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A toxina botulínica inibe a contração muscular em nível pré-sináptico ao diminuir a quantidade de ACh liberada na junção neuromuscular. Em contrapartida, o curare tem ação pós-sináptica, bloqueando os receptores nicotínicos de ACh e impedindo a excitação da membrana da célula muscular. A tetrodotoxina bloqueia os canais de Na+ dependentes de voltagem, afetando tanto o início quanto a propagação dos potenciais de ação no neurônio motor. Tanto a ACh quanto a neostigmina estimulam a contração muscular.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 42, p. 33 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Junção neuromuscular",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-043",
+  "statement": "Ponto em que o potencial de membrana (Vm) está mais próximo do potencial de equilíbrio do Na+",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Ponto A da figura"
+   },
+   {
+    "id": "b",
+    "text": "Ponto B da figura"
+   },
+   {
+    "id": "c",
+    "text": "Ponto C da figura"
+   },
+   {
+    "id": "d",
+    "text": "Ponto D da figura"
+   },
+   {
+    "id": "e",
+    "text": "Ponto E da figura"
+   },
+   {
+    "id": "f",
+    "text": "Ponto F da figura"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Durante um potencial de ação em uma célula nervosa, o Vm aproxima-se de ENa durante a rápida fase de despolarização, quando a permeabilidade da membrana ao Na+ (P ) aumenta em relação à sua permeabilidade ao K+ (P ). Em uma célula típica, o E é próximo de 60 milivolts. O V é mais próximo do ENa no ponto D desta figura. Nesse ponto, a relação entre PNa e PK é máxima.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 43, p. 34 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Potencial de membrana",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-044",
+  "statement": "Ponto em que a força motriz para o Na+ é máxima",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Ponto A da figura"
+   },
+   {
+    "id": "b",
+    "text": "Ponto B da figura"
+   },
+   {
+    "id": "c",
+    "text": "Ponto C da figura"
+   },
+   {
+    "id": "d",
+    "text": "Ponto D da figura"
+   },
+   {
+    "id": "e",
+    "text": "Ponto E da figura"
+   },
+   {
+    "id": "f",
+    "text": "Ponto F da figura"
+   }
+  ],
+  "correctChoiceId": "f",
+  "explanation": "A força motriz para o Na+ é maior no ponto em que V está mais afastado de E . Se E for muito positivo (cerca de 60 milivolts), Vm está mais distante de ENa no ponto F ou quando a célula está mais hiperpolarizada.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 44, p. 34 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Fisiologia da membrana, do nervo e do músculo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-045",
+  "statement": "Ponto em que a relação entre permeabilidade ao K+ e permeabilidade ao Na+ (PK/PNa) é máxima",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Ponto A da figura"
+   },
+   {
+    "id": "b",
+    "text": "Ponto B da figura"
+   },
+   {
+    "id": "c",
+    "text": "Ponto C da figura"
+   },
+   {
+    "id": "d",
+    "text": "Ponto D da figura"
+   },
+   {
+    "id": "e",
+    "text": "Ponto E da figura"
+   },
+   {
+    "id": "f",
+    "text": "Ponto F da figura"
+   }
+  ],
+  "correctChoiceId": "f",
+  "explanation": "De modo geral, o Vm está mais próximo do potencial de equilíbrio do íon mais permeante. Nas células nervosas, PK >> PNa em repouso. Em consequência, o Vm está relativamente mais próximo de EK. Durante a fase pós-potencial ou de hiperpolarização do potencial de ação, a relação entre PK e PNa é até mesmo maior do que em repouso, devido à abertura residual dos canais de K+ dependentes de voltagem e à inativação dos canais de Na+ dependentes de voltagem. P :P é máxima no ponto F, em que V torna-se mais próximo de EK.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 45, p. 34 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Potencial de ação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-046",
+  "statement": "Um experimento fisiológico é conduzido, em que um neurônio motor que normalmente inerva um músculo predominantemente rápido tipo II é anastomosado a um músculo predominantemente lento tipo I. Qual das opções a seguir tem maior probabilidade de diminuir o músculo tipo I após a cirurgia de transinervação?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Diâmetro da fibra"
+   },
+   {
+    "id": "b",
+    "text": "Atividade glicolítica"
+   },
+   {
+    "id": "c",
+    "text": "Velocidade de contração máxima"
+   },
+   {
+    "id": "d",
+    "text": "Conteúdo mitocondrial"
+   },
+   {
+    "id": "e",
+    "text": "Atividade de miosina ATPase"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "As fibras musculares têm plasticidade significativa, o que indica que suas características podem mudar, dependendo da frequência com a qual são estimuladas. Quando um nervo que inerva um músculo predominantemente rápido tipo II é anastomosado a um músculo predominantemente lento tipo I, o músculo tipo I é convertido em músculo tipo II. Em comparação com as fibras musculares tipo I, as fibras tipo II apresentam maior diâmetro, maior atividade glicolítica, maior velocidade máxima de contração, menor conteúdo mitocondrial e maior atividade de miosina ATPase. Por conseguinte, apenas o conteúdo mitocondrial diminui quando uma fibra tipo I é convertida em fibra tipo II.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 46, p. 34 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Contração do músculo esquelético",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-047",
+  "statement": "No experimento ilustrado na parte A da figura anterior, volumes iguais de soluções X, Y e Z são colocados em compartimentos de dois recipientes em formato de U. Os dois compartimentos de cada recipiente são separados por membranas semipermeáveis (i. e., membranas que são impermeáveis a íons e a grandes moléculas polares. A parte B ilustra a distribuição do líquido através das membranas em equilíbrio. Supondo a ocorrência da dissociação completa, identifique cada uma das soluções mostradas. [Figura no livro, p. 34 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Solução X: 1 M CaCl 2; Solução Y: 1 M NaCl; Solução Z: 1 M glicose"
+   },
+   {
+    "id": "b",
+    "text": "Solução X: 1 M glicose; Solução Y: 1 M NaCl; Solução Z: 1 M ClCl 2"
+   },
+   {
+    "id": "c",
+    "text": "Solução X: 1 M NaCl; Solução Y: 2 M glicose; Solução Z: 3 M CaCl 2"
+   },
+   {
+    "id": "d",
+    "text": "Solução X: 2 M NaCl; Solução Y: 1 M NaCl; Solução Z: Água pura"
+   },
+   {
+    "id": "e",
+    "text": "Solução X: Água pura; Solução Y: 1 M CaCl 2; Solução Z: 2 M glicose"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A redistribuição do volume de líquido mostrada na parte B reflete a difusão efetiva da água ou osmose, devido a diferenças na osmolaridade das soluções em ambos os lados da membrana semipermeável. A osmose ocorre de soluções com alta concentração de água para soluções de baixa concentração de água ou de uma baixa osmolaridade para uma alta osmolaridade. Na parte B, ocorreu osmose de X para Y e de Y para Z. Por conseguinte, a osmolaridade da solução Z é maior que a da solução Y, ao passo que a osmolaridade da solução Y é maior que a da solução X.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 47, p. 34 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Transporte através da membrana",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-048",
+  "statement": "O traçado A na figura representa um registro de potencial de ação típico em condições controladas de um neurônio normal em resposta a um estímulo de despolarização. Qual das seguintes perturbações poderia explicar a conversão da resposta mostrada no traçado A no potencial de ação mostrado no traçado B? [Figura no livro, p. 35 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Bloqueio dos canais de Na+ dependentes de voltagem"
+   },
+   {
+    "id": "b",
+    "text": "Bloqueio dos canais de K+ dependentes de voltagem"
+   },
+   {
+    "id": "c",
+    "text": "Bloqueio dos canais de vazamento de Na-K"
+   },
+   {
+    "id": "d",
+    "text": "Substituição dos canais de K+ dependentes de voltagem por canais de Ca2+ lentos"
+   },
+   {
+    "id": "e",
+    "text": "Substituição dos canais de Na+ dependentes de voltagem por canais de Ca2+ lentos"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "Os denominados canais de Ca2+ lentos apresentam uma taxa de inativação mais lenta, aumentando, assim, o tempo de sua abertura. Por sua vez, esse fenômeno retarda a fase de repolarização do potencial de ação, criando um platô antes da inativação dos canais.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 48, p. 35 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Potencial de ação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-049",
+  "statement": "Qual das seguintes perturbações poderia explicar a incapacidade do mesmo estímulo de deflagrar um potencial de ação no traçado C? [Figura no livro, p. 35 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Bloqueio dos canais de Na+ dependentes de voltagem"
+   },
+   {
+    "id": "b",
+    "text": "Bloqueio dos canais de K+ dependentes de voltagem"
+   },
+   {
+    "id": "c",
+    "text": "Bloqueio dos canais de vazamento de Na-K"
+   },
+   {
+    "id": "d",
+    "text": "Substituição dos canais de K+ dependentes de voltagem por canais de Ca2+ lentos"
+   },
+   {
+    "id": "e",
+    "text": "Substituição dos canais de Na+ dependentes de voltagem por canais de Ca2+ lentos"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Na ausência de hiperpolarização, a incapacidade de um estímulo excitatório de iniciar um potencial de ação tem maior probabilidade de resultar do bloqueio dos canais dependentes de voltagem, que são responsáveis pela geração da despolarização tudo ou nada. Nas células nervosas, esses canais são os canais de Na+ dependentes de voltagem.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 49, p. 35 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Potencial de ação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-050",
+  "statement": "Uma jogadora de futebol de 16 anos de idade sofreu uma fratura na tíbia esquerda. Após a imobilização da sua perna por 8 semanas, ela surpreendeu-se ao constatar que a circunferência do músculo gastrocnêmio esquerdo estava significativamente menor do que antes da fratura. Qual é a explicação mais provável?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Diminuição do número de fibras musculares individuais no músculo gastrocnêmio esquerdo"
+   },
+   {
+    "id": "b",
+    "text": "Diminuição do fluxo sanguíneo para o músculo, causada pela constrição da imobilização"
+   },
+   {
+    "id": "c",
+    "text": "Redução temporária da síntese proteica de actina e miosina"
+   },
+   {
+    "id": "d",
+    "text": "Aumento da atividade glicolítica no músculo afetado"
+   },
+   {
+    "id": "e",
+    "text": "Denervação progressiva"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "O músculo esquelético sofre remodelação contínua em resposta ao seu nível de utilização. Quando um músculo fica inativo por um longo período de tempo, a taxa de síntese das proteínas contráteis nas fibras musculares individuais diminui, levando a uma redução global da massa muscular. Essa redução reversível da massa muscular é denominada atrofia.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 50, p. 36 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Contração do músculo esquelético",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-051",
+  "statement": "Relacione o processo descrito com o tipo correto de transporte. Transporte sensível à ouabaína de íons Na+ do citosol para o líquido extracelular",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Difusão"
+   },
+   {
+    "id": "b",
+    "text": "Exocitose"
+   },
+   {
+    "id": "c",
+    "text": "Transporte ativo primário"
+   },
+   {
+    "id": "d",
+    "text": "Cotransporte"
+   },
+   {
+    "id": "e",
+    "text": "Contratransporte"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A ouabaína inibe a Na+/K+-ATPase. Essa enzima dependente de ATP transporta três íons Na+ para fora da célula para cada dois íons K+ transportados para o interior da célula. Trata-se de um exemplo clássico de transporte ativo primário.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 51, p. 36 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Transporte através da membrana",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-052",
+  "statement": "Relacione o processo descrito com o tipo correto de transporte. Captação de glicose no músculo esquelético",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Difusão"
+   },
+   {
+    "id": "b",
+    "text": "Exocitose"
+   },
+   {
+    "id": "c",
+    "text": "Transporte ativo primário"
+   },
+   {
+    "id": "d",
+    "text": "Cotransporte"
+   },
+   {
+    "id": "e",
+    "text": "Contratransporte"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A glicose é transportada para dentro das células musculares esqueléticas por difusão facilitada dependente de insulina.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 52, p. 36 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Contração do músculo esquelético",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-053",
+  "statement": "Relacione o processo descrito com o tipo correto de transporte. Transporte de Ca2+ dependente de Na+ do citosol para o líquido extracelular",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Difusão"
+   },
+   {
+    "id": "b",
+    "text": "Exocitose"
+   },
+   {
+    "id": "c",
+    "text": "Transporte ativo primário"
+   },
+   {
+    "id": "d",
+    "text": "Cotransporte"
+   },
+   {
+    "id": "e",
+    "text": "Contratransporte"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "A atividade da Na+/K+-ATPase mantém a concentração de K+ relativamente alta no interior da célula e a concentração de Na+ relativamente alta no líquido extracelular. Esse grande gradiente de concentração para o Na+ através da membrana plasmática, juntamente à carga negativa efetiva no interior da célula, impulsiona continuamente os íons Na+ do líquido extracelular para o citosol. Essa energia é utilizada para o transporte de outras moléculas, como o Ca2+, contra seus gradientes de concentração. Devido à necessidade de ATP para manter o gradiente de Na+ que impulsiona esse contratransporte, esse tipo de transporte é denominado transporte ativo secundário.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 53, p. 36 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Transporte através da membrana",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-054",
+  "statement": "Relacione o processo descrito com o tipo correto de transporte. Transporte de glicose do lúmen intestinal para o interior de uma célula epitelial intestinal",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Difusão"
+   },
+   {
+    "id": "b",
+    "text": "Exocitose"
+   },
+   {
+    "id": "c",
+    "text": "Transporte ativo primário"
+   },
+   {
+    "id": "d",
+    "text": "Cotransporte"
+   },
+   {
+    "id": "e",
+    "text": "Contratransporte"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "De modo muito semelhante ao contratransporte de Na+/Ca2+, a forte tendência do Na+ de atravessar a membrana plasmática para alcançar o citosol pode ser aproveitada por proteínas transportadoras e utilizada para o cotransporte de moléculas contra os seus gradientes de concentração para dentro do citosol. Um exemplo desse tipo de cotransporte secundário é o transporte da glicose no interior das células epiteliais intestinais.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 54, p. 36 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Transporte através da membrana",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-055",
+  "statement": "Relacione o processo descrito com o tipo correto de transporte. Movimento de íons Na+ para o interior de um neurônio durante a fase de ascensão de um potencial de ação",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Difusão"
+   },
+   {
+    "id": "b",
+    "text": "Exocitose"
+   },
+   {
+    "id": "c",
+    "text": "Transporte ativo primário"
+   },
+   {
+    "id": "d",
+    "text": "Cotransporte"
+   },
+   {
+    "id": "e",
+    "text": "Contratransporte"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Durante a rápida fase de despolarização de um potencial de ação nervoso, os canais de Na+ dependentes de voltagem se abrem e permitem o influxo de íons Na+ para dentro do citosol. O transporte através dos canais da membrana é um exemplo de difusão.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 55, p. 36 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Potencial de ação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-056",
+  "statement": "Os traçados A, B e C da figura anterior resumem as alterações no potencial de membrana (Vm) e às permeabilidades de membrana (P) subjacentes que ocorrem em um neurônio ao longo de um potencial de ação. Selecione a combinação que identifica cada um dos traçados. [Figura no livro, p. 36 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Traçado A: P K; Traçado B: V m; Traçado C: P Na"
+   },
+   {
+    "id": "b",
+    "text": "Traçado A: P K :P Na; Traçado B: V m; Traçado C: P K"
+   },
+   {
+    "id": "c",
+    "text": "Traçado A: P Na; Traçado B: V m; Traçado C: P K"
+   },
+   {
+    "id": "d",
+    "text": "Traçado A: V m; Traçado B: P K; Traçado C: P Na"
+   },
+   {
+    "id": "e",
+    "text": "Traçado A: V m; Traçado B: P Na; Traçado C: P K"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "O traçado A exibe a forma característica de um potencial de ação, incluindo a rápida despolarização seguida de rápida repolarização, que, temporariamente, ultrapassa o potencial de repouso. O traçado B ilustra melhor a mudança de PNa que ocorre durante um potencial de ação. O rápido aumento de PNa ocorre de forma estreitamente paralela à fase de rápida despolarização do potencial de ação. O traçado C ilustra melhor o início lento do aumento de P , que reflete a abertura dos canais de K+ dependentes de voltagem.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 56, p. 36 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Potencial de ação",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-057",
+  "statement": "Uma mulher de 45 anos de idade é admitida na emergência de um hospital universitário após um acidente automobilístico, em que graves lacerações do punho esquerdo seccionaram um tendão muscular importantee as extremidades seccionadas do tendão foram sobrepostas por uma distância de 6 mm para facilitar a sutura sua religação. Qual das opções a seguir pode ocorrer após 3 semanas, em comparação com o músculo antes da lesão. Suponha que a série de crescimento dos sarcômeros não possa ser completada em 3 semanas.",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Tensão passiva: Diminuição; Tensão ativa máxima: Diminuição"
+   },
+   {
+    "id": "b",
+    "text": "Tensão passiva: Diminuição; Tensão ativa máxima: Aumento"
+   },
+   {
+    "id": "c",
+    "text": "Tensão passiva: Aumento; Tensão ativa máxima: Aumento"
+   },
+   {
+    "id": "d",
+    "text": "Tensão passiva: Aumento; Tensão ativa máxima: Diminuição"
+   },
+   {
+    "id": "e",
+    "text": "Tensão passiva: Sem alteração; Tensão ativa máxima: Sem alteração"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O estiramento do músculo para facilitar a religação dos tendões leva ao aumento da tensão passiva ou pré-carga. Isso causa o aumento do comprimento do músculo além de seu comprimento ideal, o que, por sua vez, leva à diminuição da tensão ativa máxima que pode ser gerada pelo músculo. A razão pela qual a tensão ativa máxima diminui é que a interdigitação dos filamentos de actina e de miosina diminui quando o músculo está estirado; a interdigitação de um músculo é normalmente ótima no seu comprimento de repouso.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 57, p. 37 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Contração do músculo esquelético",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-058",
+  "statement": "O diagrama de comprimento-tensão anterior foi obtido de um músculo esquelético com números iguais de fibras vermelhas e brancas. Foram utilizados estímulos tetânicos supramáximos para iniciar uma contração isométrica em cada comprimento do músculo estudado. O comprimento em repouso foi de 20 cm. Qual é a quantidade máxima de tensão ativa que o músculo é capaz de gerar com uma pré-carga de 100 gramas? [Figura no livro, p. 37 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "145 a 155 g"
+   },
+   {
+    "id": "b",
+    "text": "25 a 35 g"
+   },
+   {
+    "id": "c",
+    "text": "55 a 65 g"
+   },
+   {
+    "id": "d",
+    "text": "95 a 105 g"
+   },
+   {
+    "id": "e",
+    "text": "Esse valor não pode ser determinado"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A figura mostra a relação entre a pré-carga ou tensão passiva (curva Z), a tensão total (curva X) e a tensão ativa (curva Y). A tensão ativa não pode ser medida diretamente: trata-se da diferença entre a tensão total e a tensão passiva. Para responder a essa pergunta, o estudante precisa encontrar primeiro onde 100 g cruzam a curva de pré-carga (curva de tensão passiva) e, em seguida, passar para a curva de tensão ativa. É possível observar que uma pré-carga de 100 g está associada a uma tensão total de pouco mais de 150 g e a uma tensão ativa de pouco mais de 50 g. Observe que a tensão ativa é igual à tensão total menos a tensão passiva, conforme discutido. Desenhar essas três curvas de modo que sejam matematicamente corretas não é uma tarefa fácil. Por conseguinte, o estudante deve reconhecer que a tensão ativa pode não ser igual à tensão total menos a tensão passiva em todos os pontos da figura mostrada aqui, bem como nas figuras da United States Medical Licensing Examination.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 58, p. 37 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Contração do músculo esquelético",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-059",
+  "statement": "Sabe-se que a sensibilidade do aparelho contrátil do músculo liso ao cálcio aumenta no estado estável em condições normais. Esse aumento na sensibilidade ao cálcio pode ser atribuído à diminuição dos níveis de qual das seguintes substâncias?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Actina"
+   },
+   {
+    "id": "b",
+    "text": "Trifosfato de adenosina (ATP)"
+   },
+   {
+    "id": "c",
+    "text": "Complexo cálcio-calmodulina"
+   },
+   {
+    "id": "d",
+    "text": "Calmodulina"
+   },
+   {
+    "id": "e",
+    "text": "Fosfatase da cadeia leve de miosina (MLCP)"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "O músculo liso é singular na sua capacidade de gerar vários graus de tensão em uma concentração constante de cálcio intracelular. Essa mudança na sensibilidade do músculo liso ao cálcio pode ser atribuída a diferenças na atividade da MLCP. A contração do músculo liso ocorre quando a cadeia leve de miosina é fosforilada pelas ações da quinase da cadeia leve de miosina (MLCK). A MLCP é uma fosfatase, que pode desfosforilar a cadeia leve de miosina, tornando-a inativa e atenuando, assim, a contração muscular. Alternativa A: tanto a actina quanto a miosina são componentes importantes do aparelho contrátil do músculo liso, de forma muito semelhante à do músculo esquelético e do músculo cardíaco; todavia, esses componentes não desempenham um papel na sensibilidade ao cálcio. Alternativa B: o ATP é necessário para a contração do músculo liso. Deve-se esperar que os níveis reduzidos de ATP diminuam a capacidade de contração do músculo liso, mesmo na presença de níveis elevados de cálcio. Alternativa C: o complexo cálcio-calmodulina liga-se à MLCK, o que leva à fosforilação da cadeia leve de miosina. Uma diminuição do complexo cálcio-calmodulina deve atenuar a contração do músculo liso. Alternativa D: mais uma vez, a ligação de íons cálcio à calmodulina constitui uma etapa inicial na ativação do aparelho contrátil do músculo liso.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 59, p. 38 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Contração do músculo esquelético",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-060",
+  "statement": "Qual das opções a seguir descreve melhor uma diferença fisiológica entre a contração do músculo liso em comparação com a contração dos músculos cardíaco e esquelético?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Independentemente de Ca2+"
+   },
+   {
+    "id": "b",
+    "text": "Não necessita de um potencial de ação"
+   },
+   {
+    "id": "c",
+    "text": "Necessita de mais energia"
+   },
+   {
+    "id": "d",
+    "text": "Duração mais curta"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "O músculo liso pode ser estimulado a se contrair sem a geração de um potencial de ação, ao passo que tanto o músculo cardíaco quanto o músculo esquelético necessitam de um potencial de ação. O músculo liso pode se contrair em resposta a qualquer estímulo capaz de aumentar a concentração citosólica de Ca2+, o que inclui substâncias que abrem os canais de Ca2+, despolarização sublimiar e uma variedade de fatores teciduais e hormônios circulantes que estimulam a liberação das reservas intracelulares de Ca2+. A contração do músculo liso utiliza menos energia e dura mais tempo em comparação com a do músculo esquelético e do músculo cardíaco. A contração do músculo liso é fortemente dependente de Ca2+.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 60, p. 38 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Contração do músculo esquelético",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p02-061",
+  "statement": "A figura à direita mostra a relação força-velocidade para contrações do músculo esquelético. As distinções nas três curvas resultam de diferenças em qual das seguintes opções? [Figura no livro, p. 38 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Frequência da contração muscular"
+   },
+   {
+    "id": "b",
+    "text": "Hipertrofia"
+   },
+   {
+    "id": "c",
+    "text": "Massa muscular"
+   },
+   {
+    "id": "d",
+    "text": "Atividade da miosina ATPase"
+   },
+   {
+    "id": "e",
+    "text": "Recrutamento de unidades motoras"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A figura mostra que a velocidade máxima de encurtamento (Vmáx) ocorre quando não há pós-carga no músculo (força = 0). O aumento da pós-carga diminui a velocidade de encurtamento até que um ponto seja alcançado, em que o encurtamento não ocorre (contração isométrica), e a velocidade de contração é, portanto, 0 (quando a curva cruza o eixo x). A velocidade máxima de encurtamento é determinada pela atividade de ATPase do músculo, aumentando para valores altos quando a atividade da ATPase está elevada. Alternativa A: o aumento da frequência da contração muscular aumentará a carga que um músculo pode levantar dentro dos seus limites, porém não afetará a velocidade de contração. Alternativas B, C e E: a hipertrofia muscular, o aumento da massa muscular e o recrutando de unidades motoras adicionais aumentarão a carga máxima que um músculo pode levantar, porém não afetarão a velocidade máxima de contração. Um paciente apresenta frequência cardíaca em repouso de 82 batimentos por minuto (bpm), pressão arterial (PA) normal e temperatura corporal normal. Utilize o diagrama (alça) de pressão-volume do ventrículo esquerdo (VE) a seguir para responder às Perguntas 1 a 4.",
+  "reference": "Parte 2 (Fisiologia da membrana, do nervo e do músculo), questão 61, p. 38 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Contração do músculo esquelético",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ }
+]

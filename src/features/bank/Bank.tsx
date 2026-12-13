@@ -8,7 +8,7 @@ import {
 } from '../../domain/question/filters';
 import {
   buildSession,
-  isAnswerable,
+  // isAnswerable,
   type SessionOptions,
 } from '../../domain/question/session';
 import { messages } from '../../shared/i18n/messages';
@@ -22,6 +22,7 @@ interface BankProps {
   onStart: (questions: readonly Question[], mode: SessionMode) => void;
 }
 
+/* Filtros desativados temporariamente.
 const FILTER_FIELDS = [
   'cycle',
   'subject',
@@ -39,9 +40,12 @@ function uniqueValues(
     ...new Set(questions.map((question) => question[field]).filter(Boolean)),
   ].sort((a, b) => a.localeCompare(b, 'pt-BR', { numeric: true }));
 }
+*/
 
 export function Bank({ questions, attempts, onStart }: BankProps) {
-  const [filters, setFilters] = useState<QuestionFilters>(emptyQuestionFilters);
+  // Filtros desativados temporariamente: a sessão usa todas as questões.
+  // const [filters, setFilters] = useState<QuestionFilters>(emptyQuestionFilters);
+  const filters: QuestionFilters = emptyQuestionFilters();
   const [mode, setMode] = useState<SessionMode>('study');
   const [options, setOptions] = useState<SessionOptions>({
     progress: 'all',
@@ -50,12 +54,13 @@ export function Bank({ questions, attempts, onStart }: BankProps) {
   });
   const filtered = filterQuestions(questions, filters);
   const session = buildSession(filtered, attempts, options, () => 0.5);
-  const drafts = filtered.filter((question) => !isAnswerable(question)).length;
-  const hasFilters = Object.values(filters).some(Boolean);
+  // const drafts = filtered.filter((question) => !isAnswerable(question)).length;
+  // const hasFilters = Object.values(filters).some(Boolean);
 
   return (
     <div className="bank-layout">
       <h1 className="page-title">{messages.bank.title}</h1>
+      {/* Filtros desativados temporariamente.
       <Card
         title={messages.bank.filters}
         aside={
@@ -93,6 +98,7 @@ export function Bank({ questions, attempts, onStart }: BankProps) {
           ))}
         </div>
       </Card>
+      */}
       <Card title={messages.bank.session} className="session-card">
         <SessionSettings
           mode={mode}
@@ -101,12 +107,14 @@ export function Bank({ questions, attempts, onStart }: BankProps) {
           onOptions={setOptions}
         />
         <div className="session-footer">
+          {/* Contagem de questões desativada temporariamente.
           <p className="session-count" aria-live="polite">
             <strong>{messages.bank.found(session.length)}</strong>
             {drafts > 0 && (
               <span className="hint">{messages.bank.drafts(drafts)}</span>
             )}
           </p>
+          */}
           <Button
             disabled={session.length === 0}
             onClick={() =>

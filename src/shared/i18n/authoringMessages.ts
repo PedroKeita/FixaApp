@@ -17,8 +17,12 @@ export const authoringMessages = {
   savedPublished: 'Questão salva e pronta para resolver.',
   savedDraft: 'Questão salva como rascunho: marque o gabarito para resolvê-la.',
   importTitle: 'Importar planilha ou pacote',
-  importText: 'Arquivos CSV ou JSON de pacote.',
-  imported: (count: number) => `${count} questões importadas.`,
+  importText:
+    'Arquivos CSV ou JSON de pacote. Pode escolher vários de uma vez.',
+  imported: (count: number, files = 1) =>
+    files > 1
+      ? `${count} questões importadas de ${files} arquivos.`
+      : `${count} questões importadas.`,
   duplicates: (ids: string) =>
     `Importação cancelada: IDs já existentes ou repetidos (${ids}).`,
   backupTitle: 'Backup',

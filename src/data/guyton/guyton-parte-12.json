@@ -1,0 +1,2972 @@
+[
+ {
+  "id": "guyton-p12-001",
+  "statement": "Um homem de 25 anos de idade sofre graves lesões em um acidente de carro. Após 6 semanas de nutrição parenteral total (alimentação intravenosa), o estômago e o intestino delgado dele apresentam atrofia substancial. A falta de qual dos seguintes hormônios gastrointestinais é mais provavelmente responsável pela atrofia observada nesse homem?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Colecistoquinina"
+   },
+   {
+    "id": "b",
+    "text": "Gastrina"
+   },
+   {
+    "id": "c",
+    "text": "Peptídio insulinotrópico glicose-dependente (GIP)"
+   },
+   {
+    "id": "d",
+    "text": "Motilina"
+   },
+   {
+    "id": "e",
+    "text": "Secretina"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A gastrina é secretada principalmente pelas células G do antro do estômago. As principais ações da gastrina consistem em: (1) estimulação da secreção de ácido gástrico e (2) estimulação do crescimento da mucosa por todo o trato gastrointestinal.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 1, p. 318 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Secreção gástrica",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-002",
+  "statement": "Uma mulher de 43 anos de idade ingere uma refeição que consiste em 70% de carboidratos, 20% de proteínas e 10% de gordura. Seis horas após consumir a refeição, contrações peristálticas intensas movem-se do estômago dela em direção ao cólon durante um período de cerca de 90 minutos. Qual dos seguintes hormônios tem maior probabilidade de mediar as intensas contrações peristálticas nessa mulher?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Colecistoquinina"
+   },
+   {
+    "id": "b",
+    "text": "Gastrina"
+   },
+   {
+    "id": "c",
+    "text": "Peptídio insulinotrópico glicose-dependente (GIP)"
+   },
+   {
+    "id": "d",
+    "text": "Motilina"
+   },
+   {
+    "id": "e",
+    "text": "Secretina"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A motilina é secretada pelo duodeno e pelo jejuno durante o jejum, e a única função conhecida desse hormônio consiste em aumentar a motilidade gastrointestinal. Ela é liberada de modo cíclico e estimula as ondas de motilidade gastrointestinal, denominadas complexos mioelétricos interdigestivos (ou complexos de motilidade migratória), que se movem pelo estômago e pelo intestino delgado a cada 90 minutos em uma pessoa que esteve em jejum. O propósito dos complexos mioelétricos interdigestivos consiste em remover o resíduo alimentar do intestino, o que diminui o crescimento bacteriano. Por essa razão, os eles também são denominados contrações de manutenção.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 2, p. 318 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Controle neural e hormonal",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-003",
+  "statement": "A gordura dietética pode causar a liberação de todos os seguintes hormônios gastrointestinais, EXCETO um. Qual é a EXCEÇÃO?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Colecistoquinina"
+   },
+   {
+    "id": "b",
+    "text": "Gastrina"
+   },
+   {
+    "id": "c",
+    "text": "Peptídio insulinotrópico glicose-dependente (GIP)"
+   },
+   {
+    "id": "d",
+    "text": "Motilina"
+   },
+   {
+    "id": "e",
+    "text": "Secretina"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A gastrina é secretada em resposta à estimulação vagal, bem como a estímulos associados à ingestão de uma refeição, como distensão do estômago e produtos de degradação das proteínas. Entretanto, a gordura não causa a liberação de gastrina, como o faz com outros hormônios gastrointestinais.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 3, p. 318 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Digestão e absorção",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-004",
+  "statement": "Um homem de 90 anos de idade com insuficiência cardíaca congestiva explica ao seu médico que ele apresenta dor torácica surda e indistinta quando consome uma grande refeição. Qual dos seguintes mecanismos pode explicar mais adequadamente a causa da dor torácica isquêmica após uma grande refeição nesse paciente?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Vasoconstrição das arteríolas do músculo esquelético"
+   },
+   {
+    "id": "b",
+    "text": "Vasoconstrição das arteríolas intestinais"
+   },
+   {
+    "id": "c",
+    "text": "Vasodilatação das arteríolas do músculo esquelético"
+   },
+   {
+    "id": "d",
+    "text": "Vasodilatação das arteríolas intestinais"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Em condições normais, o fluxo sanguíneo do trato gastrointestinal está diretamente relacionado com o nível de atividade local. Por exemplo, após uma refeição, a atividade motora, a atividade secretora e a atividade absortiva aumentam; de modo semelhante, o fluxo sanguíneo aumenta acentuadamente. O aumento do fluxo sanguíneo é produzido pela vasodilatação dos vasos sanguíneos intestinais. O aumento do débito cardíaco associado ao consumo de uma grande refeição é a causa da dor torácica isquêmica nesse homem.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 4, p. 318 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Digestão e absorção",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-005",
+  "statement": "Um estudo clínico é realizado para testar um análogo da pilocarpina recém-desenvolvido. Os indivíduos do teste que recebem o análogo apresentam aumento muito acentuado do fluxo salivar. Quais das seguintes alterações têm maior probabilidade de ocorrer nos eletrólitos salivares após o tratamento com o análogo da pilocarpina?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Diminuição da concentração de sódio; aumento da concentração de cloreto"
+   },
+   {
+    "id": "b",
+    "text": "Diminuição da concentração de sódio; aumento da concentração de potássio"
+   },
+   {
+    "id": "c",
+    "text": "Aumento da concentração de sódio; diminuição da concentração de cloreto"
+   },
+   {
+    "id": "d",
+    "text": "Aumento da concentração de sódio; diminuição da concentração de potássio"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Os íons sódio são ativamente reabsorvidos dos ductos salivares, ao passo que os íons potássio são ativamente secretados em troca do sódio. Quando há elevação do fluxo salivar, cada unidade de saliva permanece menos tempo nos ductos salivares. Portanto, há menos tempo para a absorção de sódio (aumento da concentração de sódio) e menos tempo para a secreção de potássio (diminuição da concentração de potássio).",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 5, p. 319 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Digestão e absorção",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-006",
+  "statement": "Um estudante de 24 anos de idade com síndrome viral intestinal aguda apresenta intolerância a laticínios de início recente. O estudante nunca apresentou intolerância a produtos lácteos antes da infecção. Qual das seguintes recomendações você deve fornecer a esse estudante?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Nenhuma recomendação dietética"
+   },
+   {
+    "id": "b",
+    "text": "Evitar permanentemente o consumo de laticínios"
+   },
+   {
+    "id": "c",
+    "text": "Evitar permanentemente o consumo de frutas"
+   },
+   {
+    "id": "d",
+    "text": "Evitar temporariamente os laticínios"
+   },
+   {
+    "id": "e",
+    "text": "Evitar temporariamente o consumo de frutas"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Esse estudante apresenta intolerância à lactose temporária, devido à perda temporária da enzima lactase. A lactase é uma enzima da borda em escova, cuja produção pode ficar temporariamente deprimida após uma infecção viral intestinal (gastroenterite viral).",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 6, p. 319 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Digestão e absorção",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-007",
+  "statement": "Uma mulher de 46 anos de idade consome uma refeição que consiste em 60% de carboidratos, 30% de proteínas e 10% de gordura. Qual substância tem maior probabilidade de mediar a diminuição da secreção de ácido gástrico nessa mulher?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Apenas gastrina"
+   },
+   {
+    "id": "b",
+    "text": "Apenas secretina"
+   },
+   {
+    "id": "c",
+    "text": "Apenas colecistoquinina"
+   },
+   {
+    "id": "d",
+    "text": "Apenas somatostatina"
+   },
+   {
+    "id": "e",
+    "text": "Secretina e colecistoquinina"
+   },
+   {
+    "id": "f",
+    "text": "Secretina e somatostatina"
+   },
+   {
+    "id": "g",
+    "text": "Secretina, gastrina e somatostatina"
+   }
+  ],
+  "correctChoiceId": "f",
+  "explanation": "A presença de ácido, gordura, produtos de degradação das proteínas, líquidos hiperosmóticos ou hiposmóticos ou qualquer fator irritante na parte superior do intestino delgado provoca a liberação de vários hormônios intestinais. Um deles é a secretina, que é particularmente importante para a estimulação da secreção pancreática de bicarbonato. Entretanto, a secretina opõe-se à secreção de ácido gástrico. Três outros hormônios – peptídio insulinotrópico glicose-dependente (GIP) (anteriormente denominado peptídio inibidor gástrico), peptídio intestinal vasoativo e somatostatina – também têm efeitos discretos a moderados na inibição da secreção de ácido gástrico.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 7, p. 319 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Secreção gástrica",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-008",
+  "statement": "Uma mulher de 35 anos de idade é admitida no serviço de emergência devido à presença de dor intensa no quadrante direito superior e febre. A mulher evacua fezes cor de argila. O índice de massa corporal é de 51 kg/m2 (faixa normal de 18,5 a 25 kg/m2). O exame físico revela sinal de Murphy positivo. A frequência cardíaca é de 105 batimentos por minuto (bpm) e a pressão arterial é de 102/65 mmHg. A tomografia computadorizada (TC) revela a presença de massa no esfíncter de Oddi. Essa mulher corre risco de desenvolver qual dos seguintes problemas agudos?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Ascite"
+   },
+   {
+    "id": "b",
+    "text": "Doença de Crohn"
+   },
+   {
+    "id": "c",
+    "text": "Câncer de esôfago"
+   },
+   {
+    "id": "d",
+    "text": "Gastrite"
+   },
+   {
+    "id": "e",
+    "text": "Pancreatite"
+   },
+   {
+    "id": "f",
+    "text": "Doença ulcerosa péptica"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "As mesmas células que secretam enzimas proteolíticas nos ácinos do pâncreas secretam simultaneamente outra substância, denominada inibidor da tripsina; essa substância impede a ativação da tripsina tanto no interior das células secretoras quanto nos ácinos e ductos do pâncreas. Quando o pâncreas sofre uma lesão grave, ou quando ocorre bloqueio de um ducto, pode haver acúmulo de grandes quantidades de suco pancreático. Nessas condições, o efeito do inibidor da tripsina é frequentemente suplantado, e, nesse caso, as secreções pancreáticas tornam-se ativadas muito rápido e, literalmente, podem digerir grandes porções do pâncreas em poucas horas, produzindo a condição denominada pancreatite aguda. A mulher obesa descrita nessa pergunta apresenta obstrução do esfíncter de Oddi por cálculos biliares, o que provoca o acúmulo de suco pancreático no pâncreas, levando à autodigestão do pâncreas.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 8, p. 319 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Digestão e absorção",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-009",
+  "statement": "Qual das alternativas a seguir descreve melhor o mecanismo de movimento da frutose através da membrana celular luminal de um enterócito em um adulto normal?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Endocitose"
+   },
+   {
+    "id": "b",
+    "text": "Exocitose"
+   },
+   {
+    "id": "c",
+    "text": "Difusão facilitada"
+   },
+   {
+    "id": "d",
+    "text": "Difusão passiva"
+   },
+   {
+    "id": "e",
+    "text": "Transporte ativo primário"
+   },
+   {
+    "id": "f",
+    "text": "Transporte ativo secundário"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "O transporte de frutose não ocorre pelo mecanismo de cotransporte de sódio utilizado para a absorção de glicose e de galactose. Em vez disso, a frutose é transportada por difusão facilitada ao longo de todo o epitélio intestinal, e não está acoplada com o transporte de sódio.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 9, p. 319 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Digestão e absorção",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-010",
+  "statement": "Um homem de 65 anos de idade com histórico de 30 anos de alcoolismo e doença hepática consulta o médico devido à ocorrência de inchaço do abdome. Qual dos seguintes conjuntos de alterações tem maior probabilidade de ser observado na circulação esplâncnica desse homem?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Pressão hidrostática capilar elevada; pressão coloidosmótica do plasma baixa"
+   },
+   {
+    "id": "b",
+    "text": "Pressão hidrostática capilar baixa; pressão coloidosmótica do plasma elevada"
+   },
+   {
+    "id": "c",
+    "text": "Pressão hidrostática capilar elevada; pressão coloidosmótica do plasma elevada"
+   },
+   {
+    "id": "d",
+    "text": "Pressão hidrostática capilar baixa; pressão coloidosmótica do plasma baixa"
+   },
+   {
+    "id": "e",
+    "text": "Pressão hidrostática capilar normal; pressão coloidosmótica do plasma elevada"
+   },
+   {
+    "id": "f",
+    "text": "Pressão hidrostática capilar elevada; pressão coloidosmótica do plasma normal"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Quando as células do parênquima hepático são destruídas, elas são substituídas por tecido fibroso, que, por fim, se contrai ao redor dos vasos sanguíneos, elevando a pressão em todo o sistema vascular portal do trato gastrointestinal, com consequente aumento da pressão hidrostática capilar. A pressão capilar elevada provoca a transdução de líquido na cavidade abdominal, com formação de ascite. A formação de líquido ascítico é ainda mais aumentada pelos níveis de albumina mais baixos do que o normal (diminuição da pressão coloidosmótica do plasma), visto que a produção de albumina é menor do que o normal na presença de doença hepática.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 10, p. 320 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Fisiologia digestiva",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-011",
+  "statement": "A assimilação gastrointestinal de proteínas inclui: (1) absorção pelos enterócitos, (2) ações proteolíticas da pepsina, (3) liberação de colecistoquinina e (4) ações proteolíticas das enzimas pancreáticas. Qual das alternativas a seguir descreve melhor a ordem temporal correta dos eventos para a assimilação das proteínas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "4, 3, 2, 1"
+   },
+   {
+    "id": "b",
+    "text": "2, 3, 4, 1"
+   },
+   {
+    "id": "c",
+    "text": "3, 4, 2, 1"
+   },
+   {
+    "id": "d",
+    "text": "3, 4, 1, 2"
+   },
+   {
+    "id": "e",
+    "text": "2, 1, 4, 3"
+   },
+   {
+    "id": "f",
+    "text": "4, 2, 1, 3"
+   },
+   {
+    "id": "g",
+    "text": "1, 2, 3, 4"
+   },
+   {
+    "id": "h",
+    "text": "2, 3, 1, 4"
+   },
+   {
+    "id": "i",
+    "text": "1, 3, 2, 4"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A assimilação de proteínas significa a sua digestão e absorção. A digestão das proteínas começa no estômago, com a ação da pepsina (item 2). Em seguida, a presença de gordura e de proteína no intestino delgado estimula a liberação de colecistoquinina (item 3). Então, a colecistoquinina provoca liberação de enzimas proteolíticas do pâncreas (item 4). Por fim, os produtos de digestão das proteínas são absorvidos pelos enterócitos da parede intestinal (item 1).",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 11, p. 320 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Digestão e absorção",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-012",
+  "statement": "Todos os seguintes eventos têm probabilidade de ocorrer durante o vômito, EXCETO um. Qual é a EXCEÇÃO?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Antiperistaltismo"
+   },
+   {
+    "id": "b",
+    "text": "Abertura do esfíncter esofágico inferior"
+   },
+   {
+    "id": "c",
+    "text": "Respiração profunda"
+   },
+   {
+    "id": "d",
+    "text": "Contração do diafragma"
+   },
+   {
+    "id": "e",
+    "text": "Abertura da glote"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "Uma vez que o centro do vômito foi estimulado o suficiente e o ato do vômito foi iniciado, os primeiros efeitos são os seguintes: (1) respiração profunda; (2) elevação do osso hioide e da laringe, para tracionar o esfíncter esofágico superior aberto; (3) fechamento da glote, para evitar o fluxo de vômito para dentro dos pulmões; e (4) elevação do palato mole, para fechar as narinas posteriores. Em seguida, ocorre uma forte contração do diafragma para baixo, juntamente à contração simultânea de todos os músculos da parede abdominal, que comprime o estômago entre o diafragma e os músculos abdominais, elevando a pressão intragástrica até um alto nível. Por fim, o esfíncter esofágico inferior relaxa por completo, possibilitando a expulsão do conteúdo gástrico para cima, através do esôfago e da boca.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 12, p. 320 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Motilidade gastrointestinal",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-013",
+  "statement": "O único processo quantitativamente mais significativo para a absorção de nutrientes no intestino delgado é o estabelecimento de um gradiente eletroquímico para qual dos seguintes íons?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Cálcio"
+   },
+   {
+    "id": "b",
+    "text": "Cloreto"
+   },
+   {
+    "id": "c",
+    "text": "Magnésio"
+   },
+   {
+    "id": "d",
+    "text": "Potássio"
+   },
+   {
+    "id": "e",
+    "text": "Sódio"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "O gradiente eletroquímico para o sódio resulta do transporte ativo de íons sódio através das membranas basolaterais dos enterócitos e dos espaços intersticiais adjacentes. Esse gradiente eletroquímico para o sódio impulsiona o transporte ativo secundário de muitos nutrientes diferentes nas células epiteliais da parede intestinal, incluindo glicose, galactose e vários aminoácidos.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 13, p. 320 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Digestão e absorção",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-014",
+  "statement": "Qual parte da vilosidade ilustrada a seguir tem maior probabilidade de apresentar a menor pressão de oxigênio em condições fisiológicas normais?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A"
+   },
+   {
+    "id": "b",
+    "text": "B"
+   },
+   {
+    "id": "c",
+    "text": "C"
+   },
+   {
+    "id": "d",
+    "text": "D"
+   },
+   {
+    "id": "e",
+    "text": "E"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "O fluxo arterial na vilosidade e o fluxo venoso para fora da vilosidade seguem em direções opostas um em relação ao outro, e os vasos estão em estreita aposição uns com os outros. Em virtude desse arranjo vascular, uma grande parte do oxigênio do sangue difunde-se diretamente das arteríolas para as vênulas adjacentes, sem ser transportado no sangue até as pontas das vilosidades. Até 80% do oxigênio pode seguir essa via de curto-circuito e, portanto, não está disponível para as funções metabólicas locais das vilosidades.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 14, p. 320 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Fisiologia digestiva",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-015",
+  "statement": "Um estudante de 24 anos de idade consome uma refeição que consiste em 50% de carboidratos, 30% de proteínas e 20% de gordura. O estudante sente a necessidade de defecar 20 minutos após consumir a refeição. Qual das alternativas a seguir descreve melhor a ação direta que promove a necessidade de defecar nesse estudante?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Relaxamento do piloro"
+   },
+   {
+    "id": "b",
+    "text": "Relaxamento do duodeno"
+   },
+   {
+    "id": "c",
+    "text": "Distensão do jejuno"
+   },
+   {
+    "id": "d",
+    "text": "Distensão da parede retal"
+   },
+   {
+    "id": "e",
+    "text": "Contração do esfíncter externo do ânus"
+   },
+   {
+    "id": "f",
+    "text": "Contração do esfíncter interno do ânus"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Quando as fezes entram no reto, a distensão da parede retal inicia sinais aferentes, que se propagam pelo plexo mioentérico para iniciar as ondas peristálticas no cólon descendente, no sigmoide e no reto, forçando as fezes em direção ao ânus. À medida que a onda peristáltica se aproxima do ânus, o esfíncter interno do ânus é relaxado por sinais inibitórios do plexo mioentérico; se o esfíncter externo do ânus também for conscientemente relaxado de modo voluntário ao mesmo tempo, ocorre a defecação.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 15, p. 321 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Motilidade gastrointestinal",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-016",
+  "statement": "A regulação da secreção de ácido gástrico em resposta a uma refeição envolve os seguintes eventos: (1) diminuição do pH do conteúdo gástrico, (2) aumento do pH do conteúdo gástrico, (3) aumento da taxa de secreção de ácido e (4) diminuição da taxa de secreção de ácido. Qual das alternativas a seguir descreve melhor a ordem temporal correta dos eventos ao longo de um período de 4 ou 5 horas após a refeição?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "4, 3, 2, 1"
+   },
+   {
+    "id": "b",
+    "text": "3, 1, 4, 2"
+   },
+   {
+    "id": "c",
+    "text": "3, 4, 1, 2"
+   },
+   {
+    "id": "d",
+    "text": "2, 1, 4, 3"
+   },
+   {
+    "id": "e",
+    "text": "4, 2, 1, 3"
+   },
+   {
+    "id": "f",
+    "text": "1, 2, 3, 4"
+   },
+   {
+    "id": "g",
+    "text": "2, 3, 1, 4"
+   },
+   {
+    "id": "h",
+    "text": "1, 3, 2, 4"
+   }
+  ],
+  "correctChoiceId": "g",
+  "explanation": "Quando o alimento entra no estômago, o pH do conteúdo gástrico aumenta, visto que o alimento tampona o ácido (item 2). O aumento do pH diminui a secreção de somatostatina pelas células delta na parede do estômago, o que leva ao aumento da taxa de secreção de ácido (item 3). O pH do conteúdo gástrico permanece elevado até que a capacidade de tamponamento do alimento seja saturada. Em seguida, o pH do conteúdo gástrico diminui (item 1), o que estimula a secreção de somatostatina. A somatostatina diminui a taxa de secreção de ácido (item 4) por uma ação direta sobre as células parietais, bem como pela diminuição da liberação de gastrina das células G.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 16, p. 321 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Secreção gástrica",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-017",
+  "statement": "São obtidas biópsias das mucosas antral e duodenal de uma mulher de 48 anos de idade. Qual dos seguintes hormônios pode ser encontrado em homogeneizados de tecido de ambos os locais?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Secretina"
+   },
+   {
+    "id": "b",
+    "text": "Gastrina"
+   },
+   {
+    "id": "c",
+    "text": "Colecistoquinina (CCK)"
+   },
+   {
+    "id": "d",
+    "text": "Motilina"
+   },
+   {
+    "id": "e",
+    "text": "Peptídio insulinotrópico glicose-dependente (GIP)"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A gastrina é o único hormônio gastrointestinal listado que é produzido e armazenado no antro do estômago. Todos os cinco hormônios gastrointestinais são produzidos e armazenados no duodeno e no jejuno.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 17, p. 322 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Controle neural e hormonal",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-018",
+  "statement": "A deglutição de um bolo alimentar envolve as seguintes etapas: (1) relaxamento do esfíncter esofágico superior, (2) contrações peristálticas da faringe, (3) movimento ascendente do palato mole e (4) posição medial das pregas palatofaríngeas. Qual das alternativas a seguir descreve melhor a ordem temporal correta dos eventos durante o processo da deglutição?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "4, 1, 2, 3"
+   },
+   {
+    "id": "b",
+    "text": "3, 4, 2, 1"
+   },
+   {
+    "id": "c",
+    "text": "2, 1, 4, 3"
+   },
+   {
+    "id": "d",
+    "text": "2, 3, 1, 4"
+   },
+   {
+    "id": "e",
+    "text": "3, 4, 1, 2"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "Durante o processo de deglutição, o palato mole é puxado para cima para fechar as narinas posteriores, de modo a evitar o refluxo de alimento para as cavidades nasais (item 3). Em seguida, as pregas palatofaríngeas de cada lado da faringe são puxadas medialmente para se aproximarem (item 4). As cordas vocais da laringe aproximam-se fortemente, e a laringe é puxada para cima e anteriormente pelos músculos do pescoço. O esfíncter esofágico superior relaxa (item 1), e as contrações peristálticas das faringe (item 2) movem o bolo alimentar para dentro do esôfago.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 18, p. 322 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Motilidade gastrointestinal",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-019",
+  "statement": "A administração oral de um antagonista dos receptores H2 de histamina têm maior probabilidade de causar quais das seguintes alterações na capacidade da gastrina, da acetilcolina e da histamina de estimular a secreção de ácido gástrico?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Aumento da gastrina; aumento da acetilcolina; aumento da histamina"
+   },
+   {
+    "id": "b",
+    "text": "Diminuição da gastrina; diminuição da acetilcolina; diminuição da histamina"
+   },
+   {
+    "id": "c",
+    "text": "Sem alteração da gastrina; diminuição da acetilcolina; sem alteração da histamina"
+   },
+   {
+    "id": "d",
+    "text": "Aumento da gastrina; diminuição da acetilcolina; diminuição da histamina"
+   },
+   {
+    "id": "e",
+    "text": "Diminuição da gastrina; sem alteração da acetilcolina; diminuição da histamina"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Os três secretagogos para a secreção de ácido gástrico são a gastrina, a histamina e a acetilcolina. Eles têm uma ação sinérgica e multiplicativa sobre a secreção de ácido; ou seja, o bloqueio da ação de um secretagogo fará os outros secretagogos serem menos efetivos. Por conseguinte, o bloqueio das ações da histamina com um antagonista H2 torna a gastrina e a acetilcolina menos efetivas na estimulação da secreção de ácido.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 19, p. 322 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Secreção gástrica",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-020",
+  "statement": "Um médico de 34 anos de idade consulta um gastroenterologista devido a náuseas, dor abdominal e diarreia. O médico foi exposto a águas residuais e água poluída em uma viagem missionária recente a uma região carente. O gastroenterologista receita um inibidor da bomba de prótons (IBP) e tetraciclina. Todos os sintomas desaparecem em 2 semanas. Qual das alternativas a seguir descreve melhor a condição para qual o médico foi tratado?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Consumo excessivo de álcool"
+   },
+   {
+    "id": "b",
+    "text": "Retocolite ulcerativa"
+   },
+   {
+    "id": "c",
+    "text": "Diarreia psicogênica"
+   },
+   {
+    "id": "d",
+    "text": "Síndrome de estresse pós-traumático"
+   },
+   {
+    "id": "e",
+    "text": "Infecção por Helicobacter pylori"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "O Helicobacter pylori é endêmico em muitas áreas pobres do mundo. Foi constatado que pelo menos 75% dos indivíduos com úlceras pépticas apresentam infecção crônica das partes terminais da mucosa gástrica e das partes iniciais da mucosa duodenal, mais frequentemente causada pela bactéria H. pylori. Uma vez iniciada, essa infecção pode persistir por toda a vida, a não ser que seja erradicada por meio de terapia antibacteriana.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 20, p. 322 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Digestão e absorção",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-021",
+  "statement": "Uma mulher de 19 anos de idade consulta o seu médico devido a náuseas, diarreia, tontura e flatulência. Depois de um jejum noturno, o médico administra 50 g de lactose oral no tempo zero (indicando pelas setas nas figuras anteriores). [Figura no livro, p. 323 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A"
+   },
+   {
+    "id": "b",
+    "text": "B"
+   },
+   {
+    "id": "c",
+    "text": "C"
+   },
+   {
+    "id": "d",
+    "text": "D"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Os pacientes com deficiência de lactase são incapazes de digerir produtos lácteos que contêm lactose (açúcar do leite). Os óperons1 das bactérias intestinais modificam rapidamente o metabolismo da lactose, resultando em fermentação, que produz quantidades copiosas de gás (uma mistura de hidrogênio, dióxido de carbono e metano). Por sua vez, esse gás pode causar uma variedade de sintomas abdominais, incluindo cólicas estomacais, distensão e flatulência. O gás é absorvido pelo sangue (particularmente no cólon) e eliminado pelos pulmões. Os níveis de glicemia não aumentam, visto que a lactose não é digerida em glicose e galactose nesses pacientes.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 21, p. 323 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Digestão e absorção",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-022",
+  "statement": "Um homem de 43 anos de idade ingere uma refeição que consiste em 40% de proteínas, 10% de gordura e 50% de carboidratos. Após 30 minutos, ele sente a necessidade de defecar. Qual dos seguintes reflexos resulta na necessidade de defecar quando o duodeno sofre estiramento?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Duodenocólico"
+   },
+   {
+    "id": "b",
+    "text": "Enterogástrico"
+   },
+   {
+    "id": "c",
+    "text": "Intestino-intestinal"
+   },
+   {
+    "id": "d",
+    "text": "Retoesfincteriano"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "O aparecimento de movimentos de massa após as refeições é facilitado pelos reflexos gastrocólico e duodenocólico. Esses reflexos resultam da distensão do estômago e do duodeno. Eles são acentuadamente suprimidos quando os nervos autônomos extrínsecos para o cólon são removidos; por conseguinte, os reflexos são provavelmente transmitidos pelo sistema nervoso autônomo. Todos os reflexos viscerais recebem o seu nome com a origem anatômica do reflexo no prefixo, seguido do nome do segmento visceral em que se observa o resultado do reflexo. Por exemplo, o reflexo duodenocólico começa no duodeno e termina no cólon. Quando o duodeno é distendido, sinais nervosos são transmitidos ao cólon, o que estimula os movimentos de massa. O reflexo enterogástrico ocorre quando sinais que se originam nos intestinos inibem a motilidade e a secreção gástricas. O reflexo intestino-intestinal ocorre quando uma distensão excessiva ou lesão de um segmento intestinal envia sinais para o intestino relaxar. O reflexo retoesfincteriano, também denominado reflexo de defecação, é iniciado quando as fezes entram no reto e estimulam o desejo de defecar.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 22, p. 323 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Motilidade gastrointestinal",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-023",
+  "statement": "Um homem de 43 anos de idade ingere uma refeição que contém 30% de proteínas, 15% de gordura e 55% de carboidratos. Em qual dos locais mostrados na figura anterior os sais biliares têm maior probabilidade de serem absorvidos por um processo de transporte ativo? [Figura no livro, p. 324 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A"
+   },
+   {
+    "id": "b",
+    "text": "B"
+   },
+   {
+    "id": "c",
+    "text": "C"
+   },
+   {
+    "id": "d",
+    "text": "D"
+   },
+   {
+    "id": "e",
+    "text": "E"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Cerca de 94% dos sais biliares são reabsorvidos no sangue a partir do intestino delgado. Cerca da metade ocorre por difusão através da mucosa nas porções iniciais do intestino delgado, e o restante, por um processo de transporte ativo através da mucosa intestinal, na parte distal do íleo.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 23, p. 324 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Digestão e absorção",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-024",
+  "statement": "O íleo e a parte distal do jejuno de um homem de 28 anos de idade sofrem ruptura em um acidente automobilístico. Todo o íleo e parte do jejuno são ressecados. O que ocorrerá mais provavelmente nesse homem?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Gastrite atrófica"
+   },
+   {
+    "id": "b",
+    "text": "Constipação intestinal"
+   },
+   {
+    "id": "c",
+    "text": "Úlcera gástrica"
+   },
+   {
+    "id": "d",
+    "text": "Doença do refluxo gastroesofágico (DRGE)"
+   },
+   {
+    "id": "e",
+    "text": "Deficiência de vitamina B12"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "A vitamina B12 é absorvida no íleo; essa absorção exige a presença do fator intrínseco, que é uma glicoproteína secretada pelas células parietais no estômago. A ligação do fator intrínseco à vitamina B12 alimentar é necessária para que ocorra a ligação a receptores específicos, localizados na borda em escova do íleo. A gastrite atrófica é um tipo de gastrite autoimune que é principalmente restrita à mucosa do corpo secretor de ácido. A gastrite é difusa, e, por fim, há o desenvolvimento de atrofia grave. A ressecção do íleo tende a causar diarreia, mas não constipação intestinal. Existe a possibilidade de úlcera gástrica, porém a sua ocorrência é relativamente improvável. A DRGE é causada por refluxo de ácido gástrico e bile no esôfago; o dano à mucosa e a transformação das células epiteliais levam ao esôfago de Barrett, um precursor do adenocarcinoma, câncer particularmente letal.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 24, p. 324 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Digestão e absorção",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-025",
+  "statement": "Um menino de 10 anos de idade consome cheeseburger, batatas fritas e milkshake de chocolate. A refeição estimula a liberação de vários hormônios gastrointestinais. A liberação de qual dos seguintes hormônios da mucosa duodenal é estimulada pela presença de gordura, carboidratos ou proteínas no duodeno?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Colecistoquinina (CCK)"
+   },
+   {
+    "id": "b",
+    "text": "Peptídio insulinotrópico glicose-dependente (GIP)"
+   },
+   {
+    "id": "c",
+    "text": "Gastrina"
+   },
+   {
+    "id": "d",
+    "text": "Motilina"
+   },
+   {
+    "id": "e",
+    "text": "Secretina"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "O GIP é o único hormônio gastrointestinal liberado por todos os três principais tipos de alimentos (gorduras, proteínas e carboidratos). A presença de gordura e de proteínas no intestino delgado estimula a liberação de CCK, porém os carboidratos não estimulam a sua liberação. A presença de proteínas no antro do estômago estimula a liberação de gastrina, porém a sua liberação não é estimulada pelas gorduras e pelos carboidratos. A gordura exerce um efeito mínimo na estimulação da liberação de motilina e secretina, porém nenhum desses hormônios é liberado pela presença de proteínas ou carboidratos no trato gastrointestinal.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 25, p. 324 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Controle neural e hormonal",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-026",
+  "statement": "Em um experimento clínico, um grupo de indivíduos recebe 50 g de glicose por via intravenosa, e outro grupo, 50 g de glicose por via oral. Qual dos seguintes fatores pode explicar a razão pela qual a carga de glicose oral é depurada do sangue mais rapidamente em comparação com a carga de glicose intravenosa? (CCK, colecistoquinina; GIP, peptídio insulinotrópico glicose-dependente; VIP, peptídio intestinal vasoativo.)",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Liberação de insulina induzida pela CCK"
+   },
+   {
+    "id": "b",
+    "text": "Liberação de VIP induzida pela CCK"
+   },
+   {
+    "id": "c",
+    "text": "Liberação de glucagon induzida pelo GIP"
+   },
+   {
+    "id": "d",
+    "text": "Liberação de insulina induzida pelo GIP"
+   },
+   {
+    "id": "e",
+    "text": "Liberação de GIP induzida pelo VIP"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O GIP é liberado pela presença de gorduras, carboidratos ou proteínas no trato gastrointestinal. Ele é um forte estimulador da liberação de insulina e é responsável pela observação de que uma carga de glicose oral libera mais insulina e é metabolizada mais rapidamente do que uma quantidade igual de glicose administrada por via intravenosa. A glicose administrada por via intravenosa não estimula a liberação de GIP. Nem a CCK nem o VIP estimulam a liberação de insulina. O GIP não estimula a liberação de glucagon, que tem o efeito oposto da insulina, aumentando os níveis de glicose do sangue. O VIP não estimula a liberação de GIP.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 26, p. 325 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Digestão e absorção",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-027",
+  "statement": "Qual dos seguintes alimentos tem a sua digestão prejudicada ao máximo em pacientes com acloridria?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Carboidratos"
+   },
+   {
+    "id": "b",
+    "text": "Gorduras"
+   },
+   {
+    "id": "c",
+    "text": "Proteínas"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A acloridria indica simplesmente que o estômago não é capaz de secretar ácido clorídrico. Essa condição é diagnosticada quando o pH das secreções gástricas não diminui para menos de 4 após a estimulação pela pentagastrina. Quando o ácido não é secretado, a pepsina geralmente não é secretada. Mesmo quando ocorre secreção, a ausência de ácido impede que ela funcione, visto que a pepsina necessita de um meio ácido para a sua atividade. Como consequência, ocorre o comprometimento da digestão de proteínas.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 27, p. 325 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Secreção gástrica",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-028",
+  "statement": "Um homem de 22 anos de idade consulta o médico devido à dor torácica quando se alimenta, particularmente quando ingere carne. Ele também apresenta eructação excessiva e pirose. O exame físico revela halitose. A radiografia mostra dilatação do esôfago. Qual dos traçados de pressão mostrados na figura anterior foi mais provavelmente obtido no esfíncter esofágico inferior (EEI) desse paciente antes e depois da deglutição (indicada por uma seta na figura anterior)? A linha tracejada representa uma pressão de 0 mmHg. [Figura no livro, p. 325 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A"
+   },
+   {
+    "id": "b",
+    "text": "B"
+   },
+   {
+    "id": "c",
+    "text": "C"
+   },
+   {
+    "id": "d",
+    "text": "D"
+   },
+   {
+    "id": "e",
+    "text": "E"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A acalasia é uma condição em que o EEI não relaxa durante a deglutição. Como consequência, o alimento deglutido no esôfago não consegue passar do esôfago para o estômago. O traçado C mostra uma alta pressão positiva, que não diminui depois da deglutição, o que indica a presença de acalasia. O traçado A mostra pressão normal no nível do EEI, refletindo o relaxamento receptivo típico em resposta ao bolo alimentar. O traçado E é semelhante ao traçado C, porém as pressões são subatmosféricas. Ocorrem pressões subatmosféricas apenas na parte do esôfago em que ele atravessa a cavidade torácica.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 28, p. 325 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Motilidade gastrointestinal",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-029",
+  "statement": "A proenzima pepsinogênio é secretada principalmente por qual das seguintes estruturas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Células acinares do pâncreas"
+   },
+   {
+    "id": "b",
+    "text": "Células ductais do pâncreas"
+   },
+   {
+    "id": "c",
+    "text": "Células epiteliais do duodeno"
+   },
+   {
+    "id": "d",
+    "text": "Glândulas gástricas do estômago"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O pepsinogênio é o precursor da enzima pepsina. O pepsinogênio é secretado pelas células pépticas ou principais da glândula gástrica (também denominada glândula oxíntica). Para ser convertido de sua forma precursora na forma ativa (pepsina), o pepsinogênio precisa entrar em contato com o ácido clorídrico ou com a própria pepsina. A pepsina é uma enzima proteolítica que digere o colágeno e outros tipos de tecido conjuntivo nas carnes.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 29, p. 325 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Secreção gástrica",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-030",
+  "statement": "Qual dos seguintes hormônios é liberado pela presença de gordura e de proteína no intestino delgado e tem um importante efeito na diminuição do esvaziamento gástrico?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Colecistoquinina"
+   },
+   {
+    "id": "b",
+    "text": "Peptídio insulinotrópico glicose-dependente (GIP)"
+   },
+   {
+    "id": "c",
+    "text": "Gastrina"
+   },
+   {
+    "id": "d",
+    "text": "Motilina"
+   },
+   {
+    "id": "e",
+    "text": "Secretina"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A colecistoquinina (CCK) é o único hormônio gastrointestinal que inibe o esvaziamento gástrico em condições fisiológicas. Essa inibição mantém o estômago cheio por um período prolongado, razão pela qual um desjejum que contém gordura e proteínas “sustenta” melhor do que um desjejum contendo principalmente carboidratos. A CCK também tem efeito direto sobre os centros de alimentação do cérebro, reduzindo ainda mais a ingestão de alimentos. Embora a CCK seja o único hormônio gastrointestinal que inibe o esvaziamento gástrico, todos os hormônios gastrointestinais, com exceção da gastrina, são liberados, em certo grau, pela presença de gordura no intestino.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 30, p. 326 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Motilidade gastrointestinal",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-031",
+  "statement": "Qual das alternativas a seguir pode inibir a secreção de ácido gástrico?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Somatostatina: Não; Secretina: Não; GIP: Sim; Enterogastronas: Não; Reflexos nervosos: Sim"
+   },
+   {
+    "id": "b",
+    "text": "Somatostatina: Não; Secretina: Sim; GIP: Não; Enterogastronas: Não; Reflexos nervosos: Não"
+   },
+   {
+    "id": "c",
+    "text": "Somatostatina: Não; Secretina: Sim; GIP: Não; Enterogastronas: Sim; Reflexos nervosos: Não"
+   },
+   {
+    "id": "d",
+    "text": "Somatostatina: Sim; Secretina: Não; GIP: Não; Enterogastronas: Sim; Reflexos nervosos: Sim"
+   },
+   {
+    "id": "e",
+    "text": "Somatostatina: Sim; Secretina: Não; GIP: Sim; Enterogastronas: Não; Reflexos nervosos: Não"
+   },
+   {
+    "id": "f",
+    "text": "Somatostatina: Sim; Secretina: Sim; GIP: Sim; Enterogastronas: Sim; Reflexos nervosos: Sim"
+   }
+  ],
+  "correctChoiceId": "f",
+  "explanation": "Todos esses fatores podem inibir a secreção de ácido gástrico em condições fisiológicas normais. O ácido gástrico estimula a liberação de somatostatina (um fator parácrino), que tem efeito direto sobre as células parietais, inibindo a secreção de ácido, bem como efeito indireto, mediado pela supressão da secreção de gastrina. A secretina e o GIP inibem a secreção de ácido por meio de uma ação direta sobre as células parietais, bem como indiretamente, por meio da supressão da secreção de gastrina. As enterogastronas são substâncias não identificadas, liberadas pelo duodeno e pelo jejuno, que inibem diretamente a secreção de ácido. Quando soluções ácidas ou hipertônicas entram no duodeno, ocorre a diminuição neuromediada da secreção de ácido gástrico.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 31, p. 326 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Secreção gástrica",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-032",
+  "statement": "Os hormônios gastrointestinais têm efeitos fisiológicos que podem ser induzidos em concentrações normais, bem como efeitos farmacológicos que exigem concentrações mais altas do que o normal. Qual é o efeito fisiológico direto dos vários hormônios sobre a secreção de ácido gástrico?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Gastrina: Nenhum efeito; Secretina: Estimulação; Colecistoquinina: Estimulação; GIP: Nenhum efeito; Motilina: Nenhum efeito"
+   },
+   {
+    "id": "b",
+    "text": "Gastrina: Estimulação; Secretina: Inibição; Colecistoquinina: Nenhum efeito; GIP: Inibição; Motilina: Nenhum efeito"
+   },
+   {
+    "id": "c",
+    "text": "Gastrina: Estimulação; Secretina: Inibição; Colecistoquinina: Nenhum efeito; GIP: Nenhum efeito; Motilina: Nenhum efeito"
+   },
+   {
+    "id": "d",
+    "text": "Gastrina: Estimulação; Secretina: Inibição; Colecistoquinina: Inibição; GIP: Estimulação; Motilina: Estimulação"
+   },
+   {
+    "id": "e",
+    "text": "Gastrina: Estimulação; Secretina: Estimulação; Colecistoquinina: Inibição; GIP: Inibição; Motilina: Nenhum efeito"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A gastrina estimula a secreção de ácido gástrico, ao passo que a secretina e o GIP a inibem em condições fisiológicas normais. É importante diferenciar os efeitos fisiológicos dos hormônios gastrointestinais de suas ações farmacológicas. Por exemplo, a gastrina e a CCK têm ações idênticas sobre a função gastrointestinal quando são administradas em grandes doses farmacológicas, porém não compartilham qualquer ação em concentrações fisiológicas normais. De modo semelhante, o GIP e a secretina compartilham múltiplas ações quando são administrados em doses farmacológicas, porém apenas uma ação compartilhada em condições fisiológicas: a inibição da secreção de ácido gástrico.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 32, p. 326 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Secreção gástrica",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-033",
+  "statement": "A fase cefálica da secreção gástrica é responsável por cerca de 30% da resposta ácida a uma refeição. Qual das alternativas a seguir pode eliminar a fase cefálica da secreção gástrica?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Antiácidos"
+   },
+   {
+    "id": "b",
+    "text": "Anticorpo antigastrina"
+   },
+   {
+    "id": "c",
+    "text": "Atropina"
+   },
+   {
+    "id": "d",
+    "text": "Bloqueador dos receptores H2 da histamina"
+   },
+   {
+    "id": "e",
+    "text": "Vagotomia"
+   },
+   {
+    "id": "f",
+    "text": "Simpatectomia"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "A fase cefálica da secreção gástrica ocorre antes da entrada do alimento no estômago. A visão, o cheiro, a mastigação e a antecipação do alimento são percebidos pelo cérebro, que envia sinais ao estômago para que este se prepare para receber uma refeição. Por conseguinte, os estímulos para a fase cefálica incluem mecanorreceptores na boca, quimiorreceptores (olfato e paladar), pensamento do alimento e hipoglicemia. Como a fase cefálica da secreção gástrica é totalmente mediada pelos nervos vagos, a vagotomia pode anular a resposta. Os antiácidos neutralizam o ácido gástrico, porém não inibem a secreção gástrica. Um anticorpo antigastrina atenuaria (mas não eliminaria) a fase cefálica, visto que isso não teria efeito direto sobre a estimulação da secreção de ácido pela histamina e pela acetilcolina. A atropina atenuaria a fase cefálica, ao bloquear os receptores de acetilcolina nas células parietais; entretanto, ela não anularia a estimulação da secreção de gastrina pela acetilcolina. Um bloqueador dos receptores H2 de histamina atenuaria a fase cefálica da secreção gástrica, porém não a eliminaria.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 33, p. 326 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Secreção gástrica",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-034",
+  "statement": "Ocorrem complexos migratórios de motilidade (CMM) aproximadamente a cada 90 minutos entre as refeições, e acredita-se que eles sejam estimulados pelo hormônio gastrointestinal, a motilina. O que aumenta em decorrência da ausência de CMM?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Motilidade duodenal"
+   },
+   {
+    "id": "b",
+    "text": "Esvaziamento gástrico"
+   },
+   {
+    "id": "c",
+    "text": "Bactérias intestinais"
+   },
+   {
+    "id": "d",
+    "text": "Movimentos em massa"
+   },
+   {
+    "id": "e",
+    "text": "Deglutição"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Os CMM (às vezes denominados complexos migratórios de motilidade) são ondas peristálticas de contração que começam no estômago e migram lentamente em direção aboral ao longo de todo o intestino delgado, até o cólon. Ao remover os resíduos de alimentos não digeridos do estômago através do intestino delgado até o cólon, os CMM atuam para manter a baixa contagem de bactérias na parte superior do intestino. Pode ocorrer síndrome do supercrescimento bacteriano quando a colonização bacteriana, normalmente baixa no trato gastrointestinal superior, aumenta de modo significativo. Deve ficar claro que a ausência de CMM diminuiria a motilidade duodenal e o esvaziamento gástrico. Os CMMs não exercem efeito direto sobre os movimentos de massa e a deglutição.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 34, p. 326 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Motilidade gastrointestinal",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-035",
+  "statement": "Qual dos registros manométricos na figura anterior ilustra a função normal do esôfago no nível torácico médio antes e depois da deglutição (indicada por uma seta na figura anterior)? As linhas tracejadas representam uma pressão de 0 mmHg. [Figura no livro, p. 327 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A"
+   },
+   {
+    "id": "b",
+    "text": "B"
+   },
+   {
+    "id": "c",
+    "text": "C"
+   },
+   {
+    "id": "d",
+    "text": "D"
+   },
+   {
+    "id": "e",
+    "text": "E"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "O traçado C mostra uma pressão subatmosférica basal com uma onda de pressão positiva, causada pela passagem do bolo alimentar. O traçado A não corresponde a nenhum evento normal no esôfago. O traçado B pode representar o EEI de um paciente com acalasia. O traçado D representa o funcionamento normal do EEI. O traçado E mostra um traçado de pressão positiva basal, que não ocorre na parte do esôfago que atravessa a cavidade torácica.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 35, p. 327 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Motilidade gastrointestinal",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-036",
+  "statement": "O esvaziamento gástrico é estreitamente regulado para assegurar a entrada do quimo no duodeno em uma velocidade adequada. Quais dos seguintes eventos promovem o esvaziamento gástrico em condições fisiológicas normais em um indivíduo saudável?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Tônus da metade superior do estômago: Diminuição; Contrações de segmentação no intestino delgado: Diminuição; Tônus do esfíncter pilórico: Diminuição"
+   },
+   {
+    "id": "b",
+    "text": "Tônus da metade superior do estômago: Diminuição; Contrações de segmentação no intestino delgado: Aumento; Tônus do esfíncter pilórico: Diminuição"
+   },
+   {
+    "id": "c",
+    "text": "Tônus da metade superior do estômago: Aumento; Contrações de segmentação no intestino delgado: Diminuição; Tônus do esfíncter pilórico: Diminuição"
+   },
+   {
+    "id": "d",
+    "text": "Tônus da metade superior do estômago: Aumento; Contrações de segmentação no intestino delgado: Diminuição; Tônus do esfíncter pilórico: Aumento"
+   },
+   {
+    "id": "e",
+    "text": "Tônus da metade superior do estômago: Aumento; Contrações de segmentação no intestino delgado: Aumento; Tônus do esfíncter pilórico: Aumento"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "O esvaziamento gástrico é realizado por atividades coordenadas do estômago, do piloro e do intestino delgado. As condições que favorecem o esvaziamento gástrico incluem: (a) aumento do tônus da metade superior do estômago, que ajuda a impulsionar o quimo para o piloro; (b) contrações peristálticas poderosas no estômago, que movem o quimo em direção ao piloro; (c) relaxamento do piloro, que possibilita a passagem do quimo no duodeno; e (d) a ausência de contrações de segmentação no intestino, que pode impedir a entrada do quimo no intestino.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 36, p. 327 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Motilidade gastrointestinal",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-037",
+  "statement": "Um furacão tropical atinge uma ilha do Caribe, e os habitantes são forçados a beber água poluída. Nos próximos dias, muitas pessoas apresentam diarreia, e cerca da metade delas morre. Amostras da água ingerida são positivas para a bactéria Vibrio cholerae. A toxina de V. cholerae tem maior probabilidade de estimular o aumento em qual das seguintes opções nas células epiteliais das criptas de Lieberkühn das pessoas infectadas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Monofosfato de adenosina cíclico (AMPc)"
+   },
+   {
+    "id": "b",
+    "text": "Monofosfato de guanosina cíclico (GMPc)"
+   },
+   {
+    "id": "c",
+    "text": "Absorção de cloreto"
+   },
+   {
+    "id": "d",
+    "text": "Absorção de sódio"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A toxina do V. cholerae (toxina da cólera) provoca o aumento irreversível dos níveis de AMPc (mas não dos níveis de GMPc) nos enterócitos localizados nas criptas de Lieberkühn do intestino delgado. A elevação do AMPc causa a abertura irreversível dos canais de cloreto na membrana luminal. O movimento de íons cloreto para dentro do lúmen intestinal produz o movimento secundário de íons sódio para manter a neutralidade elétrica. A água acompanha o gradiente osmótico criado pelo sódio e pelo cloreto, causando um acentuado aumento da perda de líquido no lúmen intestinal. Como consequência, ocorre diarreia intensa.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 37, p. 327 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Fisiologia digestiva",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-038",
+  "statement": "Um furacão tropical atinge uma ilha do Caribe, e os habitantes são forçados a beber água poluída. Nos próximos dias, muitas pessoas apresentam diarreia, e cerca da metade delas morre. Amostras da água ingerida são positivas para a bactéria Vibrio cholerae. Que tipo de canal iônico tem maior probabilidade de ser irreversivelmente aberto nas células epiteliais intestinais das pessoas infectadas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Cálcio"
+   },
+   {
+    "id": "b",
+    "text": "Cloreto"
+   },
+   {
+    "id": "c",
+    "text": "Magnésio"
+   },
+   {
+    "id": "d",
+    "text": "Potássio"
+   },
+   {
+    "id": "e",
+    "text": "Sódio"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A toxina da cólera provoca a abertura irreversível dos canais de cloreto nos enterócitos localizados nas criptas de Lieberkühn do intestino delgado, conforme indicado na explicação da resposta anterior. Embora os íons sódio penetrem o lúmen intestinal para manter a neutralidade elétrica após o fluxo de íons cloreto para dentro do lúmen intestinal, os íons sódio movem-se por vias paracelulares relativamente grandes, em vez de atravessar os canais de sódio. O cálcio, o potássio e o magnésio não desempenham um papel significativo na infecção por V. cholerae.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 38, p. 328 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Fisiologia digestiva",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-039",
+  "statement": "Um furacão tropical atinge uma ilha do Caribe, e os habitantes são forçados a beber água poluída. Nos próximos dias, muitas pessoas apresentam diarreia, e cerca da metade delas morre. Amostras da água ingerida são positivas para a bactéria Vibrio cholerae. Qual intervalo de tempo descreve melhor o tempo de sobrevivência (em dias) de um enterócito intestinal infectado por V. cholerae em uma pessoa que sobrevive?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "1 a 3"
+   },
+   {
+    "id": "b",
+    "text": "3 a 6"
+   },
+   {
+    "id": "c",
+    "text": "6 a 9"
+   },
+   {
+    "id": "d",
+    "text": "9 a 12"
+   },
+   {
+    "id": "e",
+    "text": "12 a 15"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Os enterócitos originam-se de células-tronco localizadas nas criptas de Lieberkühn do intestino delgado. Eles amadurecem à medida que migram em direção à ponta da vilosidade, onde são expelidos no lúmen intestinal, tornando-se parte da ingesta. Nos seres humanos, toda a população de células epiteliais é substituída em 3 a 6 dias. A cólera geralmente também segue um curso de 3 a 6 dias. Como a toxina da cólera provoca a abertura irreversível dos canais de cloreto nos enterócitos, acredita-se que o curso da cólera seja determinado pelo tempo de sobrevida dos enterócitos.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 39, p. 328 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Fisiologia digestiva",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-040",
+  "statement": "Os hormônios gastrointestinais têm efeitos fisiológicos que podem ser induzidos em concentrações normais, bem como efeitos farmacológicos que exigem concentrações mais altas do que o normal. Qual é o efeito fisiológico dos vários hormônios sobre o esvaziamento gástrico?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Gastrina: Diminuição; Secretina: Diminuição; Colecistoquinina: Diminuição; GIP: Diminuição; Motilina: Aumento"
+   },
+   {
+    "id": "b",
+    "text": "Gastrina: Aumento; Secretina: Diminuição; Colecistoquinina: Nenhum; GIP: Diminuição; Motilina: Aumento"
+   },
+   {
+    "id": "c",
+    "text": "Gastrina: Aumento; Secretina: Nenhum; Colecistoquinina: Nenhum; GIP: Aumento; Motilina: Aumento"
+   },
+   {
+    "id": "d",
+    "text": "Gastrina: Nenhum; Secretina: Nenhum; Colecistoquinina: Diminuição; GIP: Aumento; Motilina: Aumento"
+   },
+   {
+    "id": "e",
+    "text": "Gastrina: Nenhum; Secretina: Nenhum; Colecistoquinina: Diminuição; GIP: Nenhum; Motilina: Nenhum"
+   },
+   {
+    "id": "f",
+    "text": "Gastrina: Nenhum; Secretina: Nenhum; Colecistoquinina: Aumento; GIP: Nenhum; Motilina: Nenhum"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "A CCK é o único hormônio gastrointestinal que inibe o esvaziamento gástrico em condições fisiológicas normais. A CCK inibe o esvaziamento gástrico ao relaxar a metade superior do estômago, o que aumenta a sua complacência. Quando a complacência do estômago aumenta, ele pode manter maior volume de alimento sem gerar pressão excessiva no lúmen. Nenhum dos hormônios gastrointestinais aumenta o esvaziamento gástrico em condições fisiológicas; todavia, a gastrina, a secretina e o GIP podem inibir o esvaziamento gástrico quando são administrados experimentalmente em doses farmacológicas.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 40, p. 328 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Controle neural e hormonal",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-041",
+  "statement": "Um menino saudável de 12 anos de idade ingere uma refeição que contém 20% de gordura, 50% de carboidratos e 30% de proteínas. Em quanto tempo (em horas) após a refeição o suco gástrico desse menino tem maior probabilidade de apresentar o menor pH?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "0,5"
+   },
+   {
+    "id": "b",
+    "text": "1,0"
+   },
+   {
+    "id": "c",
+    "text": "2,0"
+   },
+   {
+    "id": "d",
+    "text": "3,0"
+   },
+   {
+    "id": "e",
+    "text": "4,0"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "A figura a seguir mostra o curso temporal do pH gástrico, a taxa de secreção de ácido e o volume do estômago imediatamente antes e 4 horas depois de uma refeição. Observe que o pH do suco gástrico é mais baixo imediatamente antes da refeição (não é uma opção de resposta) e 4 horas após o consumo da refeição (resposta correta). É uma concepção errônea comum dizer que o pH do suco gástrico é mais baixo (mais ácido) após uma refeição, quando a secreção de ácido é mais elevada.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 41, p. 328 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Secreção gástrica",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-042",
+  "statement": "A CCK e a gastrina compartilham múltiplos efeitos em concentrações farmacológicas. Quais são os efeitos que a CCK e a gastrina compartilham (ou não compartilham) em concentrações fisiológicas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Estimulação da secreção ácida: Não compartilham; Inibição do esvaziamento gástrico: Não compartilham; Estimulação do crescimento da mucosa Estimulação do crescimento gástrica pancreático: Não compartilham Não compartilham"
+   },
+   {
+    "id": "b",
+    "text": "Estimulação da secreção ácida: Não compartilham; Inibição do esvaziamento gástrico: Não compartilham; Estimulação do crescimento da mucosa Estimulação do crescimento gástrica pancreático: Compartilham Não compartilham"
+   },
+   {
+    "id": "c",
+    "text": "Estimulação da secreção ácida: Não compartilham; Inibição do esvaziamento gástrico: Compartilham; Estimulação do crescimento da mucosa Estimulação do crescimento gástrica pancreático: Não compartilham Não compartilham"
+   },
+   {
+    "id": "d",
+    "text": "Estimulação da secreção ácida: Compartilham; Inibição do esvaziamento gástrico: Compartilham; Estimulação do crescimento da mucosa Estimulação do crescimento gástrica pancreático: Não compartilham Não compartilham"
+   },
+   {
+    "id": "e",
+    "text": "Estimulação da secreção ácida: Compartilham; Inibição do esvaziamento gástrico: Compartilham; Estimulação do crescimento da mucosa Estimulação do crescimento gástrica pancreático: Compartilham Compartilham"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A gastrina e a CCK não compartilham qualquer efeito sobre a função gastrointestinal em condições fisiológicas normais; entretanto, elas exercem ações idênticas sobre a função gastrointestinal quando administradas em doses farmacológicas. A gastrina estimula a secreção de ácido gástrico e o crescimento da mucosa em todo o estômago e o intestino em condições fisiológicas. A CCK estimula o crescimento do pâncreas exócrino e inibe o esvaziamento gástrico em condições normais. A CCK também estimula a contração da vesícula biliar, o relaxamento do esfíncter de Oddi e a secreção de bicarbonato e de enzimas pelo pâncreas exócrino.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 42, p. 328 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Secreção gástrica",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-043",
+  "statement": "Uma mulher de 48 anos de idade consome uma refeição que consiste em 50% de carboidratos, 30% de proteínas e 20% de gorduras. Em qual local da figura anterior é mais provável que as contrações da musculatura lisa tenham a frequência mais alta? [Figura no livro, p. 329 do PDF]",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A"
+   },
+   {
+    "id": "b",
+    "text": "B"
+   },
+   {
+    "id": "c",
+    "text": "C"
+   },
+   {
+    "id": "d",
+    "text": "D"
+   },
+   {
+    "id": "e",
+    "text": "E"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A frequência das ondas lentas é fixa em várias partes do intestino. A frequência máxima das contrações do músculo liso não pode ultrapassar a frequência das ondas lentas. A frequência das ondas lentas é, em média, de cerca de 3 por minuto no estômago, 12 por minuto no duodeno, 10 por minuto no jejuno e 8 por minuto no íleo. Portanto, o duodeno tem maior tendência a apresentar a maior frequência de contrações do músculo liso.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 43, p. 329 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Digestão e absorção",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-044",
+  "statement": "A medula espinhal de uma mulher de 40 anos de idade é seccionada em T6 em um acidente automobilístico. O paciente desenvolve um método de distender o reto para iniciar o reflexo retoesfincteriano. A distensão retal provoca quais das seguintes respostas nessa mulher?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Relaxamento do esfíncter interno do ânus: Não; Contração do esfíncter externo do ânus: Não; Contração do reto: Não"
+   },
+   {
+    "id": "b",
+    "text": "Relaxamento do esfíncter interno do ânus: Não; Contração do esfíncter externo do ânus: Não; Contração do reto: Sim"
+   },
+   {
+    "id": "c",
+    "text": "Relaxamento do esfíncter interno do ânus: Não; Contração do esfíncter externo do ânus: Sim; Contração do reto: Sim"
+   },
+   {
+    "id": "d",
+    "text": "Relaxamento do esfíncter interno do ânus: Sim; Contração do esfíncter externo do ânus: Não; Contração do reto: Sim"
+   },
+   {
+    "id": "e",
+    "text": "Relaxamento do esfíncter interno do ânus: Sim; Contração do esfíncter externo do ânus: Sim; Contração do reto: Não"
+   },
+   {
+    "id": "f",
+    "text": "Relaxamento do esfíncter interno do ânus: Sim; Contração do esfíncter externo do ânus: Sim; Contração do reto: Sim"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Quando as fezes entram no reto, a distensão da parede retal gera sinais que se propagam pelo plexo mioentérico para iniciar ondas peristálticas no cólon descendente, no cólon sigmoide e no reto, impulsionando as fezes em direção ao ânus. Ao mesmo tempo, ocorre o relaxamento do esfíncter interno do ânus, permitindo a passagem das fezes. Em indivíduos com medula espinhal seccionada, os reflexos da defecação podem causar o esvaziamento automático do intestino, visto que o esfíncter externo do ânus é normalmente controlado pelo cérebro consciente por meio de sinais transmitidos na medula espinhal.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 44, p. 329 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Motilidade gastrointestinal",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-045",
+  "statement": "Uma mulher de 91 anos de idade com dor na parte superior do abdome e sangue nas fezes tomou anti-inflamatórios não esteroides (AINE) para a artrite por um tempo. A endoscopia revela gastrite irregular em todo o estômago. As biópsias são negativas para Helicobacter pylori. A administração intravenosa de pentagastrina mais provavelmente levará ao aumento abaixo do normal em qual das seguintes opções?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Crescimento da mucosa duodenal"
+   },
+   {
+    "id": "b",
+    "text": "Secreção de ácido gástrico"
+   },
+   {
+    "id": "c",
+    "text": "Secreção de gastrina"
+   },
+   {
+    "id": "d",
+    "text": "Secreção de enzimas pancreáticas"
+   },
+   {
+    "id": "e",
+    "text": "Crescimento do pâncreas"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "O uso de AINEs pode resultar em gastrite ou ulceração péptica associada a AINEs. Por definição, a gastrite crônica é uma entidade histopatológica, caracterizada por inflamação crônica da mucosa do estômago. Quando a inflamação afeta o corpo gástrico, as células parietais são inibidas, levando à redução da secreção de ácido. Embora o diagnóstico de gastrite crônica só possa ser estabelecido histologicamente, a administração de pentagastrina deve produzir um aumento da secreção de ácido gástrico menor do que o esperado. A pentagastrina é uma gastrina sintética composta pelos quatro aminoácidos terminais da gastrina natural em associação com o aminoácido alanina. Ela tem todas as mesmas propriedades fisiológicas da gastrina natural. Embora a gastrina e a pentagastrina possam estimular o crescimento da mucosa duodenal, deve ficar claro que a pentagastrina por via intravenosa não causaria o aumento substancial no contexto de um ensaio clínico. Em qualquer caso, a administração crônica de pentagastrina não levaria ao crescimento da mucosa duodenal menor do que o esperado. Não há expectativa de que a pentagastrina aumente a secreção de gastrina, a secreção de enzimas pancreáticas ou o crescimento do pâncreas.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 45, p. 329 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Secreção gástrica",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-046",
+  "statement": "Quais substâncias desempenham um papel fisiológico na estimulação da liberação de hormônios oulexos estimulação de reflexos nervosos, que, por sua vez, podem inibir a secreção de ácido gástrico?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Ácido: Não; Ácidos graxos: Não; Soluções hiperosmóticas: Sim; Soluções isotônicas: Não"
+   },
+   {
+    "id": "b",
+    "text": "Ácido: Não; Ácidos graxos: Não; Soluções hiperosmóticas: Sim; Soluções isotônicas: Sim"
+   },
+   {
+    "id": "c",
+    "text": "Ácido: Sim; Ácidos graxos: Sim; Soluções hiperosmóticas: Não; Soluções isotônicas: Sim"
+   },
+   {
+    "id": "d",
+    "text": "Ácido: Sim; Ácidos graxos: Sim; Soluções hiperosmóticas: Sim; Soluções isotônicas: Sim"
+   },
+   {
+    "id": "e",
+    "text": "Ácido: Sim; Ácidos graxos: Sim; Soluções hiperosmóticas: Sim; Soluções isotônicas: Não"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "A presença de ácido, de ácidos graxos e de soluções hiperosmóticas no duodeno e no jejuno leva à supressão da secreção de ácido por uma variedade de mecanismos. O ácido estimula a secreção de secretina pelo intestino delgado, que, por sua vez, inibe a secreção de ácido pelas células parietais. A acidificação do antro e da região de glândulas oxínticas do estômago estimula a liberação de somatostatina que, por sua vez, inibe a secreção de ácido por meio de ação direta sobre as células parietais e de ação indireta mediada pela supressão da secreção de gastrina. A presença de ácidos graxos no intestino delgado estimula a liberação de GIP, que inibe a secreção de ácido tanto direta (inibição das células parietais) quanto indiretamente (pela diminuição da secreção de gastrina). As soluções hiperosmóticas no intestino delgado causam a liberação de enterogastronas não identificadas, que inibem diretamente a secreção de ácido pelas células parietais. As soluções isotônicas não têm efeito sobre a secreção de ácido.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 46, p. 330 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Secreção gástrica",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-047",
+  "statement": "Um estudo clínico é conduzido para determinar o curso temporal da secreção de ácido gástrico e do pH gástrico em voluntários saudáveis após uma refeição que consiste em 10% de gordura, 30% de proteínas e 60% de carboidratos. Os resultados mostram aumento imediato do pH do suco gástrico após a refeição, que é seguido, vários minutos depois, de aumento secundário na taxa de secreção ácida. A diminuição em qual das seguintes substâncias tem maior probabilidade de facilitar o aumento secundário da taxa de secreção de ácido nesses voluntários?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Gastrina"
+   },
+   {
+    "id": "b",
+    "text": "Colecistoquinina"
+   },
+   {
+    "id": "c",
+    "text": "Somatostatina"
+   },
+   {
+    "id": "d",
+    "text": "Peptídio intestinal vasoativo"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Antes de uma refeição, quando o estômago está vazio, o pH do suco gástrico encontra-se em seu nível mais baixo, e a secreção de ácido está suprimida. A secreção de ácido é suprimida, em parte, pelas seguintes razões: (a) os íons hidrogênio concentrados no suco gástrico estimulam a liberação de somatostatina, que exerce uma ação direta para diminuir a secreção de gastrina e de ácido; e (b) o próprio ácido tem um efeito direto para suprimir as secreções das células parietais. Quando se ingere uma refeição, os efeitos de tamponamento dos alimentos causam o aumento do pH gástrico, o que, por sua vez, diminui a liberação de somatostatina. A colecistoquinina e o peptídio intestinal vasoativo não desempenham nenhuma função na regulação da secreção de ácido gástrico.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 47, p. 330 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Secreção gástrica",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-048",
+  "statement": "O vômito é um processo complexo que exige a coordenação de numerosos componentes pelo centro do vômito, localizado no bulbo. Quais eventos ocorrem durante o ato do vômito?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Esfíncter esofágico inferior: Contração; Esfíncter esofágico superior: Contração; Músculos abdominais: Contração; Diafragma: Contração"
+   },
+   {
+    "id": "b",
+    "text": "Esfíncter esofágico inferior: Contração; Esfíncter esofágico superior: Contração; Músculos abdominais: Relaxamento; Diafragma: Relaxamento"
+   },
+   {
+    "id": "c",
+    "text": "Esfíncter esofágico inferior: Relaxamento; Esfíncter esofágico superior: Contração; Músculos abdominais: Contração; Diafragma: Relaxamento"
+   },
+   {
+    "id": "d",
+    "text": "Esfíncter esofágico inferior: Relaxamento; Esfíncter esofágico superior: Relaxamento; Músculos abdominais: Contração; Diafragma: Contração"
+   },
+   {
+    "id": "e",
+    "text": "Esfíncter esofágico inferior: Relaxamento; Esfíncter esofágico superior: Relaxamento; Músculos abdominais: Relaxamento; Diafragma: Relaxamento"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O ato de vomitar é precedido de antiperistaltismo, que pode iniciar em partes distantes do trato gastrointestinal, como o íleo. A distensão das porções superiores do trato gastrointestinal (particularmente o duodeno) torna-se o fator de excitação que inicia o verdadeiro ato de vomitar. No início do vômito, ocorrem fortes contrações no duodeno e no estômago, juntamente ao relaxamento parcial do esfíncter esofágico inferior. Em seguida, ocorre o ato específico do vômito, que envolve (a) respiração profunda, (b) relaxamento do esfíncter esofágico superior, (c) fechamento da glote e (d) contrações fortes dos músculos do abdome e do diafragma.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 48, p. 330 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Motilidade gastrointestinal",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-049",
+  "statement": "Uma mulher de 34 anos de idade apresenta histórico recorrente de úlceras duodenais associadas a diarreia, esteatorreia e hipopotassemia. O nível de gastrina em jejum é de 550 pg/mℓ, e a secreção ácida basal é de 18 mmol/hora. Administra-se secretina humana por via intravenosa, em uma dose de 0,4 μm/kg de peso corporal durante 1 minuto. São coletadas amostras de sangue após a injeção depois de 1, 2, 5, 10 e 30 minutos para a determinação das concentrações séricas de gastrina. Qual concentração sérica de gastrina é considerada diagnóstica para gastrinoma nessa mulher (em pg/mℓ)?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "450"
+   },
+   {
+    "id": "b",
+    "text": "500"
+   },
+   {
+    "id": "c",
+    "text": "550"
+   },
+   {
+    "id": "d",
+    "text": "600"
+   },
+   {
+    "id": "e",
+    "text": "700"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "A secretina inibe a secreção de gastrina pelas células G normais no antro e no duodeno, porém a estimula nas células do gastrinoma. Qualquer aumento na concentração sérica de gastrina superior a 110 pg/mℓ acima do valor basal após a administração de secretina humana é diagnóstico de gastrinoma (também denominado síndrome de Zollinger-Ellison). O teste da secretina é considerado o método diagnóstico mais sensível e acurado para o gastrinoma.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 49, p. 330 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Secreção gástrica",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-050",
+  "statement": "Várias enzimas proteolíticas são secretadas na forma inativa no lúmen do trato gastrointestinal. Quais substâncias podem ativar uma ou mais enzimas proteolíticas, convertendo-as em uma forma ativa?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Tripsina: Não; Enteroquinase: Não; Pepsina: Não"
+   },
+   {
+    "id": "b",
+    "text": "Tripsina: Não; Enteroquinase: Não; Pepsina: Sim"
+   },
+   {
+    "id": "c",
+    "text": "Tripsina: Não; Enteroquinase: Sim; Pepsina: Não"
+   },
+   {
+    "id": "d",
+    "text": "Tripsina: Sim; Enteroquinase: Sim; Pepsina: Não"
+   },
+   {
+    "id": "e",
+    "text": "Tripsina: Sim; Enteroquinase: Sim; Pepsina: Sim"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "Praticamente todas as enzimas proteolíticas são secretadas em forma inativa, o que evita a autodigestão do órgão secretor. A enteroquinase está fisicamente ligada à borda em escova dos enterócitos que revestem a superfície interna do intestino delgado. A enteroquinase ativa a conversão do tripsinogênio em tripsina no lúmen intestinal. Em seguida, a tripsina catalisa a formação de tripsina adicional a partir do tripsinogênio, bem como de várias outras proenzimas (p. ex., quimiotripsinogênio, procarboxipeptidase, proelastase). A pepsina é inicialmente secretada como pepsinogênio, que não tem atividade proteolítica. Entretanto, tão logo entra em contato com o ácido clorídrico e, em particular, com a pepsina previamente formada, juntamente ao ácido clorídrico, ele é ativado para formar pepsina.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 50, p. 330 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Digestão e absorção",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-051",
+  "statement": "Um homem de 71 anos de idade com hematêmese e melena apresenta uma úlcera em forma de crescente no duodeno. Uma lavagem deslocou o coágulo, revelando um vaso sanguíneo subjacente elevado, que é erradicado com sucesso por meio de cauterização com uma sonda bipolar de ouro. Quais dos seguintes fatores são diagnósticos para a úlcera duodenal?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Endoscopia: Não; Níveis plasmáticos de gastrina: Não; Taxa de secreção de ácido: Não"
+   },
+   {
+    "id": "b",
+    "text": "Endoscopia: Sim; Níveis plasmáticos de gastrina: Não; Taxa de secreção de ácido: Não"
+   },
+   {
+    "id": "c",
+    "text": "Endoscopia: Sim; Níveis plasmáticos de gastrina: Não; Taxa de secreção de ácido: Sim"
+   },
+   {
+    "id": "d",
+    "text": "Endoscopia: Sim; Níveis plasmáticos de gastrina: Sim; Taxa de secreção de ácido: Não"
+   },
+   {
+    "id": "e",
+    "text": "Endoscopia: Sim; Níveis plasmáticos de gastrina: Sim; Taxa de secreção de ácido: Sim"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Nem os níveis plasmáticos de gastrina nem a taxa de secreção de ácido são diagnósticos de úlcera duodenal. Entretanto, quando pacientes com úlcera duodenal são reunidos, eles apresentam aumento estatisticamente significativo da taxa de secreção de ácido e, igualmente significativa, redução dos níveis plasmáticos de gastrina. Como isso é possível? As taxas de secreção de ácido basal e máxima de indivíduos normais variam de 1 a 5 mEq/h e de 6 a 40 mEq/h, respectivamente, sobrepondo-se às taxas de secreção de ácido basal (2 a 10 mEq/h) e máxima (30 a 80 mEq/h) de indivíduos com úlcera duodenal. O aumento da secreção de ácido no indivíduo médio com úlcera duodenal suprime a secreção de gastrina pelo antro do estômago. É evidente que a endoscopia é diagnóstica para úlcera duodenal.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 51, p. 331 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Secreção gástrica",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-052",
+  "statement": "Um estudante de medicina de 23 anos de idade consome cheeseburger, batatas fritas e milkshake de chocolate.",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Gastrina: Não; Secretina: Sim; Colecistoquinina: Sim; GIP: Sim"
+   },
+   {
+    "id": "b",
+    "text": "Gastrina: Sim; Secretina: Não; Colecistoquinina: Sim; GIP: Sim"
+   },
+   {
+    "id": "c",
+    "text": "Gastrina: Sim; Secretina: Sim; Colecistoquinina: Não; GIP: Sim"
+   },
+   {
+    "id": "d",
+    "text": "Gastrina: Sim; Secretina: Sim; Colecistoquinina: Sim; GIP: Sim"
+   },
+   {
+    "id": "e",
+    "text": "Gastrina: Sim; Secretina: Sim; Colecistoquinina: Sim; GIP: Sim"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "Todos os hormônios gastrointestinais são liberados depois de uma refeição, e todos têm efeitos fisiológicos.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 52, p. 331 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Controle neural e hormonal",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-053",
+  "statement": "Uma mulher de 68 anos de idade com hematêmese apresenta pirose e dor no estômago. A endoscopia revela inflamação que acomete o corpo gástrico e o antro, bem como uma pequena úlcera gástrica. As biópsias são positivas para H. pylori. O H. pylori causa danos à mucosa gástrica principalmente em virtude do aumento dos níveis de qual das seguintes sustâncias na mucosa?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Amônio"
+   },
+   {
+    "id": "b",
+    "text": "Sais biliares"
+   },
+   {
+    "id": "c",
+    "text": "Gastrina"
+   },
+   {
+    "id": "d",
+    "text": "AINEs"
+   },
+   {
+    "id": "e",
+    "text": "Pepsina"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "O H. pylori é uma bactéria responsável por 95% dos pacientes com úlcera duodenal e por praticamente 100% dos pacientes com úlcera gástrica quando se elimina o uso crônico de ácido acetilsalicílico ou de outros AINEs. O H. pylori caracteriza-se por uma alta atividade de urease, que metaboliza a ureia a NH (amônia). A amônia reage com H+ para formar amônio (NH4+). Essa reação permite que a bactéria suporte o ambiente ácido do estômago. Acredita-se que a produção de amônio seja a principal causa de citotoxicidade, visto que o amônio provoca danos diretos às células epiteliais, aumentando a permeabilidade da barreira da mucosa gástrica. Os sais biliares e os AINEs também podem causar danos à barreira da mucosa gástrica, porém essas substâncias não estão diretamente relacionadas com a infecção pelo H. pylori. A pepsina pode exacerbar as lesões da mucosa causadas pela infecção por H. pylori, porém os níveis de pepsina não são aumentados pelo H. pylori. Deve ficar claro que a gastrina não medeia o dano à mucosa causado pelo H. pylori.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 53, p. 331 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Secreção gástrica",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-054",
+  "statement": "Um experimento de fisiologia é conduzido no intestino delgado isolado de um rato. O intestino é banhado com todos os nutrientes, íons e gases essenciais em uma placa de Petri mantida a uma temperatura de 37ºC. Observe-se a contração da parte proximal do jejuno em uma frequência de cinco contrações por minuto. Então, uma micropipeta de vidro é inserida em uma célula intersticial de Cajal (célula marca-passo) no mesmo loca do jejuno, e registra-se uma frequência de ondas lentas de 10 por minuto. Em seguida, acrescenta-se noradrenalilina à solução do banho. Qual das alternativas a seguir descreve melhor a frequência de ondas lentas e a frequência das contrações mais prováveis após o tratamento com noradrenalina (em ocorrências por minuto)?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Frequência de ondas lentas: 0; Frequência de contrações: 0"
+   },
+   {
+    "id": "b",
+    "text": "Frequência de ondas lentas: 10; Frequência de contrações: 0"
+   },
+   {
+    "id": "c",
+    "text": "Frequência de ondas lentas: 10; Frequência de contrações: 10"
+   },
+   {
+    "id": "d",
+    "text": "Frequência de ondas lentas: 10; Frequência de contrações: 5"
+   },
+   {
+    "id": "e",
+    "text": "Frequência de ondas lentas: 5; Frequência de contrações: 10"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A frequência de ondas lentas não é afetada de maneira significativa pelo sistema nervoso autônomo ou por hormônios; ela é relativamente constante em qualquer local do intestino delgado. Quando uma onda lenta alcança um valor limiar, ocorre um potencial de pico (potencial de ação), e os íons cálcio entram nas células musculares lisas, causando a sua contração. A noradrenalina hiperpolariza as células da musculatura lisa no intestino e, portanto, diminui a probabilidade de o potencial de membrana alcançar um valor limiar. Por conseguinte, a noradrenalina não afeta a frequência basal de ondas lentas de 10 ocorrências por minuto, porém diminui a frequência de contração das células musculares lisas para zero ocorrência por minuto nesse problema.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 54, p. 331 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Controle neural e hormonal",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-055",
+  "statement": "Uma mulher saudável de 21 anos de idade ingere uma grande refeição e, em seguida, faz uma viagem de ônibus de 3 horas de duração que não tem banheiro. Vinte minutos após comer, ela sente uma forte necessidade de defecar, mas consegue se controlar. Quais mecanismos ocorreram nessa mulher?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Relaxamento do esfíncter interno do ânus: Não; Contração do esfíncter externo do ânus: Não; Contração do reto: Não"
+   },
+   {
+    "id": "b",
+    "text": "Relaxamento do esfíncter interno do ânus: Não; Contração do esfíncter externo do ânus: Sim; Contração do reto: Sim"
+   },
+   {
+    "id": "c",
+    "text": "Relaxamento do esfíncter interno do ânus: Sim; Contração do esfíncter externo do ânus: Não; Contração do reto: Sim"
+   },
+   {
+    "id": "d",
+    "text": "Relaxamento do esfíncter interno do ânus: Sim; Contração do esfíncter externo do ânus: Não; Contração do reto: Não"
+   },
+   {
+    "id": "e",
+    "text": "Relaxamento do esfíncter interno do ânus: Sim; Contração do esfíncter externo do ânus: Sim; Contração do reto: Sim"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "O reflexo de defecação (também denominado reflexo retoesfincteriano) ocorre quando as fezes entram no reto. Quando o reto é distendido, o esfíncter interno do ânus relaxa, e ocorre a contração do reto, empurrando as fezes para o ânus. O esfíncter externo do ânus é controlado voluntariamente e pode ser contraído quando a defecação não é possível. Por conseguinte, quando um indivíduo sente desejo de defecar, o esfíncter interno do ânus está relaxado, o reto se contrai, e o esfíncter externo do ânus está contraído ou relaxado, dependendo das circunstâncias.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 55, p. 331 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Motilidade gastrointestinal",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-056",
+  "statement": "Um experimento de fisiologia é conduzido em um rato anestesiado. A parte distal do duodeno é aberta, sem comprometer o fluxo sanguíneo, e uma micropipeta para registro de oxigênio é inserida na ponta de uma vilosidade, que é submersa em óleo inerte. Registra-se um valor de oxigênio de 10 mmHg. A parte distal do duodeno no mesmo local é, então, tratada com o vasodilatador adenosina. Qual é o valor mais provável do oxigênio na ponta da vilosidade 2 minutos após o tratamento com adenosina (em mmHg)?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "0"
+   },
+   {
+    "id": "b",
+    "text": "5"
+   },
+   {
+    "id": "c",
+    "text": "7"
+   },
+   {
+    "id": "d",
+    "text": "10"
+   },
+   {
+    "id": "e",
+    "text": "12"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "O sangue é desviado da artéria de uma vilosidade para a sua drenagem venosa, de modo que, quando o sangue arterial alcança a ponta da vilosidade, a pressão de oxigênio estará reduzida para cerca de 10 mmHg. A adenosina dilata a artéria da vilosidade, aumentando o fluxo sanguíneo para a ponta da vilosidade. O aumento do fluxo sanguíneo diminui o tempo de permanência do sangue na artéria, de modo que quantidades maiores de oxigênio podem alcançar a ponta da vilosidade, aumentando, assim, a pressão de oxigênio na ponta da vilosidade. Os fatores que diminuem o fluxo sanguíneo intestinal (p. ex., choque hemorrágico e grau intenso de exercício) podem levar à morte isquêmica das vilosidades, em virtude de seu baixo nível de oxigenação.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 56, p. 332 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Fisiologia digestiva",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-057",
+  "statement": "Um dos seguintes hormônios é capaz de estimular o crescimento da mucosa intestinal, ao passo que os outros dois podem estimular o crescimento do pâncreas. Quais são esses três hormônios?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Gastrina: Não; Secretina: Sim; Colecistoquinina: Sim; GIP: Sim; Motilina: Não"
+   },
+   {
+    "id": "b",
+    "text": "Gastrina: Sim; Secretina: Não; Colecistoquinina: Sim; GIP: Não; Motilina: Sim"
+   },
+   {
+    "id": "c",
+    "text": "Gastrina: Sim; Secretina: Não; Colecistoquinina: Sim; GIP: Sim; Motilina: Não"
+   },
+   {
+    "id": "d",
+    "text": "Gastrina: Sim; Secretina: Não; Colecistoquinina: Sim; GIP: Sim; Motilina: Não"
+   },
+   {
+    "id": "e",
+    "text": "Gastrina: Sim; Secretina: Sim; Colecistoquinina: Sim; GIP: Não; Motilina: Não"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "Uma das ações mais importantes dos hormônios gastrointestinais é a sua atividade trófica. A gastrina pode estimular o crescimento da mucosa em todo o trato gastrointestinal, bem como o crescimento do pâncreas exócrino. Se a maior parte da gastrina endógena for removida por antrectomia, ocorrerá a atrofia do trato gastrointestinal. A gastrina exógena impede a ocorrência de atrofia. A ressecção parcial do intestino delgado para a retirada de tumor, obesidade mórbida ou outro motivo resulta em hipertrofia da mucosa remanescente. O mecanismo dessa resposta adaptativa não está bem elucidado. Tanto a colecistoquinina quanto a secretina estimulam o crescimento do pâncreas exócrino. O GIP e a motilina não parecem ter ações tróficas sobre o trato gastrointestinal.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 57, p. 332 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Controle neural e hormonal",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-058",
+  "statement": "Um homem de 65 anos de idade ingere uma refeição saudável, que consiste em 30% de carboidratos, 20% de gordura e 50% de proteínas. Aproximadamente 40 minutos depois, o esfíncter ileocecal dele relaxa, e o quimo move-se para o ceco. A distensão gástrica causa o relaxamento do esfíncter ileocecal por meio de qual dos seguintes reflexos?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Enterogástrico"
+   },
+   {
+    "id": "b",
+    "text": "Gastroileal"
+   },
+   {
+    "id": "c",
+    "text": "Gastrocólico"
+   },
+   {
+    "id": "d",
+    "text": "Intestino-intestinal"
+   },
+   {
+    "id": "e",
+    "text": "Retoesfincteriano"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "O relaxamento do esfíncter ileocecal ocorre com a ingestão de alimento ou pouco tempo depois. Esse reflexo foi denominado reflexo gastroileal. Não está claro se o reflexo é mediado por hormônios gastrointestinais (gastrina e colecistoquinina) ou por nervos autônomos extrínsecos para o intestino. Observe que o reflexo gastroileal é designado com o nome da origem do reflexo em primeiro lugar (gastro) e, em segundo lugar, o alvo do reflexo (ileal). Esse método de denominação é característico de todos os reflexos gastrointestinais. O reflexo enterogástrico envolve sinais provenientes do cólon e do intestino delgado, que inibem a motilidade e a secreção gástricas. O reflexo gastrocólico provoca o esvaziamento do cólon quando o estômago é distendido. O reflexo intestino-intestinal causa o relaxamento de um segmento intestinal quando está hiperdistendido. O reflexo retoesfincteriano também é denominado reflexo de defecação.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 58, p. 332 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Motilidade gastrointestinal",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-059",
+  "statement": "A barreira da mucosa gástrica tem bases fisiológica e anatômica para prevenir o acúmulo de íons hidrogênio na mucosa. Sabe-se que alguns fatores fortalecem a integridade da barreira da barreira gástrica, ao passo que outras podem enfraquecê-la. Que fatores fortalecem ou enfraquecem a barreira?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Sais biliares: Fortalecem; Mucosa: Fortalece; Ácido acetilsalicílico: Enfraquece; Agentes AINEs: Enfraquecem; Gastrina: Fortalece; Etanol: Fortalece"
+   },
+   {
+    "id": "b",
+    "text": "Sais biliares: Fortalecem; Mucosa: Fortalece; Ácido acetilsalicílico: Enfraquece; Agentes AINEs: Enfraquecem; Gastrina: Enfraquece; Etanol: Fortalece"
+   },
+   {
+    "id": "c",
+    "text": "Sais biliares: Enfraquecem; Mucosa: Fortalece; Ácido acetilsalicílico: Fortalece; Agentes AINEs: Enfraquecem; Gastrina: Fortalece; Etanol: Enfraquece"
+   },
+   {
+    "id": "d",
+    "text": "Sais biliares: Enfraquecem; Mucosa: Fortalece; Ácido acetilsalicílico: Enfraquece; Agentes AINEs: Enfraquecem; Gastrina: Fortalece; Etanol: Enfraquece"
+   },
+   {
+    "id": "e",
+    "text": "Sais biliares: Enfraquecem; Mucosa: Enfraquece; Ácido acetilsalicílico: Enfraquece; Agentes AINEs: Fortalecem; Gastrina: Fortalece; Etanol: Enfraquece"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O dano à barreira da mucosa gástrica permite o extravasamento de íons hidrogênio na mucosa em troca de íons sódio. O pH baixo na mucosa provoca o extravasamento de histamina pelos mastócitos, a qual provoca danos à vasculatura, causando a isquemia. A mucosa isquêmica possibilita maior extravasamento de íons hidrogênio – levando à lesão e à morte de mais células –, o que resulta em um ciclo vicioso. Os fatores que normalmente fortalecem a barreira da mucosa gástrica incluem muco (que impede o influxo de íons hidrogênio), gastrina (que estimula o crescimento da mucosa), determinadas prostaglandinas (que podem estimular a secreção de muco) e vários fatores de crescimento, que podem estimular o crescimento dos vasos sanguíneos, da mucosa gástrica e de outros tecidos. Os fatores que enfraquecem a barreira da mucosa gástrica incluem o H. pylori (uma bactéria que produz níveis tóxicos de amônio), bem como ácido acetilsalicílico, AINEs, etanol e sais biliares.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 59, p. 332 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Secreção gástrica",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-060",
+  "statement": "A assimilação das gorduras inclui (1) a formação de micelas, (2) a secreção de quilomícrons, (3) a emulsificação de gordura e (4) a absorção de gordura pelos enterócitos. Qual das seguintes sequências descreve melhor a ordem temporal correta desses eventos?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "4, 3, 2, 1"
+   },
+   {
+    "id": "b",
+    "text": "3, 1, 4, 2"
+   },
+   {
+    "id": "c",
+    "text": "3, 4, 1, 2"
+   },
+   {
+    "id": "d",
+    "text": "2, 1, 4, 3"
+   },
+   {
+    "id": "e",
+    "text": "4, 2, 1, 3"
+   },
+   {
+    "id": "f",
+    "text": "2, 4, 1, 3"
+   },
+   {
+    "id": "g",
+    "text": "1, 2, 3, 4"
+   },
+   {
+    "id": "h",
+    "text": "1, 3, 2, 4"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A gordura que entra no intestino delgado é inicialmente emulsificada em glóbulos menores pela bile liberada pela vesícula biliar. A lipase pancreática, juntamente à coenzima colipase, digere, então, a gordura (constituída principalmente de triglicerídios) em monoglicerídios e ácidos graxos livres; em seguida, essas substâncias são envolvidas por sais biliares para formar agregados hidrossolúveis, denominados micelas. Quando uma micela entra em contato com um enterócito da parede intestinal, os monoglicerídios e os ácidos graxos livres difundem-se diretamente através da membrana celular para dentro dos enterócitos; os triglicerídios são muito grandes para serem absorvidos. Uma vez no interior do enterócito, os monoglicerídios e os ácidos graxos livres formam novas moléculas de triglicerídios, que são subsequentemente empacotadas pelo complexo de Golgi em quilomícrons. Os quilomícrons sofrem exocitose na membrana basolateral do enterócito e entram em um capilar linfático (lácteo central) na vilosidade.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 60, p. 332 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Digestão e absorção",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-061",
+  "statement": "Um homem de 62 anos de idade com dispepsia e histórico de úlcera gástrica crônica apresenta dor abdominal. A endoscopia revela uma grande úlcera na parte proximal do corpo gástrico. As biópsias são positivas par H. pylori. Quais das seguintes substâncias são utilizadas clinicamente para o tratamento de úlceras gástricas de várias etiologias?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Antibióticos: Não; Agentes AINEs: Não; Bloqueadores H2: Sim; Inibidores da bomba de prótons: Sim"
+   },
+   {
+    "id": "b",
+    "text": "Antibióticos: Sim; Agentes AINEs: Não; Bloqueadores H2: Não; Inibidores da bomba de prótons: Sim"
+   },
+   {
+    "id": "c",
+    "text": "Antibióticos: Sim; Agentes AINEs: Não; Bloqueadores H2: Sim; Inibidores da bomba de prótons: Sim"
+   },
+   {
+    "id": "d",
+    "text": "Antibióticos: Sim; Agentes AINEs: Sim; Bloqueadores H2: Sim; Inibidores da bomba de prótons: Sim"
+   },
+   {
+    "id": "e",
+    "text": "Antibióticos: Não; Agentes AINEs: Sim; Bloqueadores H2: Sim; Inibidores da bomba de prótons: Sim"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "O tratamento clínico das úlceras gástricas tem por objetivo restaurar o equilíbrio entre a secreção de ácido e os fatores protetores da mucosa. Os inibidores da bomba de prótons são medicamentos que se ligam de modo covalente e inibem irreversivelmente a bomba de H+/K+ adenosina trifosfatase (ATPase), inibindo de modo efetivo a liberação de ácido. A terapia também pode ser direcionada para a liberação de histamina, isto é, com bloqueadores H2, como a cimetidina, a ranitidina, a famotidina e a nizatidina. Esses agentes bloqueiam seletivamente os receptores H2 nas células parietais. A antibioticoterapia é utilizada na erradicação da infecção por H. pylori. Os AINEs podem causar dano à barreira da mucosa gástrica, que é um precursor da úlcera gástrica.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 61, p. 333 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Secreção gástrica",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-062",
+  "statement": "A fibrose cística (FC) é uma doença hereditária das glândulas exócrinas que afeta crianças e pessoas jovens. O muco nas glândulas exócrinas torna-se espesso e pegajoso e, por fim, bloqueia os ductos dessas glândulas (principalmente no pâncreas, nos pulmões e no fígado), formando cistos. Na FC, a diminuição da secreção de líquido resulta de uma interrupção primária na transferência de qual dos seguintes íons através das membranas celulares?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Cálcio"
+   },
+   {
+    "id": "b",
+    "text": "Cloreto"
+   },
+   {
+    "id": "c",
+    "text": "Fosfato"
+   },
+   {
+    "id": "d",
+    "text": "Potássio"
+   },
+   {
+    "id": "e",
+    "text": "Sódio"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "O movimento de íons cloreto para fora das células leva à secreção de líquido pelas células. A FC é causada pelo transporte anormal de íons cloreto na superfície apical das células epiteliais dos tecidos das glândulas exócrinas. A proteína reguladora da condutância transmembrana da fibrose cística (CFTR) atua como canal de Cl+ – regulado por AMPc e, como o próprio nome indica, como regulador de outros canais iônicos. A forma totalmente processada da CFTR é encontrada na membrana plasmática dos epitélios normais. A ausência de CFTR em locais celulares apropriados com frequência faz parte da fisiopatologia da FC. Entretanto, outras mutações no gene da FC produzem proteínas CFTR que são totalmente processadas, mas que não são funcionais ou são apenas parcialmente funcionais nos locais celulares apropriados.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 62, p. 333 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Pâncreas, bile e fígado",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-063",
+  "statement": "Um homem de 43 anos de idade apresenta dor abdominal e hematêmese. O exame do abdome foi relativamente inespecífico, e as radiografias foram sugestivas de perfuração de víscera. A endoscopia revelou uma úlcera gástrica cronicamente perfurada, através da qual o fígado estava visível. Qual dos seguintes mecanismos é um precursor da formação de úlcera gástrica?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Extravasamento de íons hidrogênio"
+   },
+   {
+    "id": "b",
+    "text": "Secreção de muco"
+   },
+   {
+    "id": "c",
+    "text": "Inibição da bomba de prótons"
+   },
+   {
+    "id": "d",
+    "text": "Zônulas de oclusão (junções firmes) entre as células"
+   },
+   {
+    "id": "e",
+    "text": "Vagotomia"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Os íons hidrogênio extravasam na mucosa quando ela é danificada. À medida que ocorre o acúmulo de íons hidrogênio na mucosa, os tampões intracelulares tornam-se saturados, e o pH das células diminui, resultando em lesão e morte celular. Os íons hidrogênio também causam danos aos mastócitos, causando a secreção de quantidades excessivas de histamina por essas células. A histamina exacerba a doença, ao danificar os capilares sanguíneos dentro da mucosa. O resultado consiste em isquemia focal, hipóxia e estase vascular. A lesão da mucosa constitui um precursor da úlcera gástrica. A secreção de muco ajuda a fortalecer a barreira da mucosa gástrica, visto que o muco impede o extravasamento de íons hidrogênio na mucosa. Vários inibidores da bomba de prótons são utilizados como modalidade de tratamento para úlceras gástricas, pois esses fármacos podem diminuir a secreção de íons hidrogênio (prótons). As zônulas de oclusão entre as células na mucosa ajudam a impedir o extravasamento de íons hidrogênio. A vagotomia era antigamente utilizada para o tratamento da úlcera gástrica, visto que a secção ou a compressão do nervo vago diminui a secreção de ácido gástrico.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 63, p. 333 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Secreção gástrica",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-064",
+  "statement": "Uma menina de 12 anos de idade ingere um copo de leite e dois biscoitos. O esfíncter esofágico inferior (EEI) e o fundo gástrico dela relaxam, enquanto o alimento ainda se encontra no esôfago. Qual das seguintes substâncias tem maior probabilidade de causar relaxamento do EEI e do fundo gástrico nessa menina?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Gastrina"
+   },
+   {
+    "id": "b",
+    "text": "Histamina"
+   },
+   {
+    "id": "c",
+    "text": "Motilina"
+   },
+   {
+    "id": "d",
+    "text": "Óxido nítrico"
+   },
+   {
+    "id": "e",
+    "text": "Noradrenalina"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O fundo gástrico e o esfíncter esofágico inferior relaxam durante a deglutição, enquanto o bolo alimentar ainda se encontra na parte superior do esôfago. Esse fenômeno é denominado relaxamento receptivo. O relaxamento receptivo é mediado por vias aferentes e eferentes dos nervos vagos. Acredita-se que o óxido nítrico seja o neurotransmissor para mediar o relaxamento receptivo nas células musculares lisas. A motilina é um hormônio gastrointestinal que medeia os complexos migratórios da motricidade (também denominados contrações de manutenção); essas contrações ocorrem entre as refeições. A gastrina e a histamina não exercem efeitos significativos sobre a contração ou o relaxamento do músculo liso em níveis fisiológicos. A noradrenalina pode diminuir a contração do músculo liso no intestino delgado, porém não está envolvida no relaxamento receptivo.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 64, p. 333 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Secreção gástrica",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-065",
+  "statement": "Os movimentos de massa podem ser estimulados após uma refeição devido à distensão do estômago (reflexo gastrocólico) e à distensão do duodeno (reflexo duodenocólico). Os movimentos de massa frequentemente levam a qual das seguintes opções?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Movimentos intestinais"
+   },
+   {
+    "id": "b",
+    "text": "Movimentos gástricos"
+   },
+   {
+    "id": "c",
+    "text": "Haustrações"
+   },
+   {
+    "id": "d",
+    "text": "Contrações esofágicas"
+   },
+   {
+    "id": "e",
+    "text": "Peristaltismo faríngeo"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Os movimentos de massa forçam as fezes para o reto. Quando as paredes do reto são distendidas pelas fezes, o reflexo de defecação é iniciado, e ocorre a evacuação, quando conveniente. Os movimentos de massa não afetam a motilidade gástrica. As haustrações são protuberâncias no intestino grosso, causadas pela contração dos músculos lisos circular e longitudinal adjacentes. Deve ficar claro que os movimentos de massa no cólon não afetam as contrações esofágicas nem o peristaltismo faríngeo.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 65, p. 333 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Motilidade gastrointestinal",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-066",
+  "statement": "Uma mulher de 45 anos de idade com diabetes melito tipo 1 apresenta sensação de plenitude precoce quando se alimenta. Com frequência, ela sente náuseas depois de uma refeição e vomita cerca de 1 vez/semana após se alimentar. O dano induzido pela glicose a qual das seguintes estruturas mais provavelmente explica o problema gastrointestinal dessa mulher?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Gânglios celíacos"
+   },
+   {
+    "id": "b",
+    "text": "Sistema nervoso entérico"
+   },
+   {
+    "id": "c",
+    "text": "Esôfago"
+   },
+   {
+    "id": "d",
+    "text": "Estômago"
+   },
+   {
+    "id": "e",
+    "text": "Nervo vago"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "Essa mulher apresenta gastroparesia (também denominada esvaziamento gástrico tardio). Essa doença diminui ou, às vezes, interrompe o movimento do quimo do estômago para o duodeno. O diabetes melito constitui a causa conhecida mais comum de gastroparesia, que ocorre em cerca de 20% dos indivíduos com diabetes tipo 1. Acredita-se que o elevado nível de glicemia provoque danos aos nervos vagos, causando, assim, o esvaziamento gástrico tardio.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 66, p. 334 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Digestão e absorção",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-067",
+  "statement": "Qual dos seguintes pares de estímulo-mediador normalmente inibe a liberação de gastrina?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Estímulo: Ácido; Mediador: CCK"
+   },
+   {
+    "id": "b",
+    "text": "Estímulo: Ácido; Mediador: GIP"
+   },
+   {
+    "id": "c",
+    "text": "Estímulo: Ácido; Mediador: Somatostatina"
+   },
+   {
+    "id": "d",
+    "text": "Estímulo: Ácido graxo; Mediador: Motilina"
+   },
+   {
+    "id": "e",
+    "text": "Estímulo: Ácido graxo; Mediador: Somatostatina"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "O ácido atua diretamente sobre as células de somatostatina para estimular a liberação de somatostatina. A somatostatina diminui a secreção de ácido de modo direto, ao inibir as células parietais secretoras de ácido, e indireto, ao inibir a secreção de gastrina pelas células G do antro. O ácido representa um estímulo fraco para a liberação de CCK, porém a CCK não inibe (ou estimula) a liberação de gastrina. O ácido não estimula a liberação de GIP. Os ácidos graxos constituem um estímulo fraco para a motilina, porém esta não afeta a liberação de gastrina. Não se acredita que os ácidos graxos sejam capazes de estimular a liberação de somatostatina.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 67, p. 334 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Secreção gástrica",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-068",
+  "statement": "Um homem de 55 anos de idade consome uma refeição que consiste em 20% de gordura, 50% de carboidratos e 30% de proteínas. Qual das seguintes estruturas tem maior probabilidade de liberar todos os cinco hormônios nesse homem?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Antro"
+   },
+   {
+    "id": "b",
+    "text": "Cólon"
+   },
+   {
+    "id": "c",
+    "text": "Duodeno"
+   },
+   {
+    "id": "d",
+    "text": "Esôfago"
+   },
+   {
+    "id": "e",
+    "text": "Íleo"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Todos os cinco hormônios gastrointestinais são liberados pelo duodeno e pelo jejuno. Apenas a gastrina é liberada pelo antro. Pequenas quantidades de colecistoquinina e de secretina também são liberadas pelo íleo. Nenhum hormônio gastrointestinal é liberado pelo cólon ou pelo esôfago.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 68, p. 334 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Pâncreas, bile e fígado",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-069",
+  "statement": "Um homem de 79 anos de idade sofre um acidente vascular encefálico no bulbo e na ponte que elimina por completo todos os estímulos vagais para o trato gastrointestinal. Qual é a função que está mais provavelmente eliminada nesse homem?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Secreção de ácido gástrico"
+   },
+   {
+    "id": "b",
+    "text": "Liberação de gastrina"
+   },
+   {
+    "id": "c",
+    "text": "Secreção de bicarbonato pelo pâncreas"
+   },
+   {
+    "id": "d",
+    "text": "Peristaltismo esofágico primário"
+   },
+   {
+    "id": "e",
+    "text": "Peristaltismo esofágico secundário"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O peristaltismo primário do esôfago é uma continuação do peristaltismo faríngeo; o controle central origina-se no centro da deglutição, localizado no bulbo e na ponte. As fibras somáticas viscerais dos nervos vagos inervam diretamente as fibras musculares lisas da faringe e da parte superior do esôfago, que coordenam o peristaltismo faríngeo e o peristaltismo primário do esôfago. As contrações esofágicas podem ocorrer independentemente da estimulação vagal pelo reflexo de estiramento local iniciado pelo próprio bolo alimentar; esse fenômeno é denominado peristaltismo secundário. Embora os nervos vagos possam estimular a secreção de ácido gástrico, a liberação de gastrina e a secreção pancreática de bicarbonato, esses processos podem ser ativados por outros mecanismos. Portanto, a eliminação da estimulação vagal não os elimina por completo.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 69, p. 334 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Motilidade gastrointestinal",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-070",
+  "statement": "Um homem de 74 anos de idade com hematêmese e melena é diagnosticado com úlcera duodenal. Qual das seguintes opções é mais provável nesse paciente?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Densidade das células parietais: Diminuída; Secreção de ácido: Diminuída; Gastrina plasmática: Diminuída"
+   },
+   {
+    "id": "b",
+    "text": "Densidade das células parietais: Diminuída; Secreção de ácido: Aumentada; Gastrina plasmática: Diminuída"
+   },
+   {
+    "id": "c",
+    "text": "Densidade das células parietais: Aumentada; Secreção de ácido: Diminuída; Gastrina plasmática: Aumentada"
+   },
+   {
+    "id": "d",
+    "text": "Densidade das células parietais: Aumentada; Secreção de ácido: Aumentada; Gastrina plasmática: Diminuída"
+   },
+   {
+    "id": "e",
+    "text": "Densidade das células parietais: Aumentada; Secreção de ácido: Aumentada; Gastrina plasmática: Aumentada"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Os indivíduos com úlceras duodenais têm cerca de 2 bilhões de células parietais e podem secretar cerca de 40 mEq de H+ por hora. Os indivíduos não afetados têm cerca de 50% desses valores. Os níveis plasmáticos de gastrina estão inversamente relacionados com a capacidade de secreção de ácido, devido ao mecanismo de feedback (retroalimentação) por meio do qual a acidificação antral inibe a liberação de gastrina. Por conseguinte, os níveis plasmáticos de gastrina estão geralmente reduzidos em indivíduos com úlceras duodenais. Os níveis máximos de secreção de ácido e de gastrina plasmática não são diagnósticos de úlcera duodenal, devido à sobreposição significativa com a população normal entre indivíduos de cada grupo.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 70, p. 334 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Secreção gástrica",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-071",
+  "statement": "Um homem de 61 anos de idade com dor na parte superior do abdome e sangue nas fezes toma AINE para a dor e ingere o medicamento com vodca. A administração de pentagastrina produziu níveis de secreção de ácido gástrico mais baixos do que o previsto. Qual substância secretada tem maior tendência a estar diminuída nesse paciente com gastrite?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Fator intrínseco"
+   },
+   {
+    "id": "b",
+    "text": "Ptialina"
+   },
+   {
+    "id": "c",
+    "text": "Renina"
+   },
+   {
+    "id": "d",
+    "text": "Saliva"
+   },
+   {
+    "id": "e",
+    "text": "Tripsina"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "O fator intrínseco é uma glicoproteína secretada pelas células parietais (i. e., células secretoras de ácido no estômago), o qual é necessário para a absorção da vitamina B12. O paciente apresenta capacidade diminuída de secreção de ácido, devido à gastrite crônica. Como tanto o ácido quanto o fator intrínseco são secretados pelas células parietais, a capacidade diminuída de secreção de ácido geralmente está associada à redução da capacidade de secreção de fator intrínseco. A ptialina, também conhecida como amilase salivar, é uma enzima que inicia a digestão dos carboidratos na boca. A secreção de ptialina não é afetada pela gastrite. Em animais, a enzima renina, também conhecida como quimosina, é uma enzima proteolítica sintetizada pelas células principais do estômago. Seu papel na digestão consiste em coalhar ou coagular o leite no estômago, processo de considerável importância em animais muito jovens. Deve ficar claro que a secreção de saliva não é afetada pela gastrite. A tripsina é uma enzima proteolítica secretada pelo pâncreas.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 71, p. 335 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Secreção gástrica",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-072",
+  "statement": "Ocorre secreção de ácido gástrico quando uma refeição é consumida. Quais dos seguintes fatores têm ação direta sobre as células parietais para estimular a secreção de ácido?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Gastrina: Não; Somatostatina: Não; Acetilcolina: Sim; Histamina: Sim"
+   },
+   {
+    "id": "b",
+    "text": "Gastrina: Sim; Somatostatina: Não; Acetilcolina: Não; Histamina: Sim"
+   },
+   {
+    "id": "c",
+    "text": "Gastrina: Sim; Somatostatina: Não; Acetilcolina: Sim; Histamina: Sim"
+   },
+   {
+    "id": "d",
+    "text": "Gastrina: Sim; Somatostatina: Sim; Acetilcolina: Sim; Histamina: Sim"
+   },
+   {
+    "id": "e",
+    "text": "Gastrina: Sim; Somatostatina: Sim; Acetilcolina: Não; Histamina: Sim"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "As células parietais têm receptores para todas as quatro substâncias listadas. A estimulação dos receptores para gastrina, acetilcolina e histamina leva ao aumento da secreção de ácido gástrico; a estimulação dos receptores de somatostatina inibe a secreção de ácido gástrico.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 72, p. 335 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Secreção gástrica",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-073",
+  "statement": "Uma mulher de 37 anos de idade acrescenta alimentos à base de trigo e farelo ricos em fibras à sua dieta para reduzir os seus níveis séricos de colesterol. Ela evitou o consumo de alimentos contendo trigo ou centeio desde criança, visto que a mãe dela dizia que eles a deixavam doente. A mulher perde 11 kg com essa nova dieta, porém apresenta cólicas estomacais, gases e diarreia frequentes. Ela também se sente mais fraca e tem dificuldade em terminar suas caminhadas matinais. O que mais provavelmente está aumentado nessa mulher?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Concentração de hemoglobina no sangue"
+   },
+   {
+    "id": "b",
+    "text": "Absorção de carboidrato"
+   },
+   {
+    "id": "c",
+    "text": "Gordura fecal"
+   },
+   {
+    "id": "d",
+    "text": "Absorção de proteínas"
+   },
+   {
+    "id": "e",
+    "text": "Cálcio sérico"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Essa mulher apresenta doença celíaca, também denominada enteropatia sensível ao glúten, uma doença crônica do trato digestório que interfere na absorção de nutrientes dos alimentos. As lesões da mucosa observadas em amostras de biópsia do trato gastrointestinal superior resultam de uma resposta imune celular à gliadina anormal e geneticamente determinada. A gliadina é um constituinte do glúten encontrado no trigo. Ocorre uma resposta semelhante a proteínas comparáveis encontradas no centeio e na cevada. O glúten não ocorre na aveia, no arroz ou no milho. Quando indivíduos com doença celíaca ingerem glúten, a mucosa do intestino delgado é danificada por uma resposta inflamatória imunomediada, que resulta em má absorção e má digestão na borda em escova. A digestão de gordura é normal em indivíduos com doença celíaca, visto que a lipase secretada pelo pâncreas ainda funciona normalmente. A má absorção na doença celíaca aumenta o conteúdo de carboidratos, gordura e nitrogênio das fezes. Não existe cura para a doença celíaca, porém uma dieta rigorosa isenta de glúten pode ajudar a controlar os sintomas e promover a cicatrização intestinal.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 73, p. 335 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Digestão e absorção",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-074",
+  "statement": "Um recém-nascido do sexo masculino não eliminou mecônio nas primeiras 48 horas após o parto. O abdome dele está distendido, e ele começa a vomitar. Uma biópsia por sucção de um segmento do cólon distalmente estreitado revela a ausência de células nervosas ganglionares. Esse recém-nascido corre risco de desenvolver qual das seguintes condições?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Acalasia"
+   },
+   {
+    "id": "b",
+    "text": "Enterocolite"
+   },
+   {
+    "id": "c",
+    "text": "Halitose"
+   },
+   {
+    "id": "d",
+    "text": "Pancreatite"
+   },
+   {
+    "id": "e",
+    "text": "Úlcera péptica"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Esse lactente apresenta doença de Hirschsprung, que se caracteriza pela ausência congênita de células ganglionares na parte distal do cólon, resultando em obstrução funcional. A estase fecal prolongada pode levar à enterocolite (i. e., inflamação do cólon); nos casos graves, podem ocorrer necrose de toda a espessura e perfuração. Na acalasia, o esfíncter esofágico inferior não relaxa durante a deglutição. Pode ocorrer halitose (mau hálito) em indivíduos com doença de Hirschsprung, porém essa condição não é grave. A úlcera péptica e a pancreatite (inflamação do pâncreas) não são comuns em indivíduos com doença de Hirschsprung.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 74, p. 335 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Controle neural e hormonal",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-075",
+  "statement": "Uma mulher obesa de 41 anos de idade com histórico de cálculos biliares é internada no serviço de emergênte devido a uma dor excruciante no quadrante superior direito. A mulher apresenta icterícia, e a radiografia sugere obstrução do ducto colédoco. Quais dos seguintes valores da bilirrubina direta e indireta mais provavelmente devem ser encontrados no plasma dessa mulher (em miligramas por decilitro)?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Direta: 1,0; Indireta: 1,3"
+   },
+   {
+    "id": "b",
+    "text": "Direta: 2,3; Indireta: 2,4"
+   },
+   {
+    "id": "c",
+    "text": "Direta: 5,0; Indireta: 1,7"
+   },
+   {
+    "id": "d",
+    "text": "Direta: 1,8; Indireta: 6,4"
+   },
+   {
+    "id": "e",
+    "text": "Direta: 6,8; Indireta: 7,5"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Cerca de 20% dos indivíduos com idade superior a 65 anos apresentam cálculos biliares (colelitíase) nos EUA, e, a cada ano, são relatados 1 milhão de casos recém-diagnosticados de cálculos biliares. Os cálculos biliares são a causa mais comum de obstrução biliar. Independentemente da causa da colelitíase, os níveis séricos de bilirrubina (particularmente direta ou conjugada) geralmente estão elevados. Os valores da bilirrubina indireta ou não conjugada com frequência estão normais ou apenas discretamente elevados. Apenas a resposta C mostra um nível elevado de bilirrubina direta (bilirrubina conjugada) em comparação com o nível de bilirrubina indireta (bilirrubina não conjugada).",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 75, p. 335 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Pâncreas, bile e fígado",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-076",
+  "statement": "Qual dos seguintes mecanismos de transporte de substâncias através da membrana celular luminal de um enterócito duodenal é observado em recém-nascidos e lactentes, mas não em adultos?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Endocitose"
+   },
+   {
+    "id": "b",
+    "text": "Difusão facilitada"
+   },
+   {
+    "id": "c",
+    "text": "Difusão passiva"
+   },
+   {
+    "id": "d",
+    "text": "Transporte ativo primário"
+   },
+   {
+    "id": "e",
+    "text": "Transporte ativo secundário"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A absorção intestinal de imunoglobulinas (presentes no colostro) no início da lactância ocorre por endocitose no duodeno e no jejuno. A capacidade de absorver grandes moléculas por endocitose ocorre durante os primeiros meses de vida, porém não ocorre posteriormente (exceto no íleo, para a absorção de vitamina B12). A difusão facilitada, a difusão passiva e os transportes ativos primário e secundário são processos de transporte normais nos enterócitos.",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 76, p. 336 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Digestão e absorção",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p12-077",
+  "statement": "A fibrose cística é a causa mais comum de pancreatite em crianças. Qual das alternativas a seguir explica melhor o mecanismo da pancreatite induzida por fibrose cística?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Ativação da enteroquinase"
+   },
+   {
+    "id": "b",
+    "text": "Ativação do inibidor da tripsina"
+   },
+   {
+    "id": "c",
+    "text": "Autodigestão do pâncreas"
+   },
+   {
+    "id": "d",
+    "text": "Secreção excessiva de CCK"
+   },
+   {
+    "id": "e",
+    "text": "Obstrução por cálculo biliar"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A pancreatite é uma inflamação do pâncreas. O pâncreas secreta enzimas digestivas no intestino delgado, que são essenciais para a digestão das gorduras, das proteínas e dos carboidratos. A secreção reduzida de líquido nos ductos pancreáticos, que ocorre na fibrose cística (FC), provoca o acúmulo de enzimas digestivas nos ductos. Em seguida, as enzimas digestivas são ativadas nos ductos pancreáticos (o que normalmente não ocorre) e podem começar a digerir o próprio pâncreas, levando à inflamação e a uma série de outros problemas (cistos e sangramento interno). A enteroquinase está localizada na borda em escova dos enterócitos intestinais, onde ela normalmente ativa a tripsina a partir de seu precursor, o tripsinogênio. O inibidor da tripsina normalmente está presente nos ductos pancreáticos, onde impede a ativação da tripsina e, portanto, a autodigestão do pâncreas. Quando os ductos são bloqueados na fibrose cística, o inibidor da tripsina disponível não é suficiente para impedir a ativação da tripsina. Não ocorre secreção excessiva de CCK em indivíduos com FC. A obstrução por cálculos biliares pode levar à pancreatite (por autodigestão) quando a obstrução impede a entrada de suco pancreático no intestino, porém isso não está relacionado com a FC. __________________",
+  "reference": "Parte 12 (Fisiologia digestiva), questão 77, p. 336 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Pâncreas, bile e fígado",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ }
+]

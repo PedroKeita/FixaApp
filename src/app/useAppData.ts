@@ -14,7 +14,7 @@ import {
   type OpenedStore,
 } from '../storage/openAppStore';
 import type { KeyValueStore } from '../storage/ports/KeyValueStore';
-import { sampleQuestions } from './sampleQuestions';
+import type { Question } from '../domain/question/Question';
 
 const SAVE_ERROR =
   'Não foi possível salvar no aparelho. Faça um backup agora para não perder dados.';
@@ -34,6 +34,7 @@ export interface AppDataStore extends StoredState {
 /** Carrega os dados do armazenamento escolhido e grava cada mudança. */
 export function useAppData(
   openStore: () => Promise<OpenedStore>,
+  defaultQuestions: readonly Question[],
 ): AppDataStore | null {
   const storeRef = useRef<KeyValueStore | null>(null);
   const stateRef = useRef<StoredState | null>(null);
@@ -43,12 +44,13 @@ export function useAppData(
   const [isPersistent, setPersistent] = useState(false);
   // Abre o armazenamento uma única vez, mesmo que o pai recrie a função.
   const openRef = useRef(openStore);
+  const defaultsRef = useRef(defaultQuestions);
 
   useEffect(() => {
     let active = true;
     void (async () => {
       const opened = await openRef.current();
-      const loaded = await loadState(opened.store, sampleQuestions);
+      const loaded = await loadState(opened.store, defaultsRef.current);
       if (!active) {
         return;
       }

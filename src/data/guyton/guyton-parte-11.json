@@ -1,0 +1,4650 @@
+[
+ {
+  "id": "guyton-p11-001",
+  "statement": "Qual das alternativas a seguir descreve melhor os neurônios motores anteriores e seus alvos de inervação?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Fibras extrafusais alfa; fibras intrafusais gama"
+   },
+   {
+    "id": "b",
+    "text": "Fibras intrafusais alfa; fibras extrafusais gama"
+   },
+   {
+    "id": "c",
+    "text": "Fibras extrafusais alfa; fibras extrafusais gama"
+   },
+   {
+    "id": "d",
+    "text": "Fibras intrafusais alfa; fibras intrafusais gama"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Os neurônios motores alfa inervam as fibras musculares extrafusais que compõem o próprio músculo principal. Já os neurônios motores gama inervam as fibras musculares intrafusais menores, localizadas no fuso neuromuscular.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 1, p. 283 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Controle motor",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-002",
+  "statement": "Qual das alternativas a seguir descreve melhor o transmissor liberado pelas células de Renshaw e a principal ação dessas células em condições fisiológicas normais?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Glicina – inibitória"
+   },
+   {
+    "id": "b",
+    "text": "Glicina – excitatória"
+   },
+   {
+    "id": "c",
+    "text": "Acetilcolina – inibitória"
+   },
+   {
+    "id": "d",
+    "text": "Acetilcolina – excitatória"
+   },
+   {
+    "id": "e",
+    "text": "Estricnina – excitatória"
+   },
+   {
+    "id": "f",
+    "text": "Estricnina – inibitória"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "As células de Renshaw são células inibitórias que transmitem sinais inibitórios aos neurônios motores circundantes por meio da liberação de glicina, um neurotransmissor inibitório. A estimulação de cada neurônio motor tende a inibir os neurônios motores adjacentes, efeito denominado inibição lateral. Esse efeito é importante pela seguinte razão principal: o sistema motor utiliza a inibição lateral para focar ou ressaltar seus sinais, da mesma forma que o sistema sensorial utiliza o mesmo princípio para possibilitar a transmissão inalterada do sinal primário na direção desejada, enquanto suprime a tendência à propagação lateral dos sinais.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 2, p. 283 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Controle motor",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-003",
+  "statement": "Qual das alternativas a seguir descreve melhor o arco reflexo e a resposta muscular do órgão tendinoso de Golgi?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Arco reflexo monossináptico; relaxamento do músculo"
+   },
+   {
+    "id": "b",
+    "text": "Arco reflexo monossináptico; contração do músculo"
+   },
+   {
+    "id": "c",
+    "text": "Arco reflexo dissináptico; relaxamento do músculo"
+   },
+   {
+    "id": "d",
+    "text": "Arco reflexo dissináptico; contração do músculo"
+   },
+   {
+    "id": "e",
+    "text": "Arco reflexo polissináptico; relaxamento do músculo"
+   },
+   {
+    "id": "f",
+    "text": "Arco reflexo polissináptico; contração do músculo"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Os sinais do órgão tendinoso são transmitidos para a medula espinhal por meio de grandes fibras nervosas tipo Ib de condução rápida. Essas fibras fazem sinapse com um único interneurônio inibitório, que inibe o neurônio motor anterior por meio de uma segunda sinapse (arco reflexo dissináptico). Esse circuito local inibe diretamente o músculo de modo individual, sem afetar os músculos adjacentes.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 3, p. 283 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Reflexos medulares",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-004",
+  "statement": "Qual das alternativas a seguir descreve melhor as capacidades sensoriais do fuso neuromuscular em condições fisiológicas normais?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Apenas comprimento"
+   },
+   {
+    "id": "b",
+    "text": "Apenas tensão"
+   },
+   {
+    "id": "c",
+    "text": "Apenas taxa de alteração de comprimento"
+   },
+   {
+    "id": "d",
+    "text": "Apenas comprimento e tensão"
+   },
+   {
+    "id": "e",
+    "text": "Comprimento e taxa de alteração de comprimento"
+   },
+   {
+    "id": "f",
+    "text": "Tensão e taxa de alteração de comprimento"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "Quando a porção receptora do fuso neuromuscular é estirada lentamente, o número de impulsos transmitidos pelas terminações primárias e secundárias aumenta quase em proporção direta com o grau de estiramento, e as terminações continuam transmitindo esses impulsos por vários minutos. Esse efeito, denominado resposta estática do receptor do fuso, estima o comprimento do músculo. Quando o comprimento do receptor do fuso aumenta rapidamente, a terminação primária (mas não a secundária) é fortemente estimulada. O estímulo da terminação primária é denominado resposta dinâmica, o que significa que a terminação primária responde de maneira extremamente ativa a uma rápida taxa de alteração no comprimento do fuso.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 4, p. 283 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Reflexos medulares",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-005",
+  "statement": "Qual dos seguintes tipos de fibras musculares é responsável pela resposta dinâmica em um receptor do fuso neuromuscular?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Fibra muscular extrafusal"
+   },
+   {
+    "id": "b",
+    "text": "Fibra de bolsa nuclear estática"
+   },
+   {
+    "id": "c",
+    "text": "Fibra de cadeia nuclear"
+   },
+   {
+    "id": "d",
+    "text": "Fibra de bolsa nuclear"
+   },
+   {
+    "id": "e",
+    "text": "Fibra de cadeia nuclear estática"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Existem dois tipos de fibras intrafusais do fuso neuromuscular: (1) as fibras musculares de bolsa nuclear e (2) as fibras de cadeia nuclear. As fibras de bolsa nuclear são responsáveis pela resposta dinâmica de um receptor do fuso neuromuscular. Já as fibras de cadeia nuclear são responsáveis pela resposta estática de um receptor do fuso neuromuscular. As fibras musculares extrafusais compõem a maior parte de um músculo esquelético e não são parte do fuso neuromuscular.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 5, p. 283 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Reflexos medulares",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-006",
+  "statement": "Qual das alternativas a seguir descreve melhor o tipo de arco reflexo e o receptor sensorial para o reflexo de retirada flexor?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Arco reflexo: receptor sensorial dissináptico: corpúsculo de Pacini"
+   },
+   {
+    "id": "b",
+    "text": "Arco reflexo: receptor sensorial dissináptico: nociceptor"
+   },
+   {
+    "id": "c",
+    "text": "Arco reflexo: receptor sensorial monossináptico: corpúsculo de Pacini"
+   },
+   {
+    "id": "d",
+    "text": "Arco reflexo: receptor sensorial monossináptico: órgão tendinoso de Golgi"
+   },
+   {
+    "id": "e",
+    "text": "Arco reflexo: receptor sensorial polissináptico: nociceptor"
+   },
+   {
+    "id": "f",
+    "text": "Arco reflexo: receptor sensorial polissináptico: fuso neuromuscular"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "O reflexo flexor é desencadeado com mais intensidade pela estimulação das terminações de dor, razão pela qual é denominado reflexo nociceptivo, ou simplesmente reflexo de dor. Um estímulo doloroso aplicado à mão provoca a excitação dos músculos flexores do braço, retirando, assim, a mão do estímulo doloroso. As vias que desencadeiam o reflexo flexor não passam diretamente para os neurônios motores anteriores; em vez disso, elas passam primeiro por um conjunto de interneurônios na medula espinhal e apenas secundariamente para os neurônios motores. O circuito mais curto possível é uma via de três ou quatro neurônios com múltiplas sinapses (polissináptica), como mostra a figura a seguir.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 6, p. 284 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Reflexos medulares",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-007",
+  "statement": "Qual das alternativas a seguir tem a maior área de representação no córtex motor primário?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Quadril"
+   },
+   {
+    "id": "b",
+    "text": "Joelho"
+   },
+   {
+    "id": "c",
+    "text": "Polegar"
+   },
+   {
+    "id": "d",
+    "text": "Dedos do pé"
+   },
+   {
+    "id": "e",
+    "text": "Tronco"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A representação topográfica das diferentes áreas motoras do corpo no córtex motor primário mostra que mais da metade de todo o córtex motor primário está envolvida com o controle dos músculos das mãos e da fala; o polegar está particularmente bem representado no córtex motor primário.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 7, p. 284 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Controle motor",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-008",
+  "statement": "Em qual dos seguintes tratos nervosos os sinais aferentes provenientes da periferia do corpo seguem o seu trajeto até o cerebelo?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Trato espinocerebelar ventral"
+   },
+   {
+    "id": "b",
+    "text": "Trato fastigiorreticular"
+   },
+   {
+    "id": "c",
+    "text": "Trato vestibulocerebelar"
+   },
+   {
+    "id": "d",
+    "text": "Trato reticulocerebelar"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "O cerebelo recebe sinais sensoriais diretamente das partes periféricas do corpo, principalmente por meio de quatro tratos de cada lado, em que dois estão localizados posteriormente na medula espinhal, e os outros dois, anteriormente. Desses tratos, os dois mais importantes são o trato espinocerebelar dorsal e o trato espinocerebelar ventral (alternativa A). O trato dorsal entra no cerebelo através do pedúnculo cerebelar inferior e termina no vermis e nas zonas intermediárias do cerebelo, no mesmo lado de sua origem. O trato ventral entra no cerebelo através do pedúnculo cerebelar superior, porém termina em ambos os lados do cerebelo.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 8, p. 284 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Cerebelo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-009",
+  "statement": "A doença neurológica associada ao cerebelo produz qual dos seguintes tipos de sintomas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Apenas tremor de repouso"
+   },
+   {
+    "id": "b",
+    "text": "Atetose e tremor de repouso"
+   },
+   {
+    "id": "c",
+    "text": "Rigidez e tremor de repouso"
+   },
+   {
+    "id": "d",
+    "text": "Ataxia e dismetria"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Dois dos sintomas mais importantes da doença cerebelar são a dismetria e a ataxia. Na ausência do cerebelo, o sistema de controle motor subconsciente é incapaz de prever a distância que os movimentos irão percorrer. Portanto, os movimentos geralmente ultrapassam a marca pretendida; em seguida, a porção consciente do cérebro hipercompensa na direção oposta para o movimento compensatório subsequente. Esse efeito é denominado dismetria e resulta em movimentos descoordenados, denominados ataxia.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 9, p. 284 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Cerebelo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-010",
+  "statement": "Qual das alternativas a seguir descreve melhor o impulso aferente das células de Purkinje para as células nucleares profundas do cerebelo?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Sempre estimulador"
+   },
+   {
+    "id": "b",
+    "text": "Sempre inibitório"
+   },
+   {
+    "id": "c",
+    "text": "Estimulador apenas quando se origina do complexo olivar inferior"
+   },
+   {
+    "id": "d",
+    "text": "Estimulador apenas quando se origina das fibras musgosas"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Uma característica das células de Purkinje e das células nucleares profundas é que elas normalmente disparam continuamente; a célula de Purkinje dispara cerca de 50 a 100 potenciais de ação por segundo, ao passo que as células nucleares profundas o fazem em taxas muito mais altas. As células de Purkinje enviam sinais inibitórios para as células nucleares profundas.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 10, p. 284 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Cerebelo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-011",
+  "statement": "A doença neurológica associada ao globo pálido produz qual dos seguintes sintomas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Rigidez"
+   },
+   {
+    "id": "b",
+    "text": "Coreia"
+   },
+   {
+    "id": "c",
+    "text": "Hemibalismo"
+   },
+   {
+    "id": "d",
+    "text": "Atetose"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Em geral, as lesões no globo pálido levam a movimentos de contorção espontâneos e, com frequência, contínuos de uma das mãos, um dos braços, do pescoço e do rosto. Esses movimentos são denominados atetose.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 11, p. 284 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: motor e integrativo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-012",
+  "statement": "Todas as seguintes estruturas fazem parte do núcleo da base, EXCETO uma. Qual é a EXCEÇÃO?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Núcleo caudado"
+   },
+   {
+    "id": "b",
+    "text": "Núcleo rubro"
+   },
+   {
+    "id": "c",
+    "text": "Substância negra"
+   },
+   {
+    "id": "d",
+    "text": "Putame"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Os núcleos da base estão localizados em cada lado do cérebro, principalmente lateral ao tálamo e em torno dele; eles consistem em: núcleo caudado, putame, globo pálido, substância negra e núcleo subtalâmico. O núcleo rubro está localizado na parte rostral do mesencéfalo e está envolvido na coordenação motora.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 12, p. 284 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Núcleos da base",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-013",
+  "statement": "O hemibalismo está associado ao dano ou à disfunção de qual das seguintes estruturas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Tálamo"
+   },
+   {
+    "id": "b",
+    "text": "Núcleo caudado"
+   },
+   {
+    "id": "c",
+    "text": "Subtálamo"
+   },
+   {
+    "id": "d",
+    "text": "Núcleo rubro"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Uma lesão no subtálamo frequentemente leva a movimentos bruscos e repentinos de um membro inteiro, condição denominada hemibalismo.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 13, p. 285 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: motor e integrativo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-014",
+  "statement": "A amnésia retrógrada geralmente resulta de dano ou disfunção em qual das seguintes estruturas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Hipocampo"
+   },
+   {
+    "id": "b",
+    "text": "Subtálamo"
+   },
+   {
+    "id": "c",
+    "text": "Hipotálamo"
+   },
+   {
+    "id": "d",
+    "text": "Tálamo"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A lesão em algumas áreas talâmicas pode levar especificamente à amnésia retrógrada, sem causar amnésia anterógrada significativa. Uma possível explicação para isso é que o hipotálamo pode desempenhar o papel de ajudar a pessoa a procurar os depósitos de memórias para lê-las. Ou seja, o processo de memória não apenas requer o armazenamento de memórias, mas também a capacidade de evocá-las (buscar e encontrar) posteriormente.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 14, p. 285 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Linguagem, memória e córtex",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-015",
+  "statement": "O dano à área de Broca no lado dominante do cérebro resulta em qual dos seguintes sintomas neurológicos?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Amnésia anterógrada"
+   },
+   {
+    "id": "b",
+    "text": "Tremor intencional"
+   },
+   {
+    "id": "c",
+    "text": "Ataxia"
+   },
+   {
+    "id": "d",
+    "text": "Afasia motora"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Às vezes, uma pessoa é capaz de decidir o que dizer ou o que ela quer dizer, porém não consegue fazer o sistema vocal emitir palavras; em vez disso, a pessoa emite ruídos incompreensíveis. Esse efeito, denominado afasia motora, resulta de dano à área da fala de Broca, que está localizada na região facial pré-frontal e pré-motora do córtex cerebral – cerca de 95% das vezes, no hemisfério esquerdo.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 15, p. 285 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Linguagem, memória e córtex",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-016",
+  "statement": "Qual das seguintes estruturas fornece a conexão entre a área de Wernicke e a área de Broca no córtex cerebral?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Lemnisco medial"
+   },
+   {
+    "id": "b",
+    "text": "Fascículo prosencefálico medial"
+   },
+   {
+    "id": "c",
+    "text": "Corpo caloso"
+   },
+   {
+    "id": "d",
+    "text": "Fascículo arqueado"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A transmissão de sinais da área de Wernicke para a área de Broca ocorre por meio do fascículo arqueado.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 16, p. 285 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Linguagem, memória e córtex",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-017",
+  "statement": "A estimulação fraca de qual das seguintes áreas do cérebro proporciona a um animal senso de recompensa?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Amígdala"
+   },
+   {
+    "id": "b",
+    "text": "Núcleo dorsal da rafe"
+   },
+   {
+    "id": "c",
+    "text": "Substância cinzenta periaquedutal"
+   },
+   {
+    "id": "d",
+    "text": "Tecido ao redor do fascículo prosencefálico medial"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Os principais centros de recompensa foram encontrados ao longo do fascículo prosencefálico medial, particularmente nos núcleos lateral e ventromedial do hipotálamo.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 17, p. 285 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema límbico e comportamento",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-018",
+  "statement": "Os neurônios localizados na substância negra liberam qual dos seguintes neurotransmissores?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Noradrenalina"
+   },
+   {
+    "id": "b",
+    "text": "Serotonina"
+   },
+   {
+    "id": "c",
+    "text": "Dopamina"
+   },
+   {
+    "id": "d",
+    "text": "Acetilcolina"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A substância negra situa-se anteriormente, na parte posterior do mesencéfalo; ela envia neurônios secretores de dopamina principalmente para o núcleo caudado e o putame.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 18, p. 285 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Núcleos da base",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-019",
+  "statement": "Qual das alternativas a seguir descreve melhor as alterações nos padrões de sono que ocorrem durante o processo de envelhecimento, da infância até a velhice?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "A quantidade de tempo que se passa no estágio IV do sono aumenta"
+   },
+   {
+    "id": "b",
+    "text": "A quantidade de tempo que se passa no sono REM aumenta"
+   },
+   {
+    "id": "c",
+    "text": "A quantidade de tempo em que podem ser registradas ondas delta no eletroencefalograma (EEG) durante o sono diminui"
+   },
+   {
+    "id": "d",
+    "text": "A incidência de despertar noturno diminui"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "As ondas delta incluem todas as ondas do EEG com frequências inferiores a 3,5 ciclos/s e, em geral, apresentam voltagens duas a quatro vezes maiores do que a maioria dos outros tipos de ondas cerebrais. Essas ondas ocorrem durante o sono muito profundo, na lactância e em pessoas com doença cerebral orgânica grave.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 19, p. 285 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sono e ondas cerebrais",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-020",
+  "statement": "Qual dos seguintes neurotransmissores em excesso tem maior probabilidade de causar mania?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Dopamina"
+   },
+   {
+    "id": "b",
+    "text": "Serotonina"
+   },
+   {
+    "id": "c",
+    "text": "Ácido gama-aminobutírico (GABA)"
+   },
+   {
+    "id": "d",
+    "text": "Acetilcolina"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Alguns pacientes com depressão mental alternam entre depressão e mania, condição denominada transtorno bipolar ou psicose maníaco-depressiva, e um número menor de pacientes apresenta apenas mania, sem os episódios depressivos. Os fármacos que diminuem a formação ou a ação da noradrenalina e da serotonina, como os compostos de lítio, podem ser efetivos no tratamento da fase maníaca do transtorno.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 20, p. 286 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema límbico e comportamento",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-021",
+  "statement": "Qual das seguintes estruturas é inervada quase totalmente pela divisão simpática, mas não pela divisão parassimpática do sistema nervoso autônomo?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Vasos sanguíneos"
+   },
+   {
+    "id": "b",
+    "text": "Trato gastrointestinal"
+   },
+   {
+    "id": "c",
+    "text": "Coração"
+   },
+   {
+    "id": "d",
+    "text": "Órgãos reprodutores"
+   },
+   {
+    "id": "e",
+    "text": "Bexiga urinária"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Os vasos sanguíneos sistêmicos, particularmente os das vísceras abdominais e da pele dos membros, são, em sua maioria, contraídos por estimulação simpática. A estimulação parassimpática quase não tem efeito sobre a maioria dos vasos sanguíneos.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 21, p. 286 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso autônomo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-022",
+  "statement": "Qual dos seguintes tipos de estimulação autonômica está mais corretamente associado à sua função?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Estimulação simpática – ejaculação"
+   },
+   {
+    "id": "b",
+    "text": "Estimulação simpática – dilatação dos vasos sanguíneos"
+   },
+   {
+    "id": "c",
+    "text": "Estimulação simpática – constrição pupilar"
+   },
+   {
+    "id": "d",
+    "text": "Estimulação parassimpática – aumento da frequência cardíaca"
+   },
+   {
+    "id": "e",
+    "text": "Estimulação parassimpática – constrição da artéria coronária"
+   },
+   {
+    "id": "f",
+    "text": "Estimulação parassimpática – dilatação dos brônquios"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Os reflexos sexuais são iniciados tanto por estímulos psíquicos do cérebro quanto por estímulos dos órgãos sexuais. Os impulsos dessas fontes convergem para a medula sacral e, nos homens, resultam inicialmente em ereção, que é uma função principalmente parassimpática e, em seguida, em ejaculação, que é uma função parcialmente simpática.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 22, p. 286 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Reflexos medulares",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-023",
+  "statement": "A destruição seletiva do gânglio cervical superior direito tem maior probabilidade de resultar em qual dos seguintes efeitos?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Dilatação da pupila do olho direito"
+   },
+   {
+    "id": "b",
+    "text": "Dilatação da pupila do olho esquerdo"
+   },
+   {
+    "id": "c",
+    "text": "Constrição da pupila do olho esquerdo"
+   },
+   {
+    "id": "d",
+    "text": "Constrição da pupila do olho direito"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A estimulação das fibras simpáticas no gânglio cervical superior direito leva à contração das fibras meridionais da íris, que dilatam a pupila. Por conseguinte, a destruição do gânglio cervical superior direito causará a constrição da pupila do olho no mesmo lado.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 23, p. 286 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso autônomo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-024",
+  "statement": "Qual dos seguintes neurotransmissores é encontrado nos gânglios autonômicos dos sistemas simpático e parassimpático?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Acetilcolina"
+   },
+   {
+    "id": "b",
+    "text": "Noradrenalina"
+   },
+   {
+    "id": "c",
+    "text": "Adrenalina"
+   },
+   {
+    "id": "d",
+    "text": "Dopamina"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Todos os neurônios pré-ganglionares são colinérgicos tanto no sistema nervoso simpático quanto no parassimpático. Quando aplicadas aos gânglio, a acetilcolina e as substâncias do tipo acetilcolina excitam os neurônios pós-ganglionares tanto simpáticos quanto parassimpáticos.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 24, p. 286 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso autônomo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-025",
+  "statement": "Foram realizados estudos fisiológicos em camundongos para descobrir novas formas de facilitar a entrada do metotrexato nos tecidos cerebrais para o controle de tumores. Foram administradas infusões de manitol hipertônico na artéria carótida interna em várias taxas. A taxa ideal de infusão de manitol que produziu uma ruptura temporária da barreira hematoencefálica sem causar sequelas neurológicas foi de 0,25 mℓ/kg/s durante 20 segundos. A duração da ruptura da barreira hematoencefálica foi máxima por aproximadamente 5 minutos e, em seguida, apresentou rápida reversão. Os níveis de metotrexato nos tecidos cerebrais foram quatro a cinco vezes maiores no cérebro dos camundongos aos quais foi administrada a infusão de manitol, em comparação com os tecidos cerebrais de camundongos de controle que receberam solução salina. Qual das alternativas a seguir representa o efeito mais provável do esquema de infusão de manitol ideal sobre o volume das células endoteliais e a permeabilidade dos capilares cerebrais nesse experimento?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Diminuição do volume das células endoteliais; diminuição da permeabilidade capilar"
+   },
+   {
+    "id": "b",
+    "text": "Diminuição do volume das células endoteliais; aumento da permeabilidade capilar"
+   },
+   {
+    "id": "c",
+    "text": "Diminuição do volume das células endoteliais; sem alteração na permeabilidade capilar"
+   },
+   {
+    "id": "d",
+    "text": "Aumento do volume das células endoteliais; diminuição da permeabilidade capilar"
+   },
+   {
+    "id": "e",
+    "text": "Aumento do volume das células endoteliais; aumento da permeabilidade capilar"
+   },
+   {
+    "id": "f",
+    "text": "Aumento do volume das células endoteliais; sem alteração da permeabilidade capilar"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A causa da baixa permeabilidade da barreira hematoencefálica é a maneira pela qual as células endoteliais dos capilares do tecido cerebral são unidas umas às outras. Essas células são unidas pelas denominadas zônulas de oclusão. Isto é, as membranas das células endoteliais adjacentes são firmemente unidas, em vez de apresentar grandes poros em fenda entre elas, como ocorre na maioria dos outros capilares do corpo. Soluções hipertônicas de manitol provocam a retração das células endoteliais (diminuição do volume das células endoteliais) no cérebro, o que, por sua vez, afasta as células endoteliais adjacentes, com consequente aumento da permeabilidade endotelial.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 25, p. 286 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: motor e integrativo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-026",
+  "statement": "Um homem de 46 anos de idade é admitido no serviço de emergência após cair da varanda e bater a cabeça em um degrau da escada de cimento. A pontuação da escala de coma de Glasgow é de 10. O paciente é intubado, e a TC revela um grande hematoma subdural. O paciente apresenta papiledema bilateral. Qual das alternativas a seguir descreve melhor a pressão intracraniana (PIC), a pressão capilar (PC) cerebral e o volume venoso intracraniano (VVIC) mais prováveis nesse paciente durante um ciclo de feedback (retroalimentação) positivo que envolve todas as três variáveis?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Diminuição da PIC, diminuição da PC, diminuição do VVIC"
+   },
+   {
+    "id": "b",
+    "text": "Diminuição da PIC, diminuição da PC, aumento do VVIC"
+   },
+   {
+    "id": "c",
+    "text": "Diminuição da PIC, aumento da PC, diminuição do VVIC"
+   },
+   {
+    "id": "d",
+    "text": "Diminuição da PIC, aumento da PC, aumento do VVIC"
+   },
+   {
+    "id": "e",
+    "text": "Aumento da PIC, diminuição da PC, diminuição do VVIC"
+   },
+   {
+    "id": "f",
+    "text": "Aumento da PIC, diminuição da PC, aumento do VVIC"
+   },
+   {
+    "id": "g",
+    "text": "Aumento da PIC, aumento da PC, diminuição do VVIC"
+   },
+   {
+    "id": "h",
+    "text": "Aumento da PIC, aumento da PC, aumento do VVIC"
+   }
+  ],
+  "correctChoiceId": "g",
+  "explanation": "Uma das complicações mais graves da dinâmica anormal do líquido cerebral é o desenvolvimento de edema cerebral. Como o cérebro está envolto em uma calota craniana sólida, o acúmulo de líquido de edema extra comprime os vasos sanguíneos, causando, com frequência, uma grave redução do fluxo sanguíneo e a destruição do tecido cerebral. Uma causa comum é a ocorrência de um forte golpe na cabeça, levando à concussão cerebral, em que os tecidos e os capilares cerebrais são traumatizados e o líquido capilar extravasa nos tecidos traumatizados. Quando o edema cerebral começa, as veias são comprimidas (com consequente redução do volume venoso). A compressão venosa leva ao aumento da pressão capilar, o que aumenta ainda mais a formação de edema e, portanto, a pressão intracraniana.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 26, p. 287 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: motor e integrativo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-027",
+  "statement": "Qual das alternativas a seguir descreve melhor o fluxo sanguíneo cerebral em níveis médios de pressão arterial entre 140 e 180 mmHg em um indivíduo normotenso?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Varia de acordo com o nível de pressão arterial"
+   },
+   {
+    "id": "b",
+    "text": "É constante e não depende da pressão"
+   },
+   {
+    "id": "c",
+    "text": "É independente da pressão arterial"
+   },
+   {
+    "id": "d",
+    "text": "É inversamente proporcional à pressão arterial"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Durante as atividades diárias normais, a pressão arterial pode flutuar amplamente, aumentando para níveis elevados durante estados de excitação ou atividade extenuante e caindo para baixos níveis durante o sono. Entretanto, o fluxo sanguíneo cerebral é autorregulado extremamente bem entre os limites de pressão arterial de 60 e 140 mmHg. Ou seja, a pressão arterial média pode diminuir de forma aguda para valores tão baixos quanto 60 mmHg ou pode aumentar e alcançar 140 mmHg sem qualquer alteração significativa no fluxo sanguíneo cerebral. Quando ocorre elevação da pressão arterial acima de cerca de 140 mmHg em uma pessoa normotensa, o fluxo sanguíneo para o cérebro varia de acordo com o nível de pressão arterial, visto que isso excede os limites de autorregulação da vasculatura cerebral.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 27, p. 287 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sono e ondas cerebrais",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-028",
+  "statement": "Qual das alternativas a seguir descreve melhor o volume total de líquido cefalorraquidiano no sistema nervoso humano adulto (em mililitros)?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "150"
+   },
+   {
+    "id": "b",
+    "text": "500"
+   },
+   {
+    "id": "c",
+    "text": "50"
+   },
+   {
+    "id": "d",
+    "text": "300"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Toda a cavidade cerebral que envolve o cérebro e a medula espinhal tem a capacidade de cerca de 1.600 a 1.700 mℓ . Cerca de 150 mℓ (alternativa A) dessa capacidade são ocupados pelo líquido cefalorraquidiano, e o restante, pelo cérebro e pela medula espinhal.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 28, p. 287 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Reflexos medulares",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-029",
+  "statement": "O aumento em qual dos seguintes níveis ou concentrações tem ação direta no aumento do fluxo sanguíneo cerebral?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Níveis de dióxido de carbono arterial"
+   },
+   {
+    "id": "b",
+    "text": "Concentração arterial de íons hidrogênio"
+   },
+   {
+    "id": "c",
+    "text": "Níveis intersticiais de dióxido de carbono no cérebro"
+   },
+   {
+    "id": "d",
+    "text": "Concentração intersticial de íons hidrogênio no cérebro"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Acredita-se que o dióxido de carbono aumente o fluxo sanguíneo cerebral, devido à sua combinação inicial com água nos líquidos corporais para formar ácido carbônico, com dissociação subsequente desse ácido, produzindo íons hidrogênio. Em seguida, os íons hidrogênio causam a vasodilatação dos vasos cerebrais, sendo a dilatação quase diretamente proporcional ao aumento da concentração de íons hidrogênio até um limite de fluxo sanguíneo de cerca de duas vezes o normal. Por conseguinte, os íons hidrogênio têm ação direta para aumentar o fluxo sanguíneo cerebral; o dióxido de carbono tem ação indireta para fazer o mesmo.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 29, p. 287 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: motor e integrativo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-030",
+  "statement": "Nos EUA, a maioria dos casos de acidente vascular encefálico (AVE) pode ser atribuída a qual das seguintes situações?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Hemorragia devido à ruptura arterial"
+   },
+   {
+    "id": "b",
+    "text": "Hemorragia devido a traumatismo venular"
+   },
+   {
+    "id": "c",
+    "text": "Isquemia devido à hipotensão sistêmica"
+   },
+   {
+    "id": "d",
+    "text": "Isquemia devido a tromboembolismo"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Os acidentes vasculares encefálicos são causados, em sua maioria, por placas arterioscleróticas que ocorrem em uma ou mais das artérias que nutrem o cérebro. Essas placas podem ativar o mecanismo de coagulação do sangue, com consequente formação de coágulo sanguíneo, que pode bloquear o fluxo sanguíneo na artéria (i. e., isquemia), levando, assim, à perda aguda da função cerebral em uma área localizada. O tromboembolismo consiste na obstrução de um vaso sanguíneo por um coágulo sanguíneo que se desprendeu de outro local na circulação.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 30, p. 287 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: motor e integrativo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-031",
+  "statement": "Qual das alternativas a seguir descreve melhor a taxa de formação do líquido cefalorraquidiano em um ser humano adulto normal (em mililitros por dia)",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "50"
+   },
+   {
+    "id": "b",
+    "text": "100"
+   },
+   {
+    "id": "c",
+    "text": "300"
+   },
+   {
+    "id": "d",
+    "text": "500"
+   },
+   {
+    "id": "e",
+    "text": "1.000"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O líquido cefalorraquidiano é formado em uma taxa de cerca de 500 mℓ por dia.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 31, p. 288 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: motor e integrativo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-032",
+  "statement": "Uma mulher de 98 anos de idade sofre um AVE que compromete gravemente a sua fala. Qual área do cérebro está mais provavelmente danificada?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Córtex motor primário"
+   },
+   {
+    "id": "b",
+    "text": "Área pré-motora"
+   },
+   {
+    "id": "c",
+    "text": "Área de Broca"
+   },
+   {
+    "id": "d",
+    "text": "Cerebelo"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A área de Broca é uma região da área pré-motora de um hemisfério (geralmente o esquerdo). As lesões nessa área não impedem que o indivíduo vocalize, porém o impossibilitam de falar palavras inteiras, com exceção de palavras simples ocasionais, como “sim” ou “não”. O córtex motor primário atua com outras áreas do cérebro para o planejamento e a execução dos movimentos. O cerebelo desempenha um papel crítico no controle motor; ele não inicia o movimento, porém contribui para a coordenação, a precisão e a sincronização acurada dos movimentos.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 32, p. 288 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Linguagem, memória e córtex",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-033",
+  "statement": "Uma mulher de 23 anos de idade sofre grave traumatismo na cabeça e no pescoço em um acidente de motocicleta. O exame físico revela sinal de Babinski positivo. Qual parte do cérebro tem maior probabilidade de ter sido danificada nessa mulher?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Neurônios motores anteriores"
+   },
+   {
+    "id": "b",
+    "text": "Cerebelo"
+   },
+   {
+    "id": "c",
+    "text": "Trato corticoespinhal"
+   },
+   {
+    "id": "d",
+    "text": "Córtex pré-motor"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "O sinal de Babinski (também chamado de reflexo de Babinski) positivo ocorre normalmente em crianças de até 2 anos de idade. O reflexo ocorre quando a planta do pé é tocada com um instrumento rombo; o hálux move-se para cima, ao passo que os outros dedos se abrem. Nos adultos, o sinal de Babinski pode indicar dano ao trato corticoespinhal.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 33, p. 288 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Reflexos medulares",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-034",
+  "statement": "Qual das seguintes afirmativas descreve melhor o papel funcional dos hemisférios laterais do cerebelo?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Controlam e coordenam os movimentos dos músculos axiais, bem como os ombros e o quadril"
+   },
+   {
+    "id": "b",
+    "text": "Controlam os movimentos que envolvem a musculatura distal dos membros"
+   },
+   {
+    "id": "c",
+    "text": "Funcionam com o córtex cerebral para planejar os movimentos"
+   },
+   {
+    "id": "d",
+    "text": "Estimulam os neurônios motores por meio de suas conexões com a medula espinhal"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Os hemisférios cerebelares laterais funcionam com o córtex cerebral no planejamento de movimentos complexos.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 34, p. 288 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Cerebelo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-035",
+  "statement": "Qual das alternativas a seguir produziria um aumento no fluxo sanguíneo cerebral?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Aumento da tensão de dióxido de carbono"
+   },
+   {
+    "id": "b",
+    "text": "Aumento da tensão de oxigênio"
+   },
+   {
+    "id": "c",
+    "text": "Diminuição da atividade dos neurônios do córtex cerebral"
+   },
+   {
+    "id": "d",
+    "text": "Diminuição da tensão de dióxido de carbono"
+   },
+   {
+    "id": "e",
+    "text": "Diminuição da pressão arterial de 120 para 90 mmHg"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "O estimulador mais potente do fluxo sanguíneo cerebral é o aumento local da pressão de dióxido de carbono, seguido, por ordem, da diminuição da tensão de oxigênio e do aumento da atividade neuronal local.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 35, p. 288 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: motor e integrativo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-036",
+  "statement": "À medida que os neurônios motores deixam a medula espinhal e seguem o seu trajeto perifericamente para o músculo esquelético, eles precisam passar através de qual das seguintes estruturas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Coluna posterior"
+   },
+   {
+    "id": "b",
+    "text": "Raiz posterior"
+   },
+   {
+    "id": "c",
+    "text": "Comissura branca anterior"
+   },
+   {
+    "id": "d",
+    "text": "Funículo lateral"
+   },
+   {
+    "id": "e",
+    "text": "Raiz anterior"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "Os axônios dos neurônios motores no corno anterior saem da medula espinhal por meio da raiz anterior. A raiz posterior serve como ponto de entrada para fibras sensoriais provenientes da região do corno posterior da medula espinhal. A coluna posterior e a comissura branca anterior são tratos fibrosos localizados exclusivamente na medula espinhal.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 36, p. 288 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Reflexos medulares",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-037",
+  "statement": "Qual nível da medula espinhal contém toda a população de neurônios simpáticos pré-ganglionares?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "C5–T1"
+   },
+   {
+    "id": "b",
+    "text": "C3–C5"
+   },
+   {
+    "id": "c",
+    "text": "S2–S4"
+   },
+   {
+    "id": "d",
+    "text": "T1–L2"
+   },
+   {
+    "id": "e",
+    "text": "T6–L1"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Todos os neurônios simpáticos pré-ganglionares estão localizados na coluna celular intermediolateral (corno lateral); esse grupo de células estende-se de T1 a L2.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 37, p. 288 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso autônomo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-038",
+  "statement": "Ocorre formação de hematoma subdural do lado esquerdo em um homem de 23 anos de idade após um acidente automobilístico. O exame físico revela papiledema 3 dias após o acidente. Qual das alternativas a seguir tem maior probabilidade de estar aumentada nesse paciente?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Fluxo sanguíneo cerebral"
+   },
+   {
+    "id": "b",
+    "text": "Produção de líquido cefalorraquidiano"
+   },
+   {
+    "id": "c",
+    "text": "Volume de líquido cefalorraquidiano"
+   },
+   {
+    "id": "d",
+    "text": "Pressão intracraniana"
+   },
+   {
+    "id": "e",
+    "text": "Volume venoso intracraniano"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Um hematoma subdural pode levar ao aumento da pressão intracraniana, visto que ele ocupa espaço no crânio; a presença de papiledema (tumefação do disco óptico) sugere aumento da pressão intracraniana. A elevação da pressão intracraniana não afeta a produção de líquido cefalorraquidiano (LCR), mas pode causar a diminuição do volume de LCR, visto que a alta pressão empurra o LCR para o sangue venoso através das vilosidades aracnoides e comprime o volume das estruturas cerebrais que contêm LCR. O fluxo sanguíneo cerebral deve permanecer normal, com pequenos aumentos da pressão intracraniana; todavia, aumentos maiores podem diminuir esse fluxo.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 38, p. 289 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: motor e integrativo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-039",
+  "statement": "Ocorre formação de hematoma subdural do lado esquerdo em um homem de 23 anos de idade após um acidente automobilístico. O exame físico revela papiledema 3 dias após o acidente. O colapso de qual das seguintes estruturas tem maior probabilidade de levar à diminuição da oxigenação cerebral nesse paciente?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Artérias"
+   },
+   {
+    "id": "b",
+    "text": "Capilares"
+   },
+   {
+    "id": "c",
+    "text": "Ventrículos laterais"
+   },
+   {
+    "id": "d",
+    "text": "Espaço subaracnoide"
+   },
+   {
+    "id": "e",
+    "text": "Veias"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "As veias apresentam pressões mais baixas em comparação com as artérias e os capilares, o que torna mais fácil a sua compressão. Quando as veias são comprimidas, a pressão capilar aumenta, o que incrementa a ultrafiltração de líquido a partir dos capilares para os espaços intersticiais, elevando ainda mais a pressão intracraniana. A elevação da pressão intracraniana pode causar a compressão dos ventrículos laterais do espaço subaracnoide, porém esse mecanismo é compensatório, e não a causa de deterioração do fluxo sanguíneo e da oxigenação do cérebro.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 39, p. 289 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: motor e integrativo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-040",
+  "statement": "Os axônios simpáticos pré-ganglionares passam através de qual das seguintes estruturas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Raiz posterior"
+   },
+   {
+    "id": "b",
+    "text": "Ramos primários posteriores"
+   },
+   {
+    "id": "c",
+    "text": "Ramos brancos"
+   },
+   {
+    "id": "d",
+    "text": "Ramos cinzentos"
+   },
+   {
+    "id": "e",
+    "text": "Ramos primários anteriores"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Os axônios simpáticos pré-ganglionares passam através dos ramos comunicantes brancos para entrar no tronco simpático. Os axônios simpáticos pós-ganglionares seguem o seu trajeto através dos ramos cinzentos e podem ser encontrados nos ramos primários posterior e anterior.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 40, p. 289 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso autônomo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-041",
+  "statement": "Os neurônios gigantocelulares da formação reticular liberam qual neurotransmissor?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Noradrenalina"
+   },
+   {
+    "id": "b",
+    "text": "Serotonina"
+   },
+   {
+    "id": "c",
+    "text": "Dopamina"
+   },
+   {
+    "id": "d",
+    "text": "Acetilcolina"
+   },
+   {
+    "id": "e",
+    "text": "Glutamato"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Os neurônios gigantocelulares da formação reticular residem na ponte e no mesencéfalo. Esses neurônios liberam acetilcolina, que atua como neurotransmissor excitatório na maioria das áreas do cérebro.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 41, p. 289 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: motor e integrativo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-042",
+  "statement": "Os astrócitos que participam do controle metabólico do fluxo sanguíneo cerebral exibem os seguintes três eventos associados ao processo: (1) liberação de prostaglandina, (2) onda de cálcio e (3) transbordamento de glutamato. Qual das sequências a seguir descreve melhor a ordem temporal correta desses três eventos?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "2, 1, 3"
+   },
+   {
+    "id": "b",
+    "text": "1, 2, 3"
+   },
+   {
+    "id": "c",
+    "text": "3, 1, 2"
+   },
+   {
+    "id": "d",
+    "text": "1, 3, 2"
+   },
+   {
+    "id": "e",
+    "text": "3, 2, 1"
+   },
+   {
+    "id": "f",
+    "text": "2, 3, 1"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "O aumento da atividade neuronal no cérebro provoca a difusão do neurotransmissor glutamato do seu local de liberação nas sinapses para os tecidos adjacentes. O glutamato desencadeia uma onda de cálcio nos astrócitos, o que leva à liberação, pelos astrócitos, de prostaglandinas vasodilatadoras, que causam a dilatação das arteríolas. Dessa forma, o fluxo sanguíneo local para os tecidos pode estar associado à atividade metabólica dos neurônios.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 42, p. 289 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: motor e integrativo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-043",
+  "statement": "Uma jovem de 15 anos de idade é levada para uma consulta médica devido à faringite. O médico prescreve um antibiótico que pode penetrar a maioria dos tecidos, mas não a barreira hematoencefálica. A barreira hematoencefálica pode ser atribuída principalmente a qual dos seguintes tipos de células?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Astrócito"
+   },
+   {
+    "id": "b",
+    "text": "Célula endotelial"
+   },
+   {
+    "id": "c",
+    "text": "Célula da glia"
+   },
+   {
+    "id": "d",
+    "text": "Macrófago"
+   },
+   {
+    "id": "e",
+    "text": "Pericito"
+   },
+   {
+    "id": "f",
+    "text": "Célula muscular lisa"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "As células endoteliais que revestem todos os vasos sanguíneos no cérebro constituem a barreira hematoencefálica. O propósito dessa barreira é proteger o ambiente químico do cérebro de mudanças rápidas na composição, que normalmente ocorrem no restante dos líquidos corporais. As células endoteliais dos capilares do cérebro têm atributos estruturais e bioquímicos especiais, que impedem a difusão de íons, nutrientes e substâncias lipossolúveis; essas substâncias podem se difundir através da barreira de células endoteliais e, assim, entrar em todos os outros tecidos do corpo.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 43, p. 289 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: motor e integrativo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-044",
+  "statement": "Em qual tipo de neurônio o axônio forma junções sinápticas com as células musculares esqueléticas (fibras intrafusais) dentro dos fusos neuromusculares?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Neurônio motor alfa"
+   },
+   {
+    "id": "b",
+    "text": "Neurônio piramidal"
+   },
+   {
+    "id": "c",
+    "text": "Neurônio motor gama"
+   },
+   {
+    "id": "d",
+    "text": "Célula granulosa"
+   },
+   {
+    "id": "e",
+    "text": "Célula de Purkinje"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Os neurônios motores gama formam um contato sináptico direto com as fibras musculares esqueléticas, conhecidas como fibras intrafusais. As fibras musculares extrafusais são inervadas por neurônios motores alfa, ao passo que os neurônios de Purkinje, granulosos e piramidais não estabelecem nenhum contato sináptico com os músculos na periferia.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 44, p. 290 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Reflexos medulares",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-045",
+  "statement": "Qual sistema de projeção está contido no pedúnculo cerebelar superior?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Pontocerebelar"
+   },
+   {
+    "id": "b",
+    "text": "Cerebelotalâmico"
+   },
+   {
+    "id": "c",
+    "text": "Espinocerebelar posterior"
+   },
+   {
+    "id": "d",
+    "text": "Corticoespinhal"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "As projeções cerebelotalâmicas estão contidas no pedúnculo cerebelar superior.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 45, p. 290 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Cerebelo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-046",
+  "statement": "Um homem de 54 anos de idade pisa em uma garrafa quebrada com o pé direito descalço. A perna direita dele levanta-se imediatamente, ao passo que a perna esquerda se estende antes que ele possa reagir conscientemente à dor. Essa ação é atribuível a qual dos seguintes reflexos?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Reflexo de locomoção"
+   },
+   {
+    "id": "b",
+    "text": "Reflexo de estiramento"
+   },
+   {
+    "id": "c",
+    "text": "Reflexo patelar"
+   },
+   {
+    "id": "d",
+    "text": "Reflexo tendinoso de Golgi"
+   },
+   {
+    "id": "e",
+    "text": "Reflexo flexor de retirada"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "Nesse exemplo, o reflexo flexor de retirada é ativado pelo estímulo doloroso no pé direito. Os músculos flexores na perna direita e os músculos extensores na perna esquerda são simultaneamente estimulados para se contrair, causando a retirada reflexa do pé do estímulo doloroso, enquanto o peso corporal é deslocado para a outra perna. O reflexo patelar, que é ativado pela percussão do tendão patelar, é um tipo de reflexo de estiramento. O reflexo tendinoso de Golgi fornece um mecanismo de feedback negativo, que impede o desenvolvimento de tensão excessiva em um músculo.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 46, p. 290 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Reflexos medulares",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-047",
+  "statement": "Um homem de 54 anos de idade pisa em uma garrafa quebrada com o pé direito descalço. A perna direita dele levanta-se imediatamente, ao passo que a perna esquerda se estende antes que ele possa reagir conscientemente à dor. Qual das alternativas a seguir descreve melhor o tipo de arco reflexo e o receptor sensorial para esse reflexo?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Arco reflexo: Dissináptico; Receptor sensorial: Corpúsculo de Pacini"
+   },
+   {
+    "id": "b",
+    "text": "Arco reflexo: Dissináptico; Receptor sensorial: Nociceptor"
+   },
+   {
+    "id": "c",
+    "text": "Arco reflexo: Monossináptico; Receptor sensorial: Corpúsculo de Pacini"
+   },
+   {
+    "id": "d",
+    "text": "Arco reflexo: Monossináptico; Receptor sensorial: Órgão tendinoso de Golgi"
+   },
+   {
+    "id": "e",
+    "text": "Arco reflexo: Polissináptico; Receptor sensorial: Nociceptor"
+   },
+   {
+    "id": "f",
+    "text": "Arco reflexo: Polissináptico; Receptor sensorial: Fuso neuromuscular"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "O reflexo flexor de retirada é um arco reflexo polissináptico, ativado pela estimulação de nociceptores na pele. Diversos interneurônios excitatórios e inibitórios na medula espinhal estão envolvidos. O reflexo de estiramento é um arco reflexo monossináptico que envolve dois neurônios. O reflexo tendinoso de Golgi é um arco reflexo dissináptico, visto que o reflexo envolve duas sinapses – um neurônio aferente e um neurônio eferente fazem sinapse com um interneurônio inibitório na medula espinhal.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 47, p. 290 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Reflexos medulares",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-048",
+  "statement": "Qual estrutura cerebral serve como principal controlador do sistema límbico?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Hipotálamo"
+   },
+   {
+    "id": "b",
+    "text": "Hipocampo"
+   },
+   {
+    "id": "c",
+    "text": "Amígdala"
+   },
+   {
+    "id": "d",
+    "text": "Corpo mamilar"
+   },
+   {
+    "id": "e",
+    "text": "Fórnice"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "O hipotálamo, apesar de seu tamanho pequeno, é o centro de controle mais importante para o sistema límbico. Ele controla a maioria das funções vegetativas e endócrinas do corpo e muitos aspectos do comportamento.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 48, p. 290 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema límbico e comportamento",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-049",
+  "statement": "Grande parte do córtex cerebral não se encaixa na definição convencional de córtex motor ou sensorial. Qual termo se refere ao tipo de córtex que recebe estímulos principalmente de várias outras regiões do córtex cerebral?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Córtex agranular"
+   },
+   {
+    "id": "b",
+    "text": "Córtex somatossensorial secundário"
+   },
+   {
+    "id": "c",
+    "text": "Córtex de associação"
+   },
+   {
+    "id": "d",
+    "text": "Córtex motor suplementar"
+   },
+   {
+    "id": "e",
+    "text": "Córtex visual secundário"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "O córtex de associação é definido pelo fato de que ele recebe múltiplos sinais aferentes de uma ampla variedade de áreas sensoriais do córtex. É o verdadeiro córtex multimodal.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 49, p. 291 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Linguagem, memória e córtex",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-050",
+  "statement": "Os dois hemisférios do cérebro estão ligados por qual das seguintes fibras ou vias nervosas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Lemnisco lateral"
+   },
+   {
+    "id": "b",
+    "text": "Fibras corticofugais"
+   },
+   {
+    "id": "c",
+    "text": "Corpo caloso"
+   },
+   {
+    "id": "d",
+    "text": "Fascículo arqueado"
+   },
+   {
+    "id": "e",
+    "text": "Fascículo longitudinal medial"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "O corpo caloso é a principal via de comunicação entre os dois hemisférios do cérebro.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 50, p. 291 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: motor e integrativo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-051",
+  "statement": "As fibras do trato corticoespinhal passam através de qual das seguintes estruturas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Lemnisco medial"
+   },
+   {
+    "id": "b",
+    "text": "Pirâmide bulbar"
+   },
+   {
+    "id": "c",
+    "text": "Funículo posterior"
+   },
+   {
+    "id": "d",
+    "text": "Fascículo longitudinal medial"
+   },
+   {
+    "id": "e",
+    "text": "Raízes anteriores"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "As fibras corticoespinhais passam através da pirâmide do bulbo.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 51, p. 291 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Controle motor",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-052",
+  "statement": "A condição de prosopagnosia geralmente resulta da disfunção ou da lesão de qual área do córtex cerebral?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Área pré-frontal"
+   },
+   {
+    "id": "b",
+    "text": "Junção dos lobos parietal e temporal no lado não dominante do cérebro"
+   },
+   {
+    "id": "c",
+    "text": "Campos visuais frontais"
+   },
+   {
+    "id": "d",
+    "text": "Lado inferior dos lobos occipital medial e temporal"
+   },
+   {
+    "id": "e",
+    "text": "Áreas de associação límbicas dos lobos frontal e temporal anterior"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A prosopagnosia refere-se à incapacidade de reconhecer rostos. Essa incapacidade ocorre em indivíduos que apresentam extenso dano nos lados inferiores mediais de ambos os lobos occipitais e ao longo das superfícies medioventrais dos lobos temporais.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 52, p. 291 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Linguagem, memória e córtex",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-053",
+  "statement": "As lesões de que área do cérebro teriam o efeito mais devastador sobre as inteligências verbal e simbólica?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Hipocampo"
+   },
+   {
+    "id": "b",
+    "text": "Amígdala"
+   },
+   {
+    "id": "c",
+    "text": "Área de Wernicke no lado não dominante do cérebro"
+   },
+   {
+    "id": "d",
+    "text": "Área de Broca"
+   },
+   {
+    "id": "e",
+    "text": "Área de Wernicke no lado dominante do cérebro"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "As áreas de associação somática, visual e auditiva encontram-se na junção dos lobos parietal, temporal e occipital. Essa área é conhecida como área de Wernicke. Essa região, localizada no lado dominante do cérebro, desempenha o papel mais importante para os altos níveis de compreensão, chamados de inteligência.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 53, p. 291 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Linguagem, memória e córtex",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-054",
+  "statement": "Um AVE que envolve a artéria cerebral média no lado esquerdo tem maior probabilidade de causar qual dos seguintes sintomas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Paralisia do lado esquerdo do rosto e do membro superior esquerdo"
+   },
+   {
+    "id": "b",
+    "text": "Paralisia do membro inferior esquerdo"
+   },
+   {
+    "id": "c",
+    "text": "Perda completa da visão em ambos os olhos"
+   },
+   {
+    "id": "d",
+    "text": "Perda da capacidade de compreensão da fala"
+   },
+   {
+    "id": "e",
+    "text": "Perda da visão na metade esquerda de ambos os olhos"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Um AVE envolvendo a artéria cerebral média esquerda tem maior probabilidade de provocar síndrome afásica, que pode causar a perda da compreensão da fala e/ou da capacidade de produzir sons da fala. Qualquer paralisia resultante da lesão afetará o lado direito do corpo; de modo semelhante, qualquer déficit no campo visual afetará o campo visual direito de cada olho.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 54, p. 291 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Controle motor",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-055",
+  "statement": "A criação de memória pode ser interrompida por qual das seguintes atividades?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Fosforilação de um canal de potássio para bloquear a atividade"
+   },
+   {
+    "id": "b",
+    "text": "Ativação da adenilato ciclase"
+   },
+   {
+    "id": "c",
+    "text": "Perda não natural da consciência"
+   },
+   {
+    "id": "d",
+    "text": "Aumento na síntese de proteínas"
+   },
+   {
+    "id": "e",
+    "text": "Ativação da fosfodiesterase do monofosfato de guanosina cíclico (GMPc)"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Para que um evento ou experiência sensorial seja lembrado, ele primeiro precisa ser consolidado. A consolidação da memória leva tempo. A interrupção da consciência durante o processo de consolidação impedirá o desenvolvimento da memória para o evento ou a experiência sensorial.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 55, p. 292 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Linguagem, memória e córtex",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-056",
+  "statement": "Qual das seguintes estruturas é inervada quase totalmente pela divisão simpática, mas não pela divisão parassimpática do sistema nervoso autônomo?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Vasos sanguíneos"
+   },
+   {
+    "id": "b",
+    "text": "Trato gastrointestinal"
+   },
+   {
+    "id": "c",
+    "text": "Coração"
+   },
+   {
+    "id": "d",
+    "text": "Pulmões"
+   },
+   {
+    "id": "e",
+    "text": "Bexiga urinária"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A estimulação simpática dos vasos sanguíneos normalmente provoca vasoconstrição; a estimulação parassimpática tem pouco ou nenhum efeito direto sobre os vasos sanguíneos. O coração, os pulmões, o trato gastrointestinal e a bexiga são afetados de maneira significativa por ambas as divisões do sistema nervoso autônomo.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 56, p. 292 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso autônomo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-057",
+  "statement": "Qual sistema de projeção está contido no pedúnculo cerebelar inferior?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Pontocerebelar"
+   },
+   {
+    "id": "b",
+    "text": "Cerebelotalâmico"
+   },
+   {
+    "id": "c",
+    "text": "Espinocerebelar posterior"
+   },
+   {
+    "id": "d",
+    "text": "Corticoespinhal"
+   },
+   {
+    "id": "e",
+    "text": "Dorsoespinocerebelar"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A fibras espinocerebelares posteriores passam pelo pedúnculo cerebelar inferior.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 57, p. 292 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Cerebelo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-058",
+  "statement": "Os sinais das áreas motoras do córtex alcançam o cerebelo contralateral após passar primeiro por qual das seguintes estruturas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Tálamo"
+   },
+   {
+    "id": "b",
+    "text": "Núcleo caudado"
+   },
+   {
+    "id": "c",
+    "text": "Núcleo rubro"
+   },
+   {
+    "id": "d",
+    "text": "Núcleos pontinos basilares"
+   },
+   {
+    "id": "e",
+    "text": "Núcleos da coluna dorsal"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A principal via que liga o córtex cerebral e o cerebelo envolve projeções corticais para os núcleos pontinos basilares ipsilaterais, cujas células se projetam, em seguida, para o cerebelo contralateral.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 58, p. 292 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Cerebelo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-059",
+  "statement": "O líquido cefalorraquidiano (LCR) proporciona o efeito de amortecimento tanto dentro quanto fora do cérebro. Qual espaço localizado fora do cérebro ou da medula espinhal contém LCR?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Ventrículo lateral"
+   },
+   {
+    "id": "b",
+    "text": "Terceiro ventrículo"
+   },
+   {
+    "id": "c",
+    "text": "Cisterna magna"
+   },
+   {
+    "id": "d",
+    "text": "Espaço epidural"
+   },
+   {
+    "id": "e",
+    "text": "Aqueduto de Sylvius"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "O líquido cefalorraquidiano fora do cérebro e da medula espinhal está localizado dentro do espaço subaracnoide. As regiões dilatadas do espaço subaracnoide são identificadas como cisternas. A cisterna magna é uma das maiores cisternas, a qual está posicionada na extremidade caudal do quarto ventrículo, entre o cerebelo e a superfície posterior do bulbo.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 59, p. 292 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Reflexos medulares",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-060",
+  "statement": "Uma mulher de 34 anos de idade consulta o médico devido a movimentos descontrolados dos braços, das pernas, da cabeça, do rosto e da parte superior do corpo. Esses sintomas aumentaram progressivamente durante os últimos 12 meses. Ela também está deprimida e irritável e repete a mesma pergunta seis vezes durante a visita de 30 minutos ao consultório. As análises genéticas revelam expansão de uma repetição de trinca CAG no cromossomo 4. Qual é o diagnóstico mais provável?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Doença de Alzheimer"
+   },
+   {
+    "id": "b",
+    "text": "Transtorno bipolar"
+   },
+   {
+    "id": "c",
+    "text": "Tumor cerebral"
+   },
+   {
+    "id": "d",
+    "text": "Doença de Huntington"
+   },
+   {
+    "id": "e",
+    "text": "Doença de Parkinson"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Essa mulher apresenta doença de Huntington. Essa doença hereditária resulta da expansão da repetição da trinca do CAG no gene da huntigtina, no cromossomo 4. Os sintomas típicos estão listados na descrição do problema. A doença da huntigtina é um distúrbio neurodegenerativo que, inicialmente, provoca movimentos agitados em músculos individuais e, em seguida, progride para movimentos de distorção de todo o corpo; ocorre desenvolvimento de demência grave juntamente às disfunções motoras.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 60, p. 292 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Núcleos da base",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-061",
+  "statement": "Uma mulher de 34 anos de idade consulta o médico devido a movimentos descontrolados dos braços, das pernas, da cabeça, do rosto e da parte superior do corpo. Esses sintomas aumentaram progressivamente durante os últimos 12 meses. Ela também está deprimida e irritável e repete a mesma pergunta seis vezes durante a visita de 30 minutos ao consultório. As análises genéticas revelam expansão de uma repetição de trinca CAG no cromossomo 4. Quais dos seguintes neurônios têm maior probabilidade de estarem diminuídos nessa mulher?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Neurônios de acetilcolina, no núcleo magnocelular do prosencéfalo"
+   },
+   {
+    "id": "b",
+    "text": "Neurônios dopaminérgicos, na substância negra"
+   },
+   {
+    "id": "c",
+    "text": "Neurônios de ácido gama-aminobutírico (GABA), no núcleo caudado e no putame"
+   },
+   {
+    "id": "d",
+    "text": "Neurônios serotoninérgicos, nos núcleos da rafe"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Acredita-se que os movimentos anormais da doença de Huntington sejam causados pela perda dos neurônios secretores de GABA no núcleo caudado e no putame; acredita-se que os neurônios secretores de acetilcolina em muitas partes do cérebro também sejam afetados. Os terminais dos axônios dos neurônios secretores de GABA normalmente inibem porções do globo pálido e da substância negra. Acredita-se que essa perda de inibição possibilite explosões espontâneas de atividade do globo pálido e da substância negra, que causam movimentos de distorção.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 61, p. 293 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Núcleos da base",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-062",
+  "statement": "Qual sistema de projeção está contido no pedúnculo cerebelar médio?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Pontocerebelar"
+   },
+   {
+    "id": "b",
+    "text": "Cerebelotalâmico"
+   },
+   {
+    "id": "c",
+    "text": "Espinocerebelar posterior"
+   },
+   {
+    "id": "d",
+    "text": "Corticoespinhal"
+   },
+   {
+    "id": "e",
+    "text": "Ventrospinocerebelar"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Os axônios pontocerebelares estão contidos no pedúnculo cerebelar médio.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 62, p. 293 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Cerebelo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-063",
+  "statement": "O estímulo sensorial periférico que ativa os elementos excitatórios ascendentes da formação reticular provém principalmente de qual das seguintes alternativas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Sinais de dor"
+   },
+   {
+    "id": "b",
+    "text": "Informação sensorial proprioceptiva"
+   },
+   {
+    "id": "c",
+    "text": "Sistema corticoespinhal"
+   },
+   {
+    "id": "d",
+    "text": "Lemnisco medial"
+   },
+   {
+    "id": "e",
+    "text": "Estímulo dos corpúsculos de Pacini"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Os sinais de dor que seguem o seu trajeto do sistema anterolateral, mas não quaisquer das sensações discriminativas que seguem pelo sistema do lemnisco medial, fornecem o estímulo aferente para as células na formação reticular, que dão origem às projeções ascendentes nos núcleos intralaminares do tálamo.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 63, p. 293 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: motor e integrativo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-064",
+  "statement": "As células da medula adrenal recebem estímulos sinápticos de qual tipo de neurônio?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Simpático pré-ganglionar"
+   },
+   {
+    "id": "b",
+    "text": "Simpático pós-ganglionar"
+   },
+   {
+    "id": "c",
+    "text": "Parassimpático pré-ganglionar"
+   },
+   {
+    "id": "d",
+    "text": "Parassimpático pós-sináptico"
+   },
+   {
+    "id": "e",
+    "text": "Parassimpático pré-sináptico"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Os axônios simpáticos pré-ganglionares fazem sinapse com células na medula adrenal, que atuam como neurônios simpáticos pós-ganglionares.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 64, p. 293 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso autônomo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-065",
+  "statement": "Qual atividade aumentará a sensibilidade do reflexo de estiramento?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Corte das fibras da raiz dorsal associadas ao músculo em que o reflexo de estiramento está sendo examinado"
+   },
+   {
+    "id": "b",
+    "text": "Aumento da atividade dos músculos reticulares bulbares"
+   },
+   {
+    "id": "c",
+    "text": "Inclinação da cabeça para a frente"
+   },
+   {
+    "id": "d",
+    "text": "Aumento da atividade do sistema fusimotor (neurônio motor gama)"
+   },
+   {
+    "id": "e",
+    "text": "Estimulação dos hemisférios laterais do cerebelo"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Os neurônios motores gama inervam as terminações contráteis do receptor do fuso neuromuscular. A estimulação dos neurônios motores gama provocará a contração das extremidades do fuso, o que, por sua vez, causa o estiramento do centro do receptor do fuso embutido no músculo no qual está inserido o receptor do fuso. A atividade dos neurônios motores gama é influenciada pelo sistema fusimotor. O aumento da atividade desse sistema leva ao aumento do tônus motor gama e da sensibilidade do fuso neuromuscular como receptor de estiramento.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 65, p. 293 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Reflexos medulares",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-066",
+  "statement": "Um complexo padrão de picos nas células de Purkinje do cerebelo pode ser iniciado pela estimulação de qual área do cérebro?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Complexo olivar inferior"
+   },
+   {
+    "id": "b",
+    "text": "Núcleos reticulares do tronco encefálico"
+   },
+   {
+    "id": "c",
+    "text": "Neurônios no núcleo rubro"
+   },
+   {
+    "id": "d",
+    "text": "Complexo olivar superior"
+   },
+   {
+    "id": "e",
+    "text": "Núcleo vestibular dorsal"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "O pico complexo a partir das células de Purkinje do cerebelo é uma resposta à ativação das fibras trepadeiras no circuito neural do cerebelo. Todas as fibras trepadeiras originam-se no núcleo olivar inferior.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 66, p. 293 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Cerebelo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-067",
+  "statement": "Qual das seguintes estruturas serve como via alternativa para os sinais do córtex motor para a medula espinhal?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Núcleo rubro"
+   },
+   {
+    "id": "b",
+    "text": "Núcleos pontinos basilares"
+   },
+   {
+    "id": "c",
+    "text": "Núcleo caudado"
+   },
+   {
+    "id": "d",
+    "text": "Tálamo"
+   },
+   {
+    "id": "e",
+    "text": "Núcleos da coluna dorsal"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "As projeções corticais para o núcleo rubro fornecem uma via alternativa para que o córtex cerebral controle os músculos flexores por meio do trato rubroespinhal.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 67, p. 294 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Linguagem, memória e córtex",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-068",
+  "statement": "O fenômeno de rigidez por descerebração pode ser explicado, pelo menos em parte, por qual das seguintes opções?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Estimulação dos neurônios sensoriais tipo 1b"
+   },
+   {
+    "id": "b",
+    "text": "Perda dos sinais cerebelares para o núcleo rubro"
+   },
+   {
+    "id": "c",
+    "text": "Atividade excessiva dos núcleos reticulares do bulbo envolvidos no controle motor"
+   },
+   {
+    "id": "d",
+    "text": "Atividade dos núcleos reticulares pontinos sem oposição"
+   },
+   {
+    "id": "e",
+    "text": "Degeneração da via nigroestriatal"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Os núcleos reticulares pontinos são tonicamente ativos. Esses núcleos têm um efeito estimulador sobre os músculos antigravitacionais do corpo. Normalmente, os núcleos pontinos são opostos pelos núcleos reticulares medulares. Os núcleos medulares não são tonicamente ativos e exigem a estimulação dos centros cerebrais superiores para contrabalançar o sinal proveniente dos núcleos pontinos. A rigidez por descerebração ocorre quando o sinal estimulador de áreas cerebrais superiores para os núcleos medulares está ausente. Essa ausência permite a ativação vigorosa e sem oposição dos músculos antigravitacionais, resultando na extensão dos braços e das pernas e na contração dos músculos axiais da coluna vertebral.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 68, p. 294 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: motor e integrativo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-069",
+  "statement": "O córtex motor primário é organizado em colunas verticais, compostas por células ligadas entre si em todas as seis camadas do córtex. As células que contribuem com axônios para o trato corticoespinhal estão concentradas em qual das seguintes camadas corticais?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Camada I"
+   },
+   {
+    "id": "b",
+    "text": "Camada II"
+   },
+   {
+    "id": "c",
+    "text": "Camada III"
+   },
+   {
+    "id": "d",
+    "text": "Camada IV"
+   },
+   {
+    "id": "e",
+    "text": "Camada V"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "Os axônios corticoespinhais originam-se dos corpos celulares (neurônios piramidais) na camada V das áreas motoras do córtex.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 69, p. 294 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Controle motor",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-070",
+  "statement": "Um homem de 77 anos de idade é levado ao médico devido a tremor nas mãos, sono inadequado, constipação intestinal e tontura. O exame físico mostra tremor de repouso, rigidez e bradicinesia. O homem está alerta, participativo e otimista. Ele fala com voz baixa e suave. Qual é o diagnóstico mais provável?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Doença de Alzheimer"
+   },
+   {
+    "id": "b",
+    "text": "Transtorno bipolar"
+   },
+   {
+    "id": "c",
+    "text": "Tumor cerebral"
+   },
+   {
+    "id": "d",
+    "text": "Doença de Huntington"
+   },
+   {
+    "id": "e",
+    "text": "Doença de Parkinson"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "Esse homem apresenta doença de Parkinson. Não existe biomarcador laboratorial para a doença de Parkinson, e os resultados dos exames de imagem são inespecíficos. O diagnóstico exige dois dos três sinais cardinais a seguir: (1) tremor de repouso, (2) rigidez e (3) bradicinesia (ou movimento lento). Esse homem apresenta todos os três sinais. A doença de Parkinson afeta cerca de 1% dos indivíduos com idade superior a 60 anos. A incapacidade progressiva pode ser retardada pelo tratamento, porém não interrompida.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 70, p. 294 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Núcleos da base",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-071",
+  "statement": "Um homem de 77 anos de idade é levado ao médico devido a tremor nas mãos, sono inadequado, constipação intestinal e tontura. O exame físico mostra tremor de repouso, rigidez e bradicinesia. O homem está alerta, participativo e otimista. Ele fala com voz baixa e suave. Quais dos seguintes neurônios têm maior probabilidade de estarem diminuídos nesse homem?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Neurônios serotoninérgicos, nos núcleos da rafe"
+   },
+   {
+    "id": "b",
+    "text": "Neurônios GABA, no núcleo caudado e no putame"
+   },
+   {
+    "id": "c",
+    "text": "Neurônios dopaminérgicos, na substância negra"
+   },
+   {
+    "id": "d",
+    "text": "Neurônios de acetilcolina, no núcleo magnocelular do prosencéfalo"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Esse homem com doença de Parkinson apresenta perda de neurônios dopaminérgicos pigmentados da pars compacta da substância negra, que envia fibras nervosas secretoras de dopamina para o núcleo caudado e para o putame. As causas dos movimentos motores anormais não estão bem compreendidas; entretanto, a dopamina é um transmissor inibitório no núcleo caudado e no putame. Desse modo, é possível que a hiperatividade do núcleo caudado e do putame possa resultar da diminuição dos níveis de dopamina nesse paciente com doença de Parkinson; essas estruturas cerebrais são, em grande parte, responsáveis pelo movimento voluntário.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 71, p. 294 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Núcleos da base",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-072",
+  "statement": "Os neurônios do córtex motor recebem feedback dos músculos ativados do sistema corticoespinhal. Esse feedback surge de qual das seguintes estruturas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Núcleo rubro"
+   },
+   {
+    "id": "b",
+    "text": "Tratos espinocerebelares"
+   },
+   {
+    "id": "c",
+    "text": "Superfície cutânea dos dedos das mãos utilizados para agarrar um objeto"
+   },
+   {
+    "id": "d",
+    "text": "Fusos neuromusculares nos músculos antagonistas aos utilizados para executar o movimento"
+   },
+   {
+    "id": "e",
+    "text": "Núcleos vestibulares"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "As superfícies palmares (volares) da pele contêm receptores que se projetam pelo sistema do lemnisco medial para o córtex somatossensorial primário. Quando os dedos estão flexionados e agarram um objeto, os receptores cutâneos enviam sinais para o córtex somatossensorial primário. Em seguida, esses neurônios corticais projetam-se para o córtex motor adjacente e os neurônios piramidais, que enviam a mensagem original para baixo pelo trato corticoespinhal, causando a contração dos flexores dos dedos. Diz-se, então, que os neurônios do córtex motor são informados das contrações musculares que são causadas pelos sinais vindos do próprio córtex motor.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 72, p. 294 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Linguagem, memória e córtex",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-073",
+  "statement": "As glândulas sudoríparas e os músculos piloeretores da pele com pelos são inervados com qual tipo de fibras?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Parassimpático pós-ganglionar colinérgico"
+   },
+   {
+    "id": "b",
+    "text": "Simpático pós-ganglionar colinérgico"
+   },
+   {
+    "id": "c",
+    "text": "Parassimpático pré-ganglionar adrenérgico"
+   },
+   {
+    "id": "d",
+    "text": "Simpático pós-ganglionar adrenérgico"
+   },
+   {
+    "id": "e",
+    "text": "Simpático pré-ganglionar adrenérgico"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "As glândulas sudoríparas e o músculo liso piloeretor da pele com pelos são inervados pela população de neurônios simpáticos pós-ganglionares colinérgicos.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 73, p. 295 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso autônomo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-074",
+  "statement": "Em um experimento neurofisiológico conduzido com macacos, realizou-se uma cirurgia de ablação bilateral das amígdalas. Qual das seguintes opções tem maior probabilidade de estar aumentada 6 meses após a retirada da amígdala?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Prostração"
+   },
+   {
+    "id": "b",
+    "text": "Memória"
+   },
+   {
+    "id": "c",
+    "text": "Paranoia"
+   },
+   {
+    "id": "d",
+    "text": "Impulso sexual"
+   },
+   {
+    "id": "e",
+    "text": "Tremores"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A ablação bilateral da amígdala provoca alterações no comportamento, denominadas síndrome de Klüver-Bucy. Essas alterações incluem ausência de medo, extrema curiosidade, esquecimento, fixação oral e forte impulso sexual. O impulso sexual pode ser tão forte que os macacos tentam copular com animais imaturos, animais do mesmo sexo ou até mesmo animais de outras espécies. Embora lesões cerebrais semelhantes sejam raras em seres humanos, os indivíduos afetados apresentam sintomas similares. Acredita-se que a amígdala torne a resposta comportamental da pessoa adequada para cada ocasião.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 74, p. 295 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema límbico e comportamento",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-075",
+  "statement": "No controle dos músculos finos das mãos e dos dedos, os axônios corticoespinhais podem fazer sinapse principalmente com qual das seguintes opções?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Neurônios do corno posterior"
+   },
+   {
+    "id": "b",
+    "text": "Interneurônios da medula espinhal"
+   },
+   {
+    "id": "c",
+    "text": "Neurônios motores da medula espinhal"
+   },
+   {
+    "id": "d",
+    "text": "Células de Purkinje"
+   },
+   {
+    "id": "e",
+    "text": "Células de Renshaw"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Embora a maioria dos axônios corticoespinhais faça sinapse com o conjunto de interneurônios da medula espinhal, alguns fazem sinapse diretamente com os neurônios motores que inervam os músculos que controlam os flexores do punho e dos dedos.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 75, p. 295 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Controle motor",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-076",
+  "statement": "Qual dos seguintes forames permite a passagem direta do líquido cefalorraquidiano do sistema ventricular para o espaço subaracnoide?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Forame de Magendie"
+   },
+   {
+    "id": "b",
+    "text": "Aqueduto de Sylvius"
+   },
+   {
+    "id": "c",
+    "text": "Terceiro ventrículo"
+   },
+   {
+    "id": "d",
+    "text": "Ventrículo lateral"
+   },
+   {
+    "id": "e",
+    "text": "Vilosidades aracnoides"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "O forame de Magendie e os dois forames de Luschka formam os canais de comunicação entre o sistema ventricular, no cérebro, e o espaço subaracnoide, situado fora do cérebro e da medula espinhal.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 76, p. 295 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Reflexos medulares",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-077",
+  "statement": "Qual condição epiléptica envolve um período de depressão pós-ictal cuja duração é de vários minutos a várias horas?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Crise tônico-clônica generalizada"
+   },
+   {
+    "id": "b",
+    "text": "Crise de ausência"
+   },
+   {
+    "id": "c",
+    "text": "Crise jacksoniana"
+   },
+   {
+    "id": "d",
+    "text": "Crise epiléptica focal"
+   },
+   {
+    "id": "e",
+    "text": "Epilepsia do lobo temporal"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A crise epiléptica tônico-clônica generalizada está associada ao início súbito de inconsciência e à contratura uniforme geral, porém descoordenada, de muitos músculos do corpo, seguida de contrações alternadas dos músculos flexores e extensores – isto é, atividade tônico-clônica. Esse efeito resulta da atividade generalizada e descontrolada em muitas partes do cérebro. O cérebro leva desde alguns minutos a algumas horas para se recuperar dessa atividade vigorosa.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 77, p. 295 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema límbico e comportamento",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-078",
+  "statement": "Quais das seguintes células recebem estímulo sináptico direto dos órgãos tendinosos de Golgi?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Interneurônios inibitórios tipo Ia"
+   },
+   {
+    "id": "b",
+    "text": "Neurônios motores gama dinâmicos"
+   },
+   {
+    "id": "c",
+    "text": "Neurônios motores alfa"
+   },
+   {
+    "id": "d",
+    "text": "Interneurônios inibitórios tipo Ib"
+   },
+   {
+    "id": "e",
+    "text": "Interneurônios excitatórios tipo II"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Os órgãos tendinosos de Golgi fornecem um estímulo sináptico direto para os interneurônios inibitórios tipo Ib. Os interneurônios tipo Ia e os neurônios motores alfa recebem estímulos aferentes do fuso neuromuscular, ao passo que os neurônios motores gama dinâmicos e os interneurônios excitatórios recebem seu estímulo de sistemas supraespinhais.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 78, p. 295 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Reflexos medulares",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-079",
+  "statement": "Qual dos seguintes neurotransmissores é amplamente distribuído no cérebro e utilizado pelos axônios dos neurônios do locus ceruleus?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Noradrenalina"
+   },
+   {
+    "id": "b",
+    "text": "Dopamina"
+   },
+   {
+    "id": "c",
+    "text": "Serotonina"
+   },
+   {
+    "id": "d",
+    "text": "Acetilcolina"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Os neurônios no locus ceruleus utilizam o neurotransmissor noradrenalina em suas projeções, disseminadas em todo o cérebro.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 79, p. 296 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: motor e integrativo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-080",
+  "statement": "Uma mulher de 41 anos de idade consulta o médico devido a dificuldades na execução de tarefas simples que envolvem movimentos repetitivos. O médico pede à paciente que vire uma das mãos para cima e para baixo em uma velocidade rápida. A mulher rapidamente perde toda a percepção da posição instantânea da mão, o que resulta em uma série de tentativas interrompidas e movimentos confusos. Qual termo descreve melhor os movimentos dessa paciente?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Agrafestesia"
+   },
+   {
+    "id": "b",
+    "text": "Astereognosia"
+   },
+   {
+    "id": "c",
+    "text": "Disartria"
+   },
+   {
+    "id": "d",
+    "text": "Disdiadococinesia"
+   },
+   {
+    "id": "e",
+    "text": "Heminegligência"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "A disdiadococinesia refere-se à incapacidade de executar movimentos alternados rápidos. Os pacientes com heminegligência não têm consciência de objetos de um lado do espaço. A astereognosia é a incapacidade de reconhecer objetos pelo tato. A agrafestesia é uma desorientação da sensação da pele através de seu espaço (p. ex., é difícil identificar um número ou uma letra traçado na mão). A disartria é a incapacidade de progressão na fala.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 80, p. 296 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: motor e integrativo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-081",
+  "statement": "Uma mulher de 41 anos de idade consulta o médico devido a dificuldades na execução de tarefas simples que envolvem movimentos repetitivos. O médico pede à paciente que vire uma das mãos para cima e para baixo em uma velocidade rápida. A mulher rapidamente perde toda a percepção da posição instantânea da mão, o que resulta em uma série de tentativas interrompidas e movimentos confusos. Qual área do cérebro dessa paciente tem maior probabilidade de apresentar lesão?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Cerebelo"
+   },
+   {
+    "id": "b",
+    "text": "Sistema límbico"
+   },
+   {
+    "id": "c",
+    "text": "Bulbo"
+   },
+   {
+    "id": "d",
+    "text": "Córtex pré-motor"
+   },
+   {
+    "id": "e",
+    "text": "Córtex motor primário"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "O cerebelo desempenha funções importantes para a sincronização de atividades motoras e a rápida progressão uniforme de um movimento muscular para outro. As lesões do cerebelo também podem causar dismetria, ataxia, passar do ponto (past-pointing), nistagmo, disartria, tremor intencional e hipotonia. O córtex pré-motor e o córtex motor primário planejam e executam movimentos. O sistema límbico está envolvido no comportamento, na motivação, na emoção, na memória de longo prazo e no olfato.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 81, p. 296 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Cerebelo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-082",
+  "statement": "O efeito excitatório ou inibitório de uma fibra simpática pós-ganglionar é determinado por qual característica ou estrutura?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Função do receptor pós-sináptico ao qual ela se liga"
+   },
+   {
+    "id": "b",
+    "text": "Órgão específico inervado"
+   },
+   {
+    "id": "c",
+    "text": "Gânglio a partir do qual se origina a fibra pós-ganglionar"
+   },
+   {
+    "id": "d",
+    "text": "Gânglio que contém a fibra pré-ganglionar"
+   },
+   {
+    "id": "e",
+    "text": "Estado emocional do indivíduo"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "O efeito excitatório ou inibitório de uma fibra simpática pós-ganglionar é determinado exclusivamente pelo tipo de receptor ao qual ela se liga.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 82, p. 296 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso autônomo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-083",
+  "statement": "Uma lesão vascular que provoca degeneração dos axônios corticoespinhais na ponte basilar tem maior probabilidade de causar qual das seguintes condições?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Paralisia envolvendo principalmente os músculos ao redor do ombro contralateral e as articulações do quadril"
+   },
+   {
+    "id": "b",
+    "text": "Paralisia dos músculos da mastigação"
+   },
+   {
+    "id": "c",
+    "text": "Perda do controle voluntário dos movimentos distintos da mão e dos dedos contralaterais"
+   },
+   {
+    "id": "d",
+    "text": "Incapacidade de falar claramente"
+   },
+   {
+    "id": "e",
+    "text": "Incapacidade de converter a memória de curto prazo em memória de longo prazo"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "O déficit mais característico após o dano aos neurônios do trato corticoespinhal envolve o movimento voluntário distinto da mão e dos dedos contralaterais.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 83, p. 296 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Controle motor",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-084",
+  "statement": "O movimento motor fino do dedo médio pode ser induzido pela estimulação de qual área do cérebro?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Córtex motor primário"
+   },
+   {
+    "id": "b",
+    "text": "Hemisfério cerebelar lateral"
+   },
+   {
+    "id": "c",
+    "text": "Córtex pré-motor"
+   },
+   {
+    "id": "d",
+    "text": "Área motora suplementar"
+   },
+   {
+    "id": "e",
+    "text": "Núcleo rubro"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Uma grande área do córtex motor primário é dedicada à ativação dos músculos que controlam o movimento dos dedos das mãos. A estimulação do córtex motor primário geralmente resulta em contrações muito distintas de pequenos grupos de músculos. A estimulação do córtex pré-motor resulta na contração de grandes grupos de músculos, ao passo que a estimulação da área motora suplementar resulta em movimentos bilaterais.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 84, p. 296 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Controle motor",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-085",
+  "statement": "Qual tipo de receptor colinérgico é encontrado nas sinapses entre os neurônios pré-ganglionares e pós-ganglionares do sistema simpático?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Muscarínico"
+   },
+   {
+    "id": "b",
+    "text": "Nicotínico"
+   },
+   {
+    "id": "c",
+    "text": "Alfa"
+   },
+   {
+    "id": "d",
+    "text": "Beta-1"
+   },
+   {
+    "id": "e",
+    "text": "Beta-2"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Os receptores colinérgicos nicotínicos são encontrados nas sinapses entre os neurônios simpáticos pré-ganglionares e pós-ganglionares.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 85, p. 297 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso autônomo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-086",
+  "statement": "Um jogador de basquete de 23 anos de idade treina mentalmente lances livres enquanto está deitado na cama. Qual das alternativas a seguir descreve melhor a área do cérebro que está envolvida na geração da imagem motora dessa ação, na ausência do movimento real?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Núcleos da base"
+   },
+   {
+    "id": "b",
+    "text": "Cerebelo"
+   },
+   {
+    "id": "c",
+    "text": "Sistema límbico"
+   },
+   {
+    "id": "d",
+    "text": "Córtex pré-motor"
+   },
+   {
+    "id": "e",
+    "text": "Córtex motor primário"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O córtex pré-motor gera sinais nervosos para padrões complexos de movimento, em vez de padrões distintos gerados no córtex motor primário. A parte mais anterior da área pré-motora desenvolve, em primeiro lugar, uma imagem motora do movimento muscular total a ser executado. Em seguida, o padrão sucessivo de atividade muscular necessário para obter a imagem excita os neurônios no córtex pré-motor posterior; a partir desse local, os sinais são enviados diretamente para o córtex motor primário, de modo a excitar músculos específicos, ou para os núcleos da base e do tálamo e, em seguida, para o córtex motor primário.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 86, p. 297 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Controle motor",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-087",
+  "statement": "A formação de líquido cefalorraquidiano pelo plexo corioide inclui (1) osmose de água, (2) transporte ativo de sódio e (3) difusão passiva de cloreto. Qual das seguintes sequências descreve melhor a ordem temporal correta desses processos?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "2, 3, 1"
+   },
+   {
+    "id": "b",
+    "text": "3, 2, 1"
+   },
+   {
+    "id": "c",
+    "text": "1, 3, 2"
+   },
+   {
+    "id": "d",
+    "text": "3, 1, 2"
+   },
+   {
+    "id": "e",
+    "text": "1, 2, 3"
+   },
+   {
+    "id": "f",
+    "text": "2, 1, 3"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "O transporte ativo de íons sódio através das células epiteliais que revestem o plexo corioide é seguido de difusão passiva de íons cloreto, para manter a eletroneutralidade. O gradiente osmótico criado pelos íons sódio e cloreto provoca a osmose imediata de água para dentro do LCR. A osmolaridade do LCR é idêntica à do plasma sanguíneo.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 87, p. 297 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: motor e integrativo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-088",
+  "statement": "Um menino de 12 anos de idade é levado ao médico devido à dificuldade de andar. O exame físico revela perda dos reflexos tendíneos nos joelhos e nos tornozelos e diminuição da discriminação de dois pontos nas mãos e nos pés. As consultas repetidas ao médico mostram agravamento progressivo desses sintomas no decorrer dos 2 anos seguintes. Todavia, o menino sempre está alerta e parece ter uma capacidade de raciocínio normal. A tia dele teve problemas semelhantes aos 12 anos de idade e, posteriormente, desenvolveu escoliose, seguida de perda da audição e da visão. Qual é o diagnóstico mais provável?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Ataxia de Friedreich"
+   },
+   {
+    "id": "b",
+    "text": "Doença de Huntington"
+   },
+   {
+    "id": "c",
+    "text": "Esclerose múltipla"
+   },
+   {
+    "id": "d",
+    "text": "Doença de Parkinson"
+   },
+   {
+    "id": "e",
+    "text": "Poliomielite"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Esse paciente apresenta ataxia de Friedreich, uma ataxia autossômica recessiva que resulta de mutação no cromossomo 9. É responsável por cerca de 50% de todos os casos de ataxia hereditária. A doença de Huntington é uma doença neurodegenerativa que afeta a coordenação muscular provoca o declínio da função cognitiva e problemas psiquiátricos. A esclerose múltipla é uma doença inflamatória, em que a mielina que recobre as células nervosas do cérebro e da medula espinhal está danificada, resultando em uma ampla variedade de sintomas, que incluem problemas físicos, mentais e psiquiátricos.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 88, p. 297 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Núcleos da base",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-089",
+  "statement": "Um menino de 12 anos de idade é levado ao médico devido à dificuldade de andar. O exame físico revela perda dos reflexos tendíneos nos joelhos e nos tornozelos e diminuição da discriminação de dois pontos nas mãos e nos pés. As consultas repetidas ao médico mostram agravamento progressivo desses sintomas no decorrer dos 2 anos seguintes. Todavia, o menino sempre está alerta e parece ter uma capacidade de raciocínio normal. A tia dele teve problemas semelhantes aos 12 anos de idade e, posteriormente, desenvolveu escoliose, seguida de perda da audição e da visão. Qual é a causa mais provável desses sintomas no menino?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Lesão no córtex pré-motor"
+   },
+   {
+    "id": "b",
+    "text": "Lesão no córtex motor primário"
+   },
+   {
+    "id": "c",
+    "text": "Malformação do cerebelo"
+   },
+   {
+    "id": "d",
+    "text": "Malformação do lobo frontal"
+   },
+   {
+    "id": "e",
+    "text": "Degeneração nervosa"
+   },
+   {
+    "id": "f",
+    "text": "Proliferação nervosa"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "O principal achado patológico na ataxia de Friedreich é a degeneração e a perda de axônios, particularmente na medula espinhal e nas raízes espinhais; esse efeito aumenta com a idade e a duração da doença. A maioria dos principais tratos nervosos na medula espinhal apresenta desmielinização, e a própria medula espinhal torna-se fina. Não há lesões no córtex pré-motor nem no córtex motor primário, e o lobo frontal permanece normal. O distúrbio não afeta as funções cognitivas, e as fibras sensoriais amielínicas são poupadas.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 89, p. 297 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Reflexos medulares",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-090",
+  "statement": "Qual dos seguintes neurotransmissores é utilizado pelos axônios dos neurônios da substância negra que se projetam para o caudado e o putame?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Noradrenalina"
+   },
+   {
+    "id": "b",
+    "text": "Dopamina"
+   },
+   {
+    "id": "c",
+    "text": "Serotonina"
+   },
+   {
+    "id": "d",
+    "text": "Acetilcolina"
+   },
+   {
+    "id": "e",
+    "text": "GABA"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "As células na pars compacta da substância negra utilizam o neurotransmissor dopamina em suas projeções para o núcleo caudado e o putame.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 90, p. 298 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Núcleos da base",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-091",
+  "statement": "Acredita-se que o dano limitado ao córtex motor primário (área 4 de Brodman) cause hipotonia nos músculos afetados. Entretanto, a maioria das lesões corticais, particularmente as causadas por infartos vasculares, geralmente envolve o córtex motor primário, além de áreas circundantes do córtex ou axônios eferentes corticais. Este último tipo de lesão cortical causará qual das seguintes condições?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Paralisia muscular espástica"
+   },
+   {
+    "id": "b",
+    "text": "Paralisia muscular flácida"
+   },
+   {
+    "id": "c",
+    "text": "Ausência de paralisia; apenas movimentos bruscos e rápidos"
+   },
+   {
+    "id": "d",
+    "text": "Cegueira completa do olho contralateral"
+   },
+   {
+    "id": "e",
+    "text": "Perda de sensibilidade no pé contralateral"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "As lesões que provocam dano ao córtex motor primário e a outras áreas corticais motoras circundantes levam à paralisia espástica dos músculos afetados.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 91, p. 298 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Linguagem, memória e córtex",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-092",
+  "statement": "Qual das seguintes substâncias ativa igualmente bem os receptores alfa e beta-adrenérgicos?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Acetilcolina"
+   },
+   {
+    "id": "b",
+    "text": "Noradrenalina"
+   },
+   {
+    "id": "c",
+    "text": "Adrenalina"
+   },
+   {
+    "id": "d",
+    "text": "Serotonina"
+   },
+   {
+    "id": "e",
+    "text": "Dopamina"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A adrenalina ativa igualmente bem os receptores alfa e beta-adrenérgicos. A noradrenalina excita ambos os tipos de receptores, porém exerce um efeito acentuadamente maior nos receptores alfa.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 92, p. 298 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: motor e integrativo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-093",
+  "statement": "As partes posterior e lateral do hipotálamo, em combinação com a área pré-óptica, estão envolvidas no controle de qual das seguintes funções?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Funções cardiovasculares que envolvem a pressão arterial e a frequência cardíaca"
+   },
+   {
+    "id": "b",
+    "text": "Regulação da sede e da ingestão de água"
+   },
+   {
+    "id": "c",
+    "text": "Estimulação da contratilidade uterina e da ejeção de leite da mama"
+   },
+   {
+    "id": "d",
+    "text": "Sinalização de que a ingestão de alimentos é suficiente (saciedade)"
+   },
+   {
+    "id": "e",
+    "text": "Secreção de hormônios do lobo anterior da hipófise"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "As partes posterior e lateral do hipotálamo, em combinação com o hipotálamo pré-óptico, formam um importante grupo de células que controlam as funções cardiovasculares, como frequência cardíaca e pressão arterial.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 93, p. 298 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema límbico e comportamento",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-094",
+  "statement": "No reflexo tendinoso patelar, qual dos seguintes itens faz sinapse diretamente nos neurônios motores alfa que inervam o músculo que está sendo estendido?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Fibra sensorial Ia"
+   },
+   {
+    "id": "b",
+    "text": "Fibra sensorial Ib"
+   },
+   {
+    "id": "c",
+    "text": "Interneurônios excitatórios"
+   },
+   {
+    "id": "d",
+    "text": "Neurônios motores gama"
+   },
+   {
+    "id": "e",
+    "text": "Interneurônios inibitórios"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "As fibras sensoriais Ia fazem sinapse diretamente com os neurônios motores alfa, ao passo que as fibras sensoriais Ib fazem sinapse com os interneurônios inibitórios. Os interneurônios excitatórios desempenham um importante papel no reflexo de retirada. Os neurônios motores gama recebem aferentes principalmente de sistemas supraespinhais.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 94, p. 298 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Controle motor",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-095",
+  "statement": "A oclusão de qual das seguintes estruturas causaria hidrocefalia comunicante?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Aqueduto de Sylvius"
+   },
+   {
+    "id": "b",
+    "text": "Ventrículo lateral"
+   },
+   {
+    "id": "c",
+    "text": "Forame de Luschka"
+   },
+   {
+    "id": "d",
+    "text": "Forame de Magendie"
+   },
+   {
+    "id": "e",
+    "text": "Vilosidades aracnoides"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "Ocorre hidrocefalia não comunicante quando há bloqueio do fluxo de LCR dentro do sistema ventricular ou em locais de comunicação entre o sistema ventricular e o espaço subaracnoide. Ocorre hidrocefalia comunicante quando há bloqueio dentro do espaço subaracnoide ou nas vilosidades aracnoides, impedindo, assim, a comunicação entre o espaço subaracnoide e o seio sagital superior.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 95, p. 298 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: motor e integrativo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-096",
+  "statement": "A avaliação de um paciente revela os seguintes déficits: (1) diminuição da agressividade, ambição e respostas sociais inapropriadas; (2) incapacidade de processar pensamentos sequenciais para a resolução de problemas; e (3) incapacidade de processar múltiplos segmentos de informação que, então, poderiam ser recuperados instantaneamente para completar um pensamento ou resolver um problema. O dano a qual das seguintes regiões do cérebro poderia ser responsável por esses déficits?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Córtex pré-motor"
+   },
+   {
+    "id": "b",
+    "text": "Córtex parieto-occipital do hemisfério não dominante"
+   },
+   {
+    "id": "c",
+    "text": "Área de Broca"
+   },
+   {
+    "id": "d",
+    "text": "Córtex de associação límbico"
+   },
+   {
+    "id": "e",
+    "text": "Córtex de associação pré-frontal"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "Os déficits comportamentais, as alterações da personalidade e a diminuição da capacidade de resolução de problemas são todos sinais de dano ao córtex de associação pré-frontal.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 96, p. 299 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Linguagem, memória e córtex",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-097",
+  "statement": "Uma mulher de 23 anos de idade é instrumentista destra de talento considerável. Qual das seguintes estruturas cerebrais tem maior probabilidade de ser fisicamente maior no hemisfério dominante, em comparação com o hemisfério não dominante ao nascimento?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Lobo temporal anterior"
+   },
+   {
+    "id": "b",
+    "text": "Lobo temporal posterior"
+   },
+   {
+    "id": "c",
+    "text": "Córtex pré-motor"
+   },
+   {
+    "id": "d",
+    "text": "Córtex motor primário"
+   },
+   {
+    "id": "e",
+    "text": "Área somatossensorial primária"
+   },
+   {
+    "id": "f",
+    "text": "Área de associação sensorial"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "O lobo temporal posterior é maior ao nascimento no hemisfério dominante do cérebro, que é o hemisfério esquerdo em 95% das pessoas. Devido à tendência a dirigir a atenção para a região mais bem desenvolvida, a taxa de aprendizagem no hemisfério cerebral que é utilizado em primeiro lugar aumenta rapidamente, ao passo que a aprendizagem continua superficial no lado oposto menos utilizado. Por conseguinte, o hemisfério esquerdo com frequência torna-se dominante em relação ao direito.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 97, p. 299 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Linguagem, memória e córtex",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-098",
+  "statement": "Os neurônios localizados no locus ceruleus liberam qual dos seguintes neurotransmissores em seus terminais sinápticos?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Noradrenalina"
+   },
+   {
+    "id": "b",
+    "text": "Dopamina"
+   },
+   {
+    "id": "c",
+    "text": "GABA"
+   },
+   {
+    "id": "d",
+    "text": "Acetilcolina"
+   },
+   {
+    "id": "e",
+    "text": "Serotonina"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Os neurônios localizados no locus ceruleus liberam noradrenalina em seus terminais nervosos.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 98, p. 299 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: motor e integrativo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-099",
+  "statement": "Qual parte do cerebelo atua no planejamento do movimento sequencial?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Vermis e núcleo fastigial"
+   },
+   {
+    "id": "b",
+    "text": "Zona intermediária e núcleo fastigial"
+   },
+   {
+    "id": "c",
+    "text": "Hemisfério lateral e núcleo interpósito"
+   },
+   {
+    "id": "d",
+    "text": "Cerebrocerebelo e núcleo denteado"
+   },
+   {
+    "id": "e",
+    "text": "Espinocerebelo e núcleo interpósito"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O cerebrocerebelo e o núcleo denteado estão envolvidos com o tálamo e o córtex no planejamento de movimentos complexos.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 99, p. 299 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Cerebelo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-100",
+  "statement": "Qual dos seguintes reflexos está corretamente emparelhado com a estrutura sensorial que o medeia?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Inibição autógena – fuso neuromuscular"
+   },
+   {
+    "id": "b",
+    "text": "Inibição recíproca – órgão tendinoso de Golgi"
+   },
+   {
+    "id": "c",
+    "text": "Inibição recíproca – corpúsculo de Pacini"
+   },
+   {
+    "id": "d",
+    "text": "Reflexo do estiramento – fuso neuromuscular"
+   },
+   {
+    "id": "e",
+    "text": "Reflexo tendinoso de Golgi – corpúsculo de Meissner"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O reflexo de estiramento é mediado por fusos musculares. A inibição autogênica envolve órgãos tendinosos de Golgi. A inibição recíproca também está relacionada com fusos neuromusculares.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 100, p. 299 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Reflexos medulares",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-101",
+  "statement": "O dano a qual das seguintes áreas do cérebro leva à incapacidade de compreender a palavra escrita ou falada?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Córtex insular no lado dominante do cérebro"
+   },
+   {
+    "id": "b",
+    "text": "Lobo occipital anterior"
+   },
+   {
+    "id": "c",
+    "text": "Junção dos lobos parietal, temporal e occipital"
+   },
+   {
+    "id": "d",
+    "text": "Porção medial do giro pré-central"
+   },
+   {
+    "id": "e",
+    "text": "Parte mais anterior do lobo temporal"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A junção dos lobos parietal, temporal e occipital é comumente denominada área de Wernicke. Essa área do cérebro é responsável pela capacidade de compreender a palavra tanto escrita quanto falada.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 101, p. 300 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Linguagem, memória e córtex",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-102",
+  "statement": "A tomografia computadorizada de um menino recém-nascido revela agenesia do corpo caloso. Qual das alternativas a seguir tem maior probabilidade de ocorrer nessa criança durante os próximos 5 anos durante o seu crescimento?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Incapacidade de formar novas memórias"
+   },
+   {
+    "id": "b",
+    "text": "Incapacidade de compreender as palavras faladas"
+   },
+   {
+    "id": "c",
+    "text": "Incapacidade de expressar verbalmente as palavras"
+   },
+   {
+    "id": "d",
+    "text": "Redução da comunicação entre os dois hemisférios"
+   },
+   {
+    "id": "e",
+    "text": "Docilidade e incapacidade de reconhecer expressões de medo"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O corpo caloso conecta os hemisférios cerebrais esquerdo e direito e, portanto, facilita a comunicação entre eles. Agenesia do corpo caloso é um defeito raro, em que ocorre ausência completa ou parcial do corpo caloso.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 102, p. 300 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: motor e integrativo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-103",
+  "statement": "Um homem de 32 anos de idade sofre AVE. Uma semana depois, ele apresenta movimentos balísticos bruscos, súbitos e descontrolados de seus membros. Qual parte do cérebro desse homem tem maior probabilidade de ter sido danificada pelo AVE?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Globo pálido"
+   },
+   {
+    "id": "b",
+    "text": "Hipotálamo lateral"
+   },
+   {
+    "id": "c",
+    "text": "Núcleo rubro"
+   },
+   {
+    "id": "d",
+    "text": "Núcleo subtalâmico"
+   },
+   {
+    "id": "e",
+    "text": "Complexo ventrobasal do tálamo"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Lesões no núcleo subtalâmico dos núcleos da base com frequência levam a movimentos bruscos de todo um membro; essa condição é denominada hemibalismo. O AVE é a causa mais comum de hemibalismo em adultos, porém essa condição é rara. O globo pálido faz parte dos núcleos da base e está envolvido com o movimento; todavia, o dano ao globo pálido não provoca hemibalismo. A parte lateral do hipotálamo está principalmente relacionada com a fome. O núcleo rubro serve como via alternativa para a transmissão de sinais corticais para a medula espinhal; ele controla o engatinhamento de bebês e pode ser responsável pelo balanço dos braços durante a marcha. O complexo ventrobasal do tálamo é uma área de retransmissão sensorial do cérebro.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 103, p. 300 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Núcleos da base",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-104",
+  "statement": "Em uma pessoa normal nos demais aspectos, a disfunção de qual das seguintes áreas do cérebro leva a um comportamento que não é apropriado para determinada ocasião social?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Núcleos ventromediais do hipotálamo"
+   },
+   {
+    "id": "b",
+    "text": "Amígdala"
+   },
+   {
+    "id": "c",
+    "text": "Corpo caloso"
+   },
+   {
+    "id": "d",
+    "text": "Fórnice"
+   },
+   {
+    "id": "e",
+    "text": "Úncus"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "A amígdala parece atuar na atenção comportamental no nível semiconsciente. Acredita-se, também, que ela projete para o sistema límbico o estado atual do indivíduo em relação ao ambiente. Portanto, acredita-se que a amígdala ajude a produzir padrões de comportamento adequados para cada ocasião.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 104, p. 300 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema límbico e comportamento",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-105",
+  "statement": "Acredita-se que a esquizofrenia seja causada, em parte, pela produção e liberação excessivas de qual dos seguintes neurotransmissores?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Noradrenalina"
+   },
+   {
+    "id": "b",
+    "text": "Serotonina"
+   },
+   {
+    "id": "c",
+    "text": "Acetilcolina"
+   },
+   {
+    "id": "d",
+    "text": "Substância P"
+   },
+   {
+    "id": "e",
+    "text": "Dopamina"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "Acredita-se que a esquizofrenia seja causada, em parte, pela liberação excessiva de dopamina. Em certas ocasiões, pacientes com doença de Parkinson apresentam sintomas esquizofrênicos, devido à terapia não controlada com l-dopa e à produção subsequente de dopamina.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 105, p. 300 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema límbico e comportamento",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-106",
+  "statement": "A estimulação de qual área subcortical pode levar à contração de um único músculo ou de pequenos grupos de músculos?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Núcleo denteado do cerebelo"
+   },
+   {
+    "id": "b",
+    "text": "Complexo ventrobasal do tálamo"
+   },
+   {
+    "id": "c",
+    "text": "Núcleo rubro"
+   },
+   {
+    "id": "d",
+    "text": "Núcleo subtalâmico"
+   },
+   {
+    "id": "e",
+    "text": "Núcleo acumbente"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A parte magnocelular do núcleo rubro tem uma representação somatográfica de todos os músculos do corpo, de modo semelhante ao córtex motor. A estimulação dessa área no núcleo rubro resulta em contração de um único músculo ou de pequenos grupos de músculos.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 106, p. 300 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Linguagem, memória e córtex",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-107",
+  "statement": "As lesões bilaterais que afetam o hipotálamo ventromedial têm maior probabilidade de causar qual dos seguintes déficits?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Diminuição da ingestão de alimentos e bebidas"
+   },
+   {
+    "id": "b",
+    "text": "Perda do impulso sexual"
+   },
+   {
+    "id": "c",
+    "text": "Excesso de ingestão de alimentos, raiva e agressão, hiperatividade"
+   },
+   {
+    "id": "d",
+    "text": "Contratilidade uterina, aumento da glândula mamária"
+   },
+   {
+    "id": "e",
+    "text": "Transtorno obsessivo-compulsivo"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "As lesões que acometem o hipotálamo ventromedial levam à ingestão excessiva de alimentos (hiperfagia) e bebida, raiva e agressão e hiperatividade.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 107, p. 301 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema límbico e comportamento",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-108",
+  "statement": "Qual das seguintes estruturas cerebelares tem uma representação topográfica do corpo?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Núcleo denteado"
+   },
+   {
+    "id": "b",
+    "text": "Hemisférios laterais"
+   },
+   {
+    "id": "c",
+    "text": "Lobo floculonodular"
+   },
+   {
+    "id": "d",
+    "text": "Vermis e hemisfério intermediário"
+   },
+   {
+    "id": "e",
+    "text": "Pedúnculo cerebelar"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "O vermis e a zona intermediária do hemisfério cerebelar têm uma representação topográfica distinta do corpo. Essas áreas são responsáveis pela coordenação da contração dos músculos do corpo para o movimento pretendido.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 108, p. 301 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Cerebelo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-109",
+  "statement": "Qual das seguintes estruturas é uma importante via para a comunicação entre o sistema límbico e o tronco encefálico?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Trato mamilotalâmico"
+   },
+   {
+    "id": "b",
+    "text": "Fórnice"
+   },
+   {
+    "id": "c",
+    "text": "Comissura anterior"
+   },
+   {
+    "id": "d",
+    "text": "Indúsio cinzento"
+   },
+   {
+    "id": "e",
+    "text": "Feixe prosencefálico medial"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "O feixe medial do prosencéfalo estende-se das regiões septais e orbitofrontais do córtex cerebral para baixo, através do centro do hipotálamo, até a área reticular do tronco encefálico. Essa estrutura atua como sistema de comunicação entre o sistema límbico e o tronco encefálico.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 109, p. 301 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema límbico e comportamento",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-110",
+  "statement": "Um homem de 77 anos de idade é levado ao médico devido ao agravamento do esquecimento. Recentemente, ele se perdeu durante uma caminhada no bairro onde vive há 35 anos. Qual das seguintes substâncias tem maior probabilidade de estar aumentada no cérebro desse homem?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Alfa-1 antitripsina"
+   },
+   {
+    "id": "b",
+    "text": "Alfa-amilase"
+   },
+   {
+    "id": "c",
+    "text": "Peptídeo beta-amiloide"
+   },
+   {
+    "id": "d",
+    "text": "Betaendorfina"
+   },
+   {
+    "id": "e",
+    "text": "Gamaglutamil hidrolase"
+   },
+   {
+    "id": "f",
+    "text": "Gamaglutamil transpeptidase"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Esse homem apresenta doença de Alzheimer. São encontradas quantidades aumentadas de peptídeo beta-amiloide no cérebro de pacientes com doença de Alzheimer. O peptídeo acumula-se em placas amiloides, com diâmetros de até várias centenas de milímetros em áreas disseminadas do cérebro, incluindo o córtex cerebral, o hipocampo, os núcleos da base, o tálamo e o cerebelo. O papel fundamental do acúmulo excessivo de peptídeo beta-amiloide na patogênese da doença de Alzheimer é sugerido pelas múltiplas observações.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 110, p. 301 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema límbico e comportamento",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-111",
+  "statement": "Qual das alternativas a seguir descreve melhor o déficit cerebelar em que há a incapacidade de executar movimentos alternados rápidos, indicando a falha de progressão de uma parte do movimento para a próxima?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Passar do ponto (dismetria)"
+   },
+   {
+    "id": "b",
+    "text": "Tremor intencional"
+   },
+   {
+    "id": "c",
+    "text": "Disartria"
+   },
+   {
+    "id": "d",
+    "text": "Nistagmo cerebelar"
+   },
+   {
+    "id": "e",
+    "text": "Disdiadococinesia"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "A disdiadococinesia é um déficit cerebelar que envolve a falta de progressão de uma parte de um movimento para o seguinte. Como consequência, os movimentos que incluem rápida alternância entre flexão e extensão são mais gravemente afetados.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 111, p. 301 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Cerebelo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-112",
+  "statement": "Qual das seguintes estruturas no aparelho vestibular é responsável pela detecção da aceleração angular?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Estatocônios"
+   },
+   {
+    "id": "b",
+    "text": "Mácula"
+   },
+   {
+    "id": "c",
+    "text": "Canais semicirculares"
+   },
+   {
+    "id": "d",
+    "text": "Sáculo"
+   },
+   {
+    "id": "e",
+    "text": "Ampolas"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "A aceleração linear ocorre em linha reta; a aceleração angular ocorre durante o giro em torno de um ponto. Os canais semicirculares respondem a movimentos de rotação da cabeça e do corpo.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 112, p. 301 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: motor e integrativo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-113",
+  "statement": "Um homem de 55 anos de idade é levado ao psiquiatra devido a comportamento delirante no local de trabalho. O homem acusou um colega de trabalho de planejar com seu vizinho plantar uma hera venenosa em seu quintal. Essa conspiração foi revelada ao homem por uma voz em sua cabeça. Existem muitos outros exemplos de pensamento delirante e vozes na mente desse homem. Qual é o diagnóstico mais provável?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Transtorno bipolar"
+   },
+   {
+    "id": "b",
+    "text": "Transtorno dissociativo de identidade"
+   },
+   {
+    "id": "c",
+    "text": "Transtorno de personalidade múltipla"
+   },
+   {
+    "id": "d",
+    "text": "Esquizofrenia"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "Esse homem apresenta esquizofrenia, que se caracteriza pela desagregação das respostas cognitivas e emocionais. O transtorno dissociativo de identidade era antigamente denominado transtorno de personalidade múltipla. O transtorno bipolar caracteriza-se por episódios de humor elevado (mania), alternados com episódios de depressão.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 113, p. 302 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema límbico e comportamento",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-114",
+  "statement": "Um homem de 55 anos de idade é levado ao psiquiatra devido a comportamento delirante no local de trabalho. O homem acusou um colega de trabalho de planejar com seu vizinho plantar uma hera venenosa em seu quintal. Essa conspiração foi revelada ao homem por uma voz em sua cabeça. Existem muitos outros exemplos de pensamento delirante e vozes na mente desse homem. Qual das seguintes estruturas cerebrais tem maior probabilidade de estar diminuída nesse homem?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Globo pálido"
+   },
+   {
+    "id": "b",
+    "text": "Hipocampo"
+   },
+   {
+    "id": "c",
+    "text": "Hipotálamo lateral"
+   },
+   {
+    "id": "d",
+    "text": "Núcleo rubro"
+   },
+   {
+    "id": "e",
+    "text": "Núcleo subtalâmico"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Um achado consistente na maioria dos indivíduos com esquizofrenia é a redução do tamanho do hipocampo. O hipocampo faz parte do sistema límbico. A informação sensorial aferente ativa várias partes do hipocampo que, por sua vez, inicia reações comportamentais para diferentes propósitos. A remoção do hipocampo torna impossível o aprendizado de novas informações com base no simbolismo verbal; todavia, as memórias do passado são preservadas.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 114, p. 302 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema límbico e comportamento",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "hard",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-115",
+  "statement": "Qual das seguintes estruturas apresenta sensibilidade máxima ao movimento linear da cabeça no plano vertical?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Mácula do utrículo"
+   },
+   {
+    "id": "b",
+    "text": "Mácula do sáculo"
+   },
+   {
+    "id": "c",
+    "text": "Crista ampular do ducto semicircular anterior"
+   },
+   {
+    "id": "d",
+    "text": "Crista ampular do ducto semicircular horizontal"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "As células ciliadas na mácula do sáculo apresentam sensibilidade máxima ao movimento linear da cabeça no plano vertical.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 115, p. 302 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: motor e integrativo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-116",
+  "statement": "A amnésia retrógrada é a incapacidade de recordar memórias de longo prazo. O dano a qual das seguintes regiões do cérebro leva à amnésia retrógrada?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Hipocampo"
+   },
+   {
+    "id": "b",
+    "text": "Giro denteado"
+   },
+   {
+    "id": "c",
+    "text": "Complexo amigdaloide"
+   },
+   {
+    "id": "d",
+    "text": "Tálamo"
+   },
+   {
+    "id": "e",
+    "text": "Núcleos mamilares do hipotálamo"
+   }
+  ],
+  "correctChoiceId": "d",
+  "explanation": "As lesões que afetam o tálamo provocam amnésia retrógrada, visto que se acredita que elas interfiram no processo de recuperação da memória de longo prazo armazenada em outras partes do cérebro.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 116, p. 302 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Linguagem, memória e córtex",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-117",
+  "statement": "Qual componente dos núcleos da base desempenha um importante papel no controle da atividade motora cognitiva (guiada pela memória)?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Globo pálido"
+   },
+   {
+    "id": "b",
+    "text": "Substância negra"
+   },
+   {
+    "id": "c",
+    "text": "Núcleo caudado"
+   },
+   {
+    "id": "d",
+    "text": "Putame"
+   },
+   {
+    "id": "e",
+    "text": "Núcleo subtalâmico"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "O núcleo caudado está envolvido nos circuitos dos núcleos da base que controlam a atividade motora guiada pela memória.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 117, p. 302 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Núcleos da base",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-118",
+  "statement": "Um menino de 9 meses de idade é levado ao serviço de emergência devido à ocorrência de irritabilidade e vômitos. A ressonância magnética mostra a presença de hemorragias na retina de ambos os olhos, hematoma subdural e edema cerebral. Qual das alternativas a seguir tem maior probabilidade de estar aumentada nesse lactente?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Oxigenação cerebral"
+   },
+   {
+    "id": "b",
+    "text": "Volume venoso cerebral"
+   },
+   {
+    "id": "c",
+    "text": "Pressão intracraniana"
+   },
+   {
+    "id": "d",
+    "text": "Acuidade visual"
+   }
+  ],
+  "correctChoiceId": "c",
+  "explanation": "Esse lactente apresenta síndrome do bebê sacudido. O hematoma subdural causou o aumento da pressão intracraniana, que, por sua vez, provocou o edema cerebral. A vasculatura venosa no cérebro está comprimida, devido à pressão intracraniana elevada. A compressão contínua das estruturas cerebrais pode levar ao agravamento do edema cerebral, com diminuição da oxigenação do cérebro.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 118, p. 302 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: motor e integrativo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-119",
+  "statement": "A estimulação do centro de punição pode inibir o centro de recompensa, demonstrando que o medo e a punição podem prevalecer sobre o prazer e a recompensa. Qual dos seguintes grupos de células é considerado o centro de punição?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Núcleos hipotalâmicos laterais e ventromediais"
+   },
+   {
+    "id": "b",
+    "text": "Hipotálamo periventricular e área cinzenta central do mesencéfalo"
+   },
+   {
+    "id": "c",
+    "text": "Núcleos supraópticos do hipotálamo"
+   },
+   {
+    "id": "d",
+    "text": "Núcleo hipotalâmico anterior"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "O centro de punição está localizado principalmente no hipotálamo periventricular e na área cinzenta central do mesencéfalo.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 119, p. 303 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema límbico e comportamento",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-120",
+  "statement": "Embora o sistema nervoso simpático seja frequentemente ativado de modo a resultar em ativação em massa das respostas simpáticas por todo o corpo, ele também pode ser ativado ou inibido para produzir respostas relativamente distintas. Qual das alternativas a seguir é um exemplo de ação simpática local ou distinta?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "O aquecimento de uma área da pele provoca vasodilatação relativamente restrita na região aquecida"
+   },
+   {
+    "id": "b",
+    "text": "O alimento na boca provoca salivação"
+   },
+   {
+    "id": "c",
+    "text": "O esvaziamento da bexiga pode causar esvaziamento reflexo do intestino"
+   },
+   {
+    "id": "d",
+    "text": "Partículas de poeira no olho causam o aumento da liberação de lágrimas"
+   },
+   {
+    "id": "e",
+    "text": "A luz brilhante introduzida em um olho"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "Um exemplo de ação simpática relativamente restrita ou local é a vasodilatação ou vasoconstrição dos vasos sanguíneos que ocorrem com o aquecimento ou o esfriamento de uma área da pele. Quando uma luz brilhante é introduzida em um olho, ocorre a constrição das pupilas de ambos os olhos. O reflexo pupilar à luz é um evento de múltiplos neurônios e envolve o núcleo de Edinger-Westphal do tronco encefálico; não é um evento local.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 120, p. 303 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso autônomo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-121",
+  "statement": "Um fármaco experimental é administrado por via intravenosa a seis voluntários saudáveis. Em todos os voluntários, um achado unânime é a diminuição da indução do sono. Após o tratamento desses voluntários com fármaco experimental, qual é a substância que tem maior probabilidade de apresentar uma diminuição na sua produção?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Acetilcolina"
+   },
+   {
+    "id": "b",
+    "text": "Dopamina"
+   },
+   {
+    "id": "c",
+    "text": "Glutamato"
+   },
+   {
+    "id": "d",
+    "text": "Noradrenalina"
+   },
+   {
+    "id": "e",
+    "text": "Serotonina"
+   }
+  ],
+  "correctChoiceId": "e",
+  "explanation": "A área de estimulação mais conhecida que causa o sono é constituída pelos núcleos da rafe na metade inferior da ponte e no bulbo. Muitas terminações nervosas de fibras de neurônios da rafe secretam serotonina. Quando a formação de serotonina é bloqueada por fármacos, o sono geralmente é interrompido por horas a dias. Por conseguinte, pressupõe-se que a serotonina seja um transmissor associado à produção de sono.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 121, p. 303 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sono e ondas cerebrais",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-122",
+  "statement": "Um menino de 10 anos de idade pula do terraço e cai sobre a planta dos pés. O aumento da tensão muscular provoca o relaxamento súbito e completo dos músculos afetados. Qual é o receptor sensorial que mais provavelmente medeia esse relaxamento quando a tensão é aumentada?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Terminação nervosa livre"
+   },
+   {
+    "id": "b",
+    "text": "Órgão tendinoso de Golgi"
+   },
+   {
+    "id": "c",
+    "text": "Corpúsculo de Krause"
+   },
+   {
+    "id": "d",
+    "text": "Fuso neuromuscular"
+   },
+   {
+    "id": "e",
+    "text": "Corpúsculo de Pacini"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "O órgão tendinoso de Golgi avalia a tensão nos tendões. Quando essa tensão se torna extremamente alta, ocorre a ativação de um reflexo inibitório, que causa o relaxamento de um músculo inteiro, o que serve para proteger o músculo de uma ruptura. Entretanto, acredita-se, também, que o órgão tendinoso de Golgi desempenhe um papel fundamental na manutenção da tensão igual nas fibras musculares de um músculo esquelético, de modo que os desequilíbrios na tensão entre as diferentes fibras musculares possam ser igualados.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 122, p. 303 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Reflexos medulares",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-123",
+  "statement": "Foi identificada uma grande variedade de neurotransmissores nos corpos celulares e nos terminais sinápticos aferentes nos núcleos da base. A deficiência de qual dos seguintes transmissores está normalmente associada à doença de Parkinson?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Noradrenalina"
+   },
+   {
+    "id": "b",
+    "text": "Dopamina"
+   },
+   {
+    "id": "c",
+    "text": "Serotonina"
+   },
+   {
+    "id": "d",
+    "text": "GABA"
+   },
+   {
+    "id": "e",
+    "text": "Substância P"
+   }
+  ],
+  "correctChoiceId": "b",
+  "explanation": "Acredita-se que a degeneração das células dopaminérgicas na pars compacta da substância negra seja o principal déficit na doença de Parkinson.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 123, p. 303 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Núcleos da base",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "medium",
+  "status": "published",
+  "origin": "personal"
+ },
+ {
+  "id": "guyton-p11-124",
+  "statement": "Ocorre atetose quando há disfunção de qual das seguintes áreas do cérebro?",
+  "image": null,
+  "choices": [
+   {
+    "id": "a",
+    "text": "Globo pálido"
+   },
+   {
+    "id": "b",
+    "text": "Substância negra"
+   },
+   {
+    "id": "c",
+    "text": "Putame"
+   },
+   {
+    "id": "d",
+    "text": "Subtálamo"
+   }
+  ],
+  "correctChoiceId": "a",
+  "explanation": "A atetose é um sintoma caracterizado por movimentos de contorção espontâneos e, com frequência, contínuos de uma das mãos, de um braço, do pescoço ou do rosto; é causada por lesões do globo pálido. Com frequência, uma lesão no subtálamo leva a movimentos bruscos e súbitos de todo um membro, condição denominada hemibalismo. As lesões da substância negra levam à doença comum e extremamente grave que causa rigidez, acinesia e tremores, conhecida como doença de Parkinson. A ocorrência de múltiplas lesões pequenas do putame leva a movimentos de sacudidela nas mãos, no rosto e em outras partes do corpo, denominados coreia.",
+  "reference": "Parte 11 (Sistema nervoso: motor e integrativo), questão 124, p. 303 do PDF",
+  "cycle": "Ciclo 1",
+  "subject": "Fisiologia",
+  "topic": "Sistema nervoso: motor e integrativo",
+  "source": "Guyton & Hall – Perguntas e Respostas em Fisiologia, 4ª ed.",
+  "year": null,
+  "difficulty": "easy",
+  "status": "published",
+  "origin": "personal"
+ }
+]
