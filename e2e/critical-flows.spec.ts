@@ -28,10 +28,13 @@ test('primeira abertura, resolução e resultado', async ({ page }) => {
     page.getByRole('heading', { name: 'Resultado da sessão' }),
   ).toBeVisible();
   await page.getByRole('button', { name: 'Concluir' }).click();
-  await expect(page.getByText('3 de 20 questões')).toBeVisible();
+  await expect(
+    page.getByRole('heading', { name: 'Banca de questões' }),
+  ).toBeVisible();
 });
 
-test('dados e sessão sobrevivem ao recarregar (IndexedDB)', async ({
+// Depende da tela Início, desativada temporariamente.
+test.skip('dados e sessão sobrevivem ao recarregar (IndexedDB)', async ({
   page,
 }) => {
   await firstOpening(page);
@@ -47,7 +50,11 @@ test('dados e sessão sobrevivem ao recarregar (IndexedDB)', async ({
   await expect(page.getByText(/Questão 2 de/)).toBeVisible();
 });
 
-test('backup: baixar e juntar em outro aparelho', async ({ page, browser }) => {
+// Depende da tela Início, desativada temporariamente.
+test.skip('backup: baixar e juntar em outro aparelho', async ({
+  page,
+  browser,
+}) => {
   await firstOpening(page);
   await page.getByRole('button', { name: 'Ir direto para o início' }).click();
   await page.getByRole('button', { name: 'Começar 10 novas' }).click();

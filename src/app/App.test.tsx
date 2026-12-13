@@ -21,7 +21,12 @@ function nav() {
 
 async function open(initial: Record<string, string> = {}) {
   store = createMemoryStore(initial);
-  render(<App openStore={async () => ({ store, warnings: [] })} />);
+  render(
+    <App
+      openStore={async () => ({ store, warnings: [] })}
+      startScreen="home"
+    />,
+  );
 }
 
 async function openAsAna(initial: Record<string, string> = {}) {

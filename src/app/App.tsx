@@ -21,13 +21,20 @@ import './styles/index.css';
 
 const SAMPLE_SESSION_SIZE = 3;
 const QUICK_SESSION_SIZE = 10;
+// Início desativado temporariamente; volte para 'home' ao reativar.
+const START_SCREEN: Screen = 'bank';
 
 interface AppProps {
   /** Permite aos testes injetar o armazenamento. */
   openStore?: () => Promise<OpenedStore>;
+  /** Tela inicial; os testes usam 'home'. */
+  startScreen?: Screen;
 }
 
-export function App({ openStore = openAppStore }: AppProps) {
+export function App({
+  openStore = openAppStore,
+  startScreen = START_SCREEN,
+}: AppProps) {
   const store = useAppData(openStore);
   if (!store) {
     return (
@@ -39,12 +46,18 @@ export function App({ openStore = openAppStore }: AppProps) {
       </main>
     );
   }
-  return <LoadedApp store={store} />;
+  return <LoadedApp store={store} startScreen={startScreen} />;
 }
 
-function LoadedApp({ store }: { store: AppDataStore }) {
+function LoadedApp({
+  store,
+  startScreen,
+}: {
+  store: AppDataStore;
+  startScreen: Screen;
+}) {
   const { data } = store;
-  const [screen, setScreen] = useState<Screen>('home');
+  const [screen, setScreen] = useState<Screen>(startScreen);
   const study = useStudySession(store);
   const now = new Date();
   const byId = new Map(
@@ -118,7 +131,7 @@ function LoadedApp({ store }: { store: AppDataStore }) {
             }
             onProgress={study.progress}
             onRedo={(questions) => start(questions, 'study')}
-            onExit={() => setScreen(study.exit() ?? 'home')}
+            onExit={() => setScreen(study.exit() ?? startScreen)}
           />
         ) : (
           <ScreenView

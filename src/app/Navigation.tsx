@@ -4,10 +4,11 @@ import { Icon, type IconName } from '../shared/ui/Icon';
 export type Screen = 'home' | 'bank' | 'notebook' | 'performance' | 'authoring';
 
 const ITEMS: readonly { screen: Screen; icon: IconName }[] = [
-  { screen: 'home', icon: 'home' },
+  // Desativadas temporariamente: foco em questões, importação e erros.
+  // { screen: 'home', icon: 'home' },
   { screen: 'bank', icon: 'bank' },
   { screen: 'notebook', icon: 'notebook' },
-  { screen: 'performance', icon: 'chart' },
+  // { screen: 'performance', icon: 'chart' },
   { screen: 'authoring', icon: 'plus' },
 ];
 
